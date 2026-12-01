@@ -22,3 +22,7 @@
 @media(max-width:1100px){.app-qr{display:none}}
 @media(max-width:600px){.sign-up-button{padding:10px 11px;font-size:10px;gap:6px}.sign-up-button svg{display:none}}
 @media(max-width:360px){.sign-up-button{padding:9px;font-size:9px}}
+
+/* App QR inside the mobile menu: the header-bar QR is hidden below 1100px. Tapping it opens the install page, since a phone cannot scan its own screen. */
+.nav-app-qr{display:none}
+@media(max-width:1100px){.header .nav.open .nav-app-qr{display:flex;align-items:center;gap:14px;margin-top:6px;padding:14px 0 8px;border-top:1px solid #57416e;font-size:13px;line-height:1.4;color:#d9cbea}.nav-app-qr img{display:block;width:84px;height:84px;flex-shrink:0;padding:5px;border-radius:6px;background:#fff}}
