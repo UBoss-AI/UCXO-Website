@@ -36,7 +36,7 @@ The supplied links were reviewed for inspiration. Commercial template source was
 
 All product claims come from the supplied brief. Workflow content is illustrative. No invented pricing, testimonials, customer logos, integrations, performance statistics, or compliance badges are included. All calls to action link to working homepage sections.
 
-The right-side Sign in button links to the user-supplied https://app.ubossai.com/login destination, including on mobile. Real product screenshots may replace or augment the original illustrative scenes. The site does not need a backend or API keys to work. Google Fonts are optional external font resources, with local system-font fallbacks.
+The right-side Sign in button links to the user-supplied https://app.ucxo.ai/sign-in?signedout=1 destination, including on mobile. Real product screenshots may replace or augment the original illustrative scenes. The site does not need a backend or API keys to work. Google Fonts are optional external font resources, with local system-font fallbacks.
 
 ## Verification
 

@@ -4660,6 +4660,14 @@
     "m_a52ace420f2175d0": {
       "source": "All",
       "text": "Όλα"
+    },
+    "m_47de23586e49d833": {
+      "source": "Sign Up",
+      "text": "Εγγραφή"
+    },
+    "m_778c3a8a0cba76ee": {
+      "source": "Scan this QR to get the UCXO App",
+      "text": "Σαρώστε αυτόν τον κωδικό QR για να αποκτήσετε την εφαρμογή UCXO"
     }
   }
 }

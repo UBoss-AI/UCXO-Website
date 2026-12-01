@@ -4660,6 +4660,14 @@
     "m_a52ace420f2175d0": {
       "source": "All",
       "text": "Alle"
+    },
+    "m_47de23586e49d833": {
+      "source": "Sign Up",
+      "text": "Registreren"
+    },
+    "m_778c3a8a0cba76ee": {
+      "source": "Scan this QR to get the UCXO App",
+      "text": "Scan deze QR-code om de UCXO-app te downloaden"
     }
   }
 }
