@@ -5392,6 +5392,66 @@
     "m_269e84e52496d3ba": {
       "source": "If you have a preferred date and time, add them here. We’ll confirm availability by email.",
       "text": "Idan kuna da ranar da aka fi so, ƙara su nan. Za mu tabbatar da samuwa ta imel."
+    },
+    "m_af6373408477d151": {
+      "source": "What is UCXO.ai™?",
+      "text": "Menene UCXO.ai™?"
+    },
+    "m_f7875b70f5023a13": {
+      "source": "UBOSS AI social channels",
+      "text": "UBOSS AI tashoshi na zamantakewa"
+    },
+    "m_09ee8443e43019ef": {
+      "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks of {value}.",
+      "text": "UBOSS AI™, UCXO.ai™ da UAvatar AI™ alamun kasuwanci ne na {value}."
+    },
+    "m_5fb6213591a0f0da": {
+      "source": "Book a time with Pranav Singh",
+      "text": "Yi ajiyar lokaci tare da Pranav Singh"
+    },
+    "m_3a97986819a2e1a8": {
+      "source": "See available times and reserve your demo.",
+      "text": "Duba lokutan samuwa kuma ku tanadi demo na ku."
+    },
+    "m_2e4dcb30de4a717c": {
+      "source": "Open booking calendar",
+      "text": "Bude kalandar booking"
+    },
+    "m_57d300bf45cb2a0c": {
+      "source": "REQUEST RECEIVED",
+      "text": "AN KARƁI BUƘATA"
+    },
+    "m_87a79a2ec7c43dc9": {
+      "source": "Thank you. We’ve received your demo request.",
+      "text": "Na gode. Mun karɓi buƙatarka ta nuni."
+    },
+    "m_820dff93bf015e57": {
+      "source": "Our team will reply by email to arrange your demo.",
+      "text": "Ƙungiyarmu za ta amsa ta imel don shirya nunin ka."
+    },
+    "m_50b6a80f6a986778": {
+      "source": "Send another request",
+      "text": "Aika wata buƙata"
+    },
+    "m_1e4a076b6c71f8de": {
+      "source": "Sending your request",
+      "text": "Ana aika buƙatarka"
+    },
+    "m_bf7820781240c80f": {
+      "source": "Your request could not be sent. Please try again, or email sales@ubossai.com. Your details are still here.",
+      "text": "Ba a iya aika buƙatarka ba. Da fatan za a sake gwadawa, ko a aika imel zuwa sales@ubossai.com. Bayananka suna nan har yanzu."
+    },
+    "m_3c06f98a6cc24ff9": {
+      "source": "Too many requests. Please wait a few minutes and try again.",
+      "text": "Buƙatu sun yi yawa. Da fatan za a jira ’yan mintuna sannan a sake gwadawa."
+    },
+    "m_831e8842ff93caac": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™ · Intelligence Engineered",
+      "text": "UCXO.ai™ samfurin UBOSS AI™ ne · Intelligence Engineered"
+    },
+    "m_2478890065c92202": {
+      "source": "by UBOSS AI™ · Intelligence Engineered",
+      "text": "ta UBOSS AI™ · Intelligence Engineered"
     }
   }
 }

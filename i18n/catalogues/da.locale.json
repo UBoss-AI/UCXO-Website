@@ -5392,6 +5392,66 @@
     "m_13ae4c193d339940": {
       "source": "Preferred time",
       "text": "Foretrukken tid"
+    },
+    "m_af6373408477d151": {
+      "source": "What is UCXO.ai™?",
+      "text": "Hvad er UCXO.ai™?"
+    },
+    "m_f7875b70f5023a13": {
+      "source": "UBOSS AI social channels",
+      "text": "UBOSS AI sociale kanaler"
+    },
+    "m_09ee8443e43019ef": {
+      "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks of {value}.",
+      "text": "UBOSS AI™, UCXO.ai™ og UAvatar AI™ er varemærker tilhørende {value}."
+    },
+    "m_5fb6213591a0f0da": {
+      "source": "Book a time with Pranav Singh",
+      "text": "Book en tid hos Pranav Singh"
+    },
+    "m_3a97986819a2e1a8": {
+      "source": "See available times and reserve your demo.",
+      "text": "Se ledige tider og reserver din demo."
+    },
+    "m_2e4dcb30de4a717c": {
+      "source": "Open booking calendar",
+      "text": "Åbn bookingkalender"
+    },
+    "m_57d300bf45cb2a0c": {
+      "source": "REQUEST RECEIVED",
+      "text": "ANMODNING MODTAGET"
+    },
+    "m_87a79a2ec7c43dc9": {
+      "source": "Thank you. We’ve received your demo request.",
+      "text": "Tak. Vi har modtaget din anmodning om en demo."
+    },
+    "m_820dff93bf015e57": {
+      "source": "Our team will reply by email to arrange your demo.",
+      "text": "Vores team svarer via e-mail for at aftale din demo."
+    },
+    "m_50b6a80f6a986778": {
+      "source": "Send another request",
+      "text": "Send en ny anmodning"
+    },
+    "m_1e4a076b6c71f8de": {
+      "source": "Sending your request",
+      "text": "Sender din anmodning"
+    },
+    "m_bf7820781240c80f": {
+      "source": "Your request could not be sent. Please try again, or email sales@ubossai.com. Your details are still here.",
+      "text": "Din anmodning kunne ikke sendes. Prøv igen, eller skriv til sales@ubossai.com. Dine oplysninger er der stadig."
+    },
+    "m_3c06f98a6cc24ff9": {
+      "source": "Too many requests. Please wait a few minutes and try again.",
+      "text": "For mange anmodninger. Vent et par minutter, og prøv igen."
+    },
+    "m_831e8842ff93caac": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™ · Intelligence Engineered",
+      "text": "UCXO.ai™ er et produkt af UBOSS AI™ · Intelligence Engineered"
+    },
+    "m_2478890065c92202": {
+      "source": "by UBOSS AI™ · Intelligence Engineered",
+      "text": "af UBOSS AI™ · Intelligence Engineered"
     }
   }
 }

@@ -5392,6 +5392,66 @@
     "m_13ae4c193d339940": {
       "source": "Preferred time",
       "text": "ተመራጭ ጊዜ"
+    },
+    "m_af6373408477d151": {
+      "source": "What is UCXO.ai™?",
+      "text": "UCXO.ai™ ምንድን ነው?"
+    },
+    "m_f7875b70f5023a13": {
+      "source": "UBOSS AI social channels",
+      "text": "UBOSS AI ማህበራዊ ቻናሎች"
+    },
+    "m_09ee8443e43019ef": {
+      "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks of {value}.",
+      "text": "UBOSS AI™፣ UCXO.ai™ እና UAvatar AI™ የ{value} የንግድ ምልክቶች ናቸው።"
+    },
+    "m_5fb6213591a0f0da": {
+      "source": "Book a time with Pranav Singh",
+      "text": "በPranav Singh ጊዜ ያስይዙ"
+    },
+    "m_3a97986819a2e1a8": {
+      "source": "See available times and reserve your demo.",
+      "text": "ያሉትን ጊዜያት ይመልከቱ እና ማሳያዎን ያስይዙ።"
+    },
+    "m_2e4dcb30de4a717c": {
+      "source": "Open booking calendar",
+      "text": "የቦታ ማስያዣ ቀን መቁጠሪያን ክፈት"
+    },
+    "m_57d300bf45cb2a0c": {
+      "source": "REQUEST RECEIVED",
+      "text": "ጥያቄው ደርሷል"
+    },
+    "m_87a79a2ec7c43dc9": {
+      "source": "Thank you. We’ve received your demo request.",
+      "text": "እናመሰግናለን። የማሳያ ጥያቄዎን ተቀብለናል።"
+    },
+    "m_820dff93bf015e57": {
+      "source": "Our team will reply by email to arrange your demo.",
+      "text": "ቡድናችን ማሳያውን ለማዘጋጀት በኢሜይል ይመልስልዎታል።"
+    },
+    "m_50b6a80f6a986778": {
+      "source": "Send another request",
+      "text": "ሌላ ጥያቄ ይላኩ"
+    },
+    "m_1e4a076b6c71f8de": {
+      "source": "Sending your request",
+      "text": "ጥያቄዎ በመላክ ላይ ነው"
+    },
+    "m_bf7820781240c80f": {
+      "source": "Your request could not be sent. Please try again, or email sales@ubossai.com. Your details are still here.",
+      "text": "ጥያቄዎ ሊላክ አልቻለም። እባክዎ እንደገና ይሞክሩ፣ ወይም ወደ sales@ubossai.com ኢሜይል ይላኩ። ዝርዝሮችዎ አሁንም እዚህ አሉ።"
+    },
+    "m_3c06f98a6cc24ff9": {
+      "source": "Too many requests. Please wait a few minutes and try again.",
+      "text": "በጣም ብዙ ጥያቄዎች። እባክዎ ጥቂት ደቂቃዎች ይጠብቁ እና እንደገና ይሞክሩ።"
+    },
+    "m_831e8842ff93caac": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™ · Intelligence Engineered",
+      "text": "UCXO.ai™ የUBOSS AI™ ምርት ነው · Intelligence Engineered"
+    },
+    "m_2478890065c92202": {
+      "source": "by UBOSS AI™ · Intelligence Engineered",
+      "text": "በ UBOSS AI™ · Intelligence Engineered"
     }
   }
 }

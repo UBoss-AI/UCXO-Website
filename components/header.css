@@ -49,5 +49,5 @@
 }
 @media (max-width: 700px) {
   .header .brand-block .brand { font-size: clamp(14px, 4.5vw, 19px); }
-  .brand-parent { font-size: 8px; }
+  .brand-parent { font-size: 8px; max-width: 80px; line-height: 1.3; }
 }

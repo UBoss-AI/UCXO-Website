@@ -5392,6 +5392,66 @@
     "m_13ae4c193d339940": {
       "source": "Preferred time",
       "text": "선호하는 시간"
+    },
+    "m_af6373408477d151": {
+      "source": "What is UCXO.ai™?",
+      "text": "UCXO.ai™란 무엇인가요?"
+    },
+    "m_f7875b70f5023a13": {
+      "source": "UBOSS AI social channels",
+      "text": "UBOSS AI 소셜 채널"
+    },
+    "m_09ee8443e43019ef": {
+      "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks of {value}.",
+      "text": "UBOSS AI™, UCXO.ai™ 및 UAvatar AI™는 {value}의 상표입니다."
+    },
+    "m_5fb6213591a0f0da": {
+      "source": "Book a time with Pranav Singh",
+      "text": "Pranav Singh로 시간을 예약하세요"
+    },
+    "m_3a97986819a2e1a8": {
+      "source": "See available times and reserve your demo.",
+      "text": "이용 가능한 시간을 확인하고 데모를 예약하세요."
+    },
+    "m_2e4dcb30de4a717c": {
+      "source": "Open booking calendar",
+      "text": "예약 캘린더 열기"
+    },
+    "m_57d300bf45cb2a0c": {
+      "source": "REQUEST RECEIVED",
+      "text": "요청 접수됨"
+    },
+    "m_87a79a2ec7c43dc9": {
+      "source": "Thank you. We’ve received your demo request.",
+      "text": "감사합니다. 데모 요청을 접수했습니다."
+    },
+    "m_820dff93bf015e57": {
+      "source": "Our team will reply by email to arrange your demo.",
+      "text": "데모 일정을 잡기 위해 담당 팀이 이메일로 연락드리겠습니다."
+    },
+    "m_50b6a80f6a986778": {
+      "source": "Send another request",
+      "text": "다른 요청 보내기"
+    },
+    "m_1e4a076b6c71f8de": {
+      "source": "Sending your request",
+      "text": "요청을 보내는 중"
+    },
+    "m_bf7820781240c80f": {
+      "source": "Your request could not be sent. Please try again, or email sales@ubossai.com. Your details are still here.",
+      "text": "요청을 보내지 못했습니다. 다시 시도하거나 sales@ubossai.com으로 이메일을 보내 주세요. 입력한 정보는 그대로 남아 있습니다."
+    },
+    "m_3c06f98a6cc24ff9": {
+      "source": "Too many requests. Please wait a few minutes and try again.",
+      "text": "요청이 너무 많습니다. 몇 분 후에 다시 시도해 주세요."
+    },
+    "m_831e8842ff93caac": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™ · Intelligence Engineered",
+      "text": "UCXO.ai™은 UBOSS AI™의 제품입니다 · Intelligence Engineered"
+    },
+    "m_2478890065c92202": {
+      "source": "by UBOSS AI™ · Intelligence Engineered",
+      "text": "UBOSS AI™ 제공 · Intelligence Engineered"
     }
   }
 }

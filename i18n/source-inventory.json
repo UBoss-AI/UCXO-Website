@@ -1,7 +1,127 @@
 {
-  "sourceMessages": 1348,
-  "referencedMessages": 1288,
+  "sourceMessages": 1363,
+  "referencedMessages": 1299,
   "references": {
+    "m_39eb16d16ce1f032": [
+      {
+        "file": "app/api/demo-request/route.ts",
+        "line": 8,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 63,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Footer.tsx",
+        "line": 38,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/Privacy.tsx",
+        "line": 18,
+        "kind": "jsx"
+      }
+    ],
+    "m_5a06b98b21528d30": [
+      {
+        "file": "app/api/demo-request/route.ts",
+        "line": 11,
+        "kind": "literal"
+      },
+      {
+        "file": "components/demo-email.ts",
+        "line": 7,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 49,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 49,
+        "kind": "jsx"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_dc7620ebfc35d54e": [
+      {
+        "file": "app/api/demo-request/route.ts",
+        "line": 11,
+        "kind": "literal"
+      },
+      {
+        "file": "components/demo-email.ts",
+        "line": 7,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 49,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 49,
+        "kind": "jsx"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_4b0a8cbe6776e921": [
+      {
+        "file": "app/api/demo-request/route.ts",
+        "line": 11,
+        "kind": "literal"
+      },
+      {
+        "file": "components/demo-email.ts",
+        "line": 7,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 49,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 49,
+        "kind": "jsx"
+      }
+    ],
+    "m_f5a98902c4484a35": [
+      {
+        "file": "app/api/demo-request/route.ts",
+        "line": 11,
+        "kind": "literal"
+      },
+      {
+        "file": "components/demo-email.ts",
+        "line": 7,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 49,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 49,
+        "kind": "jsx"
+      }
+    ],
     "m_a469ab4ca4e55bf5": [
       {
         "file": "app/localized-404/route.ts",
@@ -116,7 +236,7 @@
       },
       {
         "file": "components/DemoForm.tsx",
-        "line": 36,
+        "line": 49,
         "kind": "jsx"
       }
     ],
@@ -128,7 +248,7 @@
       },
       {
         "file": "components/DemoForm.tsx",
-        "line": 36,
+        "line": 49,
         "kind": "jsx"
       }
     ],
@@ -140,85 +260,7 @@
       },
       {
         "file": "components/DemoForm.tsx",
-        "line": 36,
-        "kind": "jsx"
-      }
-    ],
-    "m_5a06b98b21528d30": [
-      {
-        "file": "components/demo-email.ts",
-        "line": 7,
-        "kind": "literal"
-      },
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 36,
-        "kind": "literal"
-      },
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 36,
-        "kind": "jsx"
-      },
-      {
-        "file": "i18n/translate.ts",
-        "line": 8,
-        "kind": "literal"
-      }
-    ],
-    "m_dc7620ebfc35d54e": [
-      {
-        "file": "components/demo-email.ts",
-        "line": 7,
-        "kind": "literal"
-      },
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 36,
-        "kind": "literal"
-      },
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 36,
-        "kind": "jsx"
-      },
-      {
-        "file": "i18n/translate.ts",
-        "line": 8,
-        "kind": "literal"
-      }
-    ],
-    "m_4b0a8cbe6776e921": [
-      {
-        "file": "components/demo-email.ts",
-        "line": 7,
-        "kind": "literal"
-      },
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 36,
-        "kind": "literal"
-      },
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 36,
-        "kind": "jsx"
-      }
-    ],
-    "m_f5a98902c4484a35": [
-      {
-        "file": "components/demo-email.ts",
-        "line": 7,
-        "kind": "literal"
-      },
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 36,
-        "kind": "literal"
-      },
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 36,
+        "line": 49,
         "kind": "jsx"
       }
     ],
@@ -258,7 +300,7 @@
       },
       {
         "file": "components/DemoForm.tsx",
-        "line": 45,
+        "line": 58,
         "kind": "literal"
       }
     ],
@@ -339,94 +381,148 @@
         "kind": "literal"
       }
     ],
+    "m_3c06f98a6cc24ff9": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 38,
+        "kind": "literal"
+      }
+    ],
+    "m_bf7820781240c80f": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 38,
+        "kind": "literal"
+      }
+    ],
+    "m_57d300bf45cb2a0c": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 41,
+        "kind": "jsx"
+      }
+    ],
+    "m_87a79a2ec7c43dc9": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 41,
+        "kind": "jsx"
+      }
+    ],
+    "m_820dff93bf015e57": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 41,
+        "kind": "jsx"
+      }
+    ],
+    "m_0a187a75c740a1a0": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 41,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/HowItWorks.tsx",
+        "line": 11,
+        "kind": "jsx"
+      }
+    ],
+    "m_50b6a80f6a986778": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 41,
+        "kind": "jsx"
+      }
+    ],
     "m_aabc5d17a50291db": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 29,
+        "line": 42,
         "kind": "literal"
       }
     ],
     "m_958e4ccf2953d747": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 29,
+        "line": 42,
         "kind": "literal"
       }
     ],
     "m_5d9522efc336a15e": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 29,
+        "line": 42,
         "kind": "literal"
       }
     ],
     "m_5d6d93edc2982d4a": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 29,
+        "line": 42,
         "kind": "literal"
       }
     ],
     "m_c2e799458c845fcf": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 30,
+        "line": 43,
         "kind": "jsx"
       }
     ],
     "m_4a694330d6c4f477": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 30,
+        "line": 43,
         "kind": "jsx"
       }
     ],
     "m_9788586dd086a5d4": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 31,
+        "line": 44,
         "kind": "jsx"
       }
     ],
     "m_702ef921ed1d89bf": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 32,
+        "line": 45,
         "kind": "jsx"
       }
     ],
     "m_db74c940d447e877": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 32,
+        "line": 45,
         "kind": "literal"
       }
     ],
     "m_7b4888049459f04a": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 32,
+        "line": 45,
         "kind": "jsx"
       }
     ],
     "m_02281b3b5dd57c46": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 32,
+        "line": 45,
         "kind": "literal"
       }
     ],
     "m_932f815786ae75ab": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 33,
+        "line": 46,
         "kind": "jsx"
       }
     ],
     "m_de4743c879734dc3": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 34,
+        "line": 47,
         "kind": "jsx"
       },
       {
@@ -455,145 +551,145 @@
     "m_6dfada13d2f4b97e": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 34,
+        "line": 47,
         "kind": "literal"
       }
     ],
     "m_86db80a8096b8d93": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 34,
+        "line": 47,
         "kind": "jsx"
       }
     ],
     "m_09bdccc5fb698cfb": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 34,
+        "line": 47,
         "kind": "literal"
       }
     ],
     "m_50deca5d2484e710": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 35,
+        "line": 48,
         "kind": "jsx"
       }
     ],
     "m_b8ad4dd2d74e8cdf": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 35,
+        "line": 48,
         "kind": "jsx"
       }
     ],
     "m_701d021d08c54579": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 35,
+        "line": 48,
         "kind": "jsx"
       }
     ],
     "m_18f2456a6d3ba820": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 35,
+        "line": 48,
         "kind": "literal"
       }
     ],
     "m_397efe48ed06d8fa": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 36,
+        "line": 49,
         "kind": "jsx"
       }
     ],
     "m_c511e4521b37dc56": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 36,
+        "line": 49,
         "kind": "jsx"
       }
     ],
     "m_e016fa2dbd8d4ca7": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 36,
+        "line": 49,
         "kind": "jsx"
       }
     ],
     "m_d06214265ee56a39": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 37,
+        "line": 50,
         "kind": "jsx"
       }
     ],
     "m_59be71333c960fd0": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 37,
+        "line": 50,
         "kind": "jsx"
       }
     ],
     "m_ecb3d512a82f8049": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 37,
+        "line": 50,
         "kind": "literal"
       }
     ],
     "m_39337f9a57f85b78": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 39,
+        "line": 52,
         "kind": "jsx"
       }
     ],
     "m_269e84e52496d3ba": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 40,
+        "line": 53,
         "kind": "jsx"
       }
     ],
     "m_3bde12e876412299": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 42,
+        "line": 55,
         "kind": "jsx"
       }
     ],
     "m_13ae4c193d339940": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 43,
+        "line": 56,
         "kind": "jsx"
       }
     ],
     "m_d076cfad7715f92e": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 48,
+        "line": 61,
         "kind": "jsx"
       }
     ],
     "m_f7866a04ed272c5c": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 49,
+        "line": 62,
         "kind": "jsx"
       }
     ],
     "m_ba445cff3898a3f2": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 49,
+        "line": 62,
         "kind": "jsx"
       },
       {
         "file": "components/Footer.tsx",
-        "line": 25,
+        "line": 31,
         "kind": "jsx"
       },
       {
@@ -602,52 +698,52 @@
         "kind": "jsx"
       }
     ],
-    "m_a9e049749b7fbde1": [
+    "m_1e4a076b6c71f8de": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 50,
+        "line": 64,
         "kind": "jsx"
       }
     ],
-    "m_116ab871a28b2c52": [
+    "m_a9e049749b7fbde1": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 50,
+        "line": 64,
         "kind": "jsx"
       }
     ],
     "m_dd84425b72da12c6": [
       {
         "file": "components/Footer.tsx",
-        "line": 10,
+        "line": 12,
         "kind": "literal"
       }
     ],
     "m_bad57ef7837c8e6b": [
       {
         "file": "components/Footer.tsx",
-        "line": 11,
+        "line": 13,
         "kind": "literal"
       }
     ],
     "m_fb7accfff8c6f8ea": [
       {
         "file": "components/Footer.tsx",
-        "line": 12,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_6a40edf1fc87a29f": [
       {
         "file": "components/Footer.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "literal"
       }
     ],
     "m_452c0b53308475a4": [
       {
         "file": "components/Footer.tsx",
-        "line": 21,
+        "line": 27,
         "kind": "jsx"
       },
       {
@@ -664,7 +760,7 @@
     "m_c78ffe19571018fb": [
       {
         "file": "components/Footer.tsx",
-        "line": 23,
+        "line": 29,
         "kind": "jsx"
       },
       {
@@ -676,7 +772,7 @@
     "m_76c86c4c32432be3": [
       {
         "file": "components/Footer.tsx",
-        "line": 23,
+        "line": 29,
         "kind": "jsx"
       },
       {
@@ -688,7 +784,7 @@
     "m_9c870aa6e5e93270": [
       {
         "file": "components/Footer.tsx",
-        "line": 24,
+        "line": 30,
         "kind": "jsx"
       },
       {
@@ -700,7 +796,7 @@
     "m_ff27a991e8559d6a": [
       {
         "file": "components/Footer.tsx",
-        "line": 24,
+        "line": 30,
         "kind": "jsx"
       },
       {
@@ -712,7 +808,7 @@
     "m_141fe8858d27fb6f": [
       {
         "file": "components/Footer.tsx",
-        "line": 25,
+        "line": 31,
         "kind": "jsx"
       },
       {
@@ -724,7 +820,7 @@
     "m_5dab502bfba3c3df": [
       {
         "file": "components/Footer.tsx",
-        "line": 25,
+        "line": 31,
         "kind": "jsx"
       },
       {
@@ -736,14 +832,14 @@
     "m_b05d95c62372213f": [
       {
         "file": "components/Footer.tsx",
-        "line": 27,
+        "line": 33,
         "kind": "jsx"
       }
     ],
     "m_0539b197f030b70c": [
       {
         "file": "components/Footer.tsx",
-        "line": 30,
+        "line": 36,
         "kind": "jsx"
       },
       {
@@ -752,30 +848,32 @@
         "kind": "literal"
       }
     ],
-    "m_39eb16d16ce1f032": [
+    "m_f7875b70f5023a13": [
       {
         "file": "components/Footer.tsx",
-        "line": 32,
-        "kind": "jsx"
-      },
-      {
-        "file": "views/Privacy.tsx",
-        "line": 18,
-        "kind": "jsx"
+        "line": 40,
+        "kind": "literal"
       }
     ],
-    "m_67fb07c493a6533f": [
+    "m_831e8842ff93caac": [
       {
         "file": "components/Footer.tsx",
-        "line": 41,
+        "line": 46,
         "kind": "jsx"
       }
     ],
     "m_bb5696bc424a7174": [
       {
         "file": "components/Footer.tsx",
-        "line": 42,
+        "line": 47,
         "kind": "jsx"
+      }
+    ],
+    "m_09ee8443e43019ef": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 48,
+        "kind": "literal"
       }
     ],
     "m_f41c78c518a17bf0": [
@@ -785,7 +883,7 @@
         "kind": "literal"
       }
     ],
-    "m_1f97f8366d381e4d": [
+    "m_2478890065c92202": [
       {
         "file": "components/Header.tsx",
         "line": 25,
@@ -11418,112 +11516,138 @@
     "m_407cbdc2576afb65": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 13,
+        "line": 16,
         "kind": "jsx"
       }
     ],
     "m_b7748ce0e452a02b": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 13,
+        "line": 16,
         "kind": "jsx"
       }
     ],
     "m_a0300717ba55d3c9": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 14,
+        "line": 17,
         "kind": "jsx"
       }
     ],
     "m_00f5511b19a431ec": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "jsx"
       }
     ],
     "m_cbeb1b9a1d23423f": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "jsx"
       }
     ],
     "m_bbb4fa4eb2ae202a": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "jsx"
       }
     ],
     "m_7ef84dcd839c5fcf": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 16,
+        "line": 19,
         "kind": "jsx"
       }
     ],
     "m_ca5d2d80c668b61f": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 17,
+        "line": 20,
         "kind": "literal"
       }
     ],
     "m_ece537b021c9b27d": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 17,
+        "line": 20,
         "kind": "literal"
       }
     ],
     "m_a10a53854bca1823": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 18,
+        "line": 21,
         "kind": "literal"
       }
     ],
     "m_efb4ce1b84085790": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 18,
+        "line": 21,
         "kind": "literal"
       }
     ],
     "m_69db1583c0e26968": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 19,
+        "line": 22,
         "kind": "literal"
       }
     ],
     "m_a1e31ce5d4120783": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 19,
+        "line": 22,
         "kind": "literal"
       }
     ],
     "m_d7b726f9014133a7": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 22,
+        "line": 25,
         "kind": "jsx"
       }
     ],
     "m_c0bcd4c0f8e70784": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 22,
+        "line": 25,
         "kind": "jsx"
       }
     ],
     "m_5898868a7aa77e77": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 22,
+        "line": 25,
+        "kind": "jsx"
+      }
+    ],
+    "m_5fb6213591a0f0da": [
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 27,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 29,
+        "kind": "literal"
+      }
+    ],
+    "m_3a97986819a2e1a8": [
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 28,
+        "kind": "jsx"
+      }
+    ],
+    "m_2e4dcb30de4a717c": [
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 30,
         "kind": "jsx"
       }
     ],
@@ -12159,7 +12283,7 @@
         "kind": "jsx"
       }
     ],
-    "m_190ecff64515f70c": [
+    "m_af6373408477d151": [
       {
         "file": "views/Home.tsx",
         "line": 18,
@@ -12335,13 +12459,6 @@
       }
     ],
     "m_81ab275217579919": [
-      {
-        "file": "views/HowItWorks.tsx",
-        "line": 11,
-        "kind": "jsx"
-      }
-    ],
-    "m_0a187a75c740a1a0": [
       {
         "file": "views/HowItWorks.tsx",
         "line": 11,
@@ -29448,5 +29565,12 @@
       }
     ]
   },
-  "candidates": []
+  "candidates": [
+    {
+      "text": "UCXO.ai website",
+      "file": "app/api/demo-request/route.ts",
+      "line": 130,
+      "kind": "literal"
+    }
+  ]
 }

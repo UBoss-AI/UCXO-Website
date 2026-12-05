@@ -12,5 +12,5 @@ export function buildDemoEmail(details:Record<string,string>,t:(source:string)=>
   ...(details.time_zone?[field('Time zone: {value}',details.time_zone)]:[]),
  ]:[];
  const body=[t('Hello UCXO team,'),'',t('I would like to arrange a demo of UCXO.'),'',field('Name: {value}',name),field('Work email: {value}',details.email),field('Company: {value}',details.company),field('Job title: {value}',details.job_title),field('Company size: {value}',details.company_size),field('Country: {value}',details.country),...preferences,...scheduling,'',t('What I would like to achieve:'),details.goals?.trim()||t('I would like to discuss this during the demo.'),'',t('Thank you,'),name].join('\r\n');
- return {body,href:'mailto:sales@ubossai.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)};
+ return {subject,body,href:'mailto:sales@ubossai.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)};
 }

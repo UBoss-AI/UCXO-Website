@@ -5392,6 +5392,66 @@
     "m_13ae4c193d339940": {
       "source": "Preferred time",
       "text": "Preferovaný čas"
+    },
+    "m_af6373408477d151": {
+      "source": "What is UCXO.ai™?",
+      "text": "Co je UCXO.ai™?"
+    },
+    "m_f7875b70f5023a13": {
+      "source": "UBOSS AI social channels",
+      "text": "UBOSS AI sociální kanály"
+    },
+    "m_09ee8443e43019ef": {
+      "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks of {value}.",
+      "text": "UBOSS AI™, UCXO.ai™ a UAvatar AI™ jsou ochranné známky {value}."
+    },
+    "m_5fb6213591a0f0da": {
+      "source": "Book a time with Pranav Singh",
+      "text": "Rezervujte si čas s Pranav Singh"
+    },
+    "m_3a97986819a2e1a8": {
+      "source": "See available times and reserve your demo.",
+      "text": "Podívejte se na dostupné časy a rezervujte si demo."
+    },
+    "m_2e4dcb30de4a717c": {
+      "source": "Open booking calendar",
+      "text": "Otevřete kalendář rezervací"
+    },
+    "m_57d300bf45cb2a0c": {
+      "source": "REQUEST RECEIVED",
+      "text": "ŽÁDOST PŘIJATA"
+    },
+    "m_87a79a2ec7c43dc9": {
+      "source": "Thank you. We’ve received your demo request.",
+      "text": "Děkujeme. Vaši žádost o ukázku jsme přijali."
+    },
+    "m_820dff93bf015e57": {
+      "source": "Our team will reply by email to arrange your demo.",
+      "text": "Náš tým vám odpoví e-mailem a domluví ukázku."
+    },
+    "m_50b6a80f6a986778": {
+      "source": "Send another request",
+      "text": "Odeslat další žádost"
+    },
+    "m_1e4a076b6c71f8de": {
+      "source": "Sending your request",
+      "text": "Odesíláme vaši žádost"
+    },
+    "m_bf7820781240c80f": {
+      "source": "Your request could not be sent. Please try again, or email sales@ubossai.com. Your details are still here.",
+      "text": "Žádost se nepodařilo odeslat. Zkuste to znovu nebo napište na sales@ubossai.com. Vaše údaje zůstaly ve formuláři."
+    },
+    "m_3c06f98a6cc24ff9": {
+      "source": "Too many requests. Please wait a few minutes and try again.",
+      "text": "Příliš mnoho žádostí. Počkejte několik minut a zkuste to znovu."
+    },
+    "m_831e8842ff93caac": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™ · Intelligence Engineered",
+      "text": "UCXO.ai™ je produktem UBOSS AI™ · Intelligence Engineered"
+    },
+    "m_2478890065c92202": {
+      "source": "by UBOSS AI™ · Intelligence Engineered",
+      "text": "od UBOSS AI™ · Intelligence Engineered"
     }
   }
 }

@@ -14,3 +14,10 @@
 .demo-availability .demo-fields input{min-width:0}
 .demo-availability .demo-time-zone{margin:0}
 @media(max-width:440px){.demo-availability .demo-fields{grid-template-columns:minmax(0,1fr);gap:0}.demo-availability .demo-fields input{font-size:16px}}
+
+.demo-booking{border-top:1px solid var(--line);margin-top:1.5rem;padding-top:1.3rem}
+.demo-booking h3{display:flex;align-items:center;gap:.55rem;font-size:1rem}
+.demo-booking h3 svg{color:#c89aff}
+.demo-booking p{margin:.4rem 0 .85rem;font-size:.8rem}
+.demo-booking a{white-space:normal}
+.demo-booking iframe{display:block;width:100%;height:660px;border:1px solid #654880;border-radius:10px;background:#150d1e;margin-bottom:.75rem}

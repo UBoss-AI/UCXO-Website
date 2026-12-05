@@ -5392,6 +5392,66 @@
     "m_13ae4c193d339940": {
       "source": "Preferred time",
       "text": "Előnyben részesített időpont"
+    },
+    "m_af6373408477d151": {
+      "source": "What is UCXO.ai™?",
+      "text": "Mi az a UCXO.ai™?"
+    },
+    "m_f7875b70f5023a13": {
+      "source": "UBOSS AI social channels",
+      "text": "UBOSS AI közösségi csatornák"
+    },
+    "m_09ee8443e43019ef": {
+      "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks of {value}.",
+      "text": "A UBOSS AI™, a UCXO.ai™ és a UAvatar AI™ a {value} védjegyei."
+    },
+    "m_5fb6213591a0f0da": {
+      "source": "Book a time with Pranav Singh",
+      "text": "Foglaljon időpontot a Pranav Singh telefonszámon"
+    },
+    "m_3a97986819a2e1a8": {
+      "source": "See available times and reserve your demo.",
+      "text": "Tekintse meg a szabad időpontokat, és foglalja le a bemutatót."
+    },
+    "m_2e4dcb30de4a717c": {
+      "source": "Open booking calendar",
+      "text": "Foglalási naptár megnyitása"
+    },
+    "m_57d300bf45cb2a0c": {
+      "source": "REQUEST RECEIVED",
+      "text": "KÉRÉS BEÉRKEZETT"
+    },
+    "m_87a79a2ec7c43dc9": {
+      "source": "Thank you. We’ve received your demo request.",
+      "text": "Köszönjük. Megkaptuk a bemutatóra vonatkozó kérését."
+    },
+    "m_820dff93bf015e57": {
+      "source": "Our team will reply by email to arrange your demo.",
+      "text": "Csapatunk e-mailben válaszol a bemutató egyeztetéséhez."
+    },
+    "m_50b6a80f6a986778": {
+      "source": "Send another request",
+      "text": "Újabb kérés küldése"
+    },
+    "m_1e4a076b6c71f8de": {
+      "source": "Sending your request",
+      "text": "Kérés küldése folyamatban"
+    },
+    "m_bf7820781240c80f": {
+      "source": "Your request could not be sent. Please try again, or email sales@ubossai.com. Your details are still here.",
+      "text": "A kérést nem sikerült elküldeni. Próbálja újra, vagy írjon a sales@ubossai.com címre. Az adatai megmaradtak."
+    },
+    "m_3c06f98a6cc24ff9": {
+      "source": "Too many requests. Please wait a few minutes and try again.",
+      "text": "Túl sok kérés. Várjon néhány percet, majd próbálja újra."
+    },
+    "m_831e8842ff93caac": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™ · Intelligence Engineered",
+      "text": "A UCXO.ai™ a UBOSS AI™ terméke · Intelligence Engineered"
+    },
+    "m_2478890065c92202": {
+      "source": "by UBOSS AI™ · Intelligence Engineered",
+      "text": "a UBOSS AI™-tól · Intelligence Engineered"
     }
   }
 }

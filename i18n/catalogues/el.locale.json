@@ -5392,6 +5392,66 @@
     "m_13ae4c193d339940": {
       "source": "Preferred time",
       "text": "Προτιμώμενος χρόνος"
+    },
+    "m_af6373408477d151": {
+      "source": "What is UCXO.ai™?",
+      "text": "Τι είναι το UCXO.ai™;"
+    },
+    "m_f7875b70f5023a13": {
+      "source": "UBOSS AI social channels",
+      "text": "UBOSS AI κοινωνικά κανάλια"
+    },
+    "m_09ee8443e43019ef": {
+      "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks of {value}.",
+      "text": "Τα UBOSS AI™, UCXO.ai™ και UAvatar AI™ είναι εμπορικά σήματα του {value}."
+    },
+    "m_5fb6213591a0f0da": {
+      "source": "Book a time with Pranav Singh",
+      "text": "Κλείστε χρόνο με Pranav Singh"
+    },
+    "m_3a97986819a2e1a8": {
+      "source": "See available times and reserve your demo.",
+      "text": "Δείτε τις διαθέσιμες ώρες και κάντε κράτηση για το demo σας."
+    },
+    "m_2e4dcb30de4a717c": {
+      "source": "Open booking calendar",
+      "text": "Ανοίξτε το ημερολόγιο κρατήσεων"
+    },
+    "m_57d300bf45cb2a0c": {
+      "source": "REQUEST RECEIVED",
+      "text": "ΤΟ ΑΙΤΗΜΑ ΕΛΗΦΘΗ"
+    },
+    "m_87a79a2ec7c43dc9": {
+      "source": "Thank you. We’ve received your demo request.",
+      "text": "Ευχαριστούμε. Λάβαμε το αίτημά σας για επίδειξη."
+    },
+    "m_820dff93bf015e57": {
+      "source": "Our team will reply by email to arrange your demo.",
+      "text": "Η ομάδα μας θα σας απαντήσει μέσω email για να κανονίσει την επίδειξη."
+    },
+    "m_50b6a80f6a986778": {
+      "source": "Send another request",
+      "text": "Αποστολή νέου αιτήματος"
+    },
+    "m_1e4a076b6c71f8de": {
+      "source": "Sending your request",
+      "text": "Αποστολή του αιτήματός σας"
+    },
+    "m_bf7820781240c80f": {
+      "source": "Your request could not be sent. Please try again, or email sales@ubossai.com. Your details are still here.",
+      "text": "Δεν ήταν δυνατή η αποστολή του αιτήματος. Δοκιμάστε ξανά ή στείλτε email στο sales@ubossai.com. Τα στοιχεία σας παραμένουν εδώ."
+    },
+    "m_3c06f98a6cc24ff9": {
+      "source": "Too many requests. Please wait a few minutes and try again.",
+      "text": "Πάρα πολλά αιτήματα. Περιμένετε λίγα λεπτά και δοκιμάστε ξανά."
+    },
+    "m_831e8842ff93caac": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™ · Intelligence Engineered",
+      "text": "Το UCXO.ai™ είναι προϊόν του UBOSS AI™ · Intelligence Engineered"
+    },
+    "m_2478890065c92202": {
+      "source": "by UBOSS AI™ · Intelligence Engineered",
+      "text": "από UBOSS AI™ · Intelligence Engineered"
     }
   }
 }

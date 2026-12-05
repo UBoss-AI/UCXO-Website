@@ -22,7 +22,7 @@ export function Brand() {
       <a className="brand" href="/#top" aria-label="UCXO.ai™ home">
         <span className="brand-mark" aria-hidden="true"><i/><i/><i/></span><span>UCXO.ai™</span>
       </a>
-      <a className="brand-parent" href="https://www.ubossai.com/">by UBOSS AI™</a>
+      <a className="brand-parent" href="https://www.ubossai.com/">by UBOSS AI™ · Intelligence Engineered</a>
     </div>
   );
 }

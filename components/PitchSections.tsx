@@ -76,7 +76,7 @@ export function ERPSection() {
       <div><p className="eyebrow">ERP users and implementation partners</p><h2 id="pitch-erp-title">Works alongside SAP and Oracle</h2></div>
       <div>
         <p>Keep SAP or Oracle for your system of record. Use UCXO.ai™ to coordinate the forms, tasks, approvals, and handoffs around it. We can discuss the integration points your workflow needs.</p>
-        <a className="text-action" href="/book-a-demo/?interest=partner">Become a partner <ArrowUpRight size={16}/></a>
+        <a className="text-action" href="https://ubossai.com/partners">Become a partner <ArrowUpRight size={16}/></a>
       </div>
     </section>
   );

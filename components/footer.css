@@ -13,3 +13,7 @@
 @media(max-width: 520px){
   .footer-contact { align-items: flex-start; flex-direction: column; }
 }
+
+.footer-socials{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0}
+.footer-socials a{display:grid;place-items:center;border:1px solid #654880;border-radius:8px;width:44px;height:44px;text-decoration:none}
+.footer-socials a:hover{background:#241335}
