@@ -13,10 +13,10 @@ test('all four tours have complete narration timings and original screen assets'
  tourChapters.forEach((chapter,i)=>{
   const timing=productTourTiming[i];assert.equal(chapter.steps.length,timing.steps.length);
   const announcement=productTourAnnouncements[i];
-  assert.equal(announcement.label,chapter.label);assert.ok(chapter.steps[0].text.startsWith(chapter.label+'.'));
+  assert.equal(announcement.label,chapter.label);assert.ok(chapter.steps[0].text.startsWith((chapter.id==='udashview'?'UDashview':chapter.label)+'.'));
   assert.ok(Math.abs(announcement.start-end)<.003);assert.ok(Math.abs(timing.start-announcement.start-announcement.duration)<.003);
   chapter.steps.forEach((step,j)=>{
-   assert.ok(fs.existsSync(path.join(__dirname,'../public/product-previews',step.screen+'.webp')),step.screen);
+   assert.ok(fs.existsSync(path.join(__dirname,'../public/product-previews/current',step.screen+'.webp')),step.screen);
    assert.ok(timing.steps[j].duration>=5);assert.ok(timing.steps[j].speechDuration>0);
    assert.ok(step.focus.x>=0&&step.focus.y>=0&&step.focus.x+step.focus.w<=100&&step.focus.y+step.focus.h<=100);
    if(step.click){assert.ok(j>0,'clicks need a real source screen');assert.ok(step.click.every(n=>n>=0&&n<=100));}

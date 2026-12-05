@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "Olvassa be ezt a QR-kódot az UCXO alkalmazás letöltéséhez"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "Minta munkaterület"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "Tulajdonos"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "Időszak"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "Bármikor"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "Kártyák"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "Lista"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "Modulok áttekintése"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "Minden cél látható"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "Aktív – indulhatnak a futások"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "A futások helyreállítást igényelnek"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "Az Ön piszkozatai és visszaküldött űrlapjai"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "Átmenő vizsga szükséges"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "Aktív emberek, akikkel tervezhet"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "Rendelhető ütemezésre"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "Definíciók felülvizsgálat alatt"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "Ahol eldöntik és felülvizsgálják"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "Önhöz rendelve, nincs kész"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "Várja a döntését"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "Működési nyilvántartások"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "Aktív most"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "Aktív emberek bejelentkezéssel"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "Bármelyik tulajdonos"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "Egész társaság"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "Exportálás"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "Nyomon követés hozzárendelése"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "Az én osztályaim"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "Bizonyíték"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "Jelenleg nincs nyitva semmi"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "A műsor elkészült"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "Keresés azonosítója, címe, forrása vagy megbízottja"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "Bármilyen bizonyíték állítja"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "Munkafolyamat"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "Minta űrlap"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "Minta dokumentum"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "Minta rekord"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "Gyógyulást igényel"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "Aktív definíciók"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "Minta felhasználó"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "Új munkadarab"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "Minta munkaelem"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "Új terv"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "Felülvizsgálatra kész"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "Mintaterv"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "Nincs cél összekapcsolva"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "Élő verzió"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "Jóváhagyó"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "Nincs megnevezve"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "Indul"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "Kézi indítás"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "Társmunkások"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "Delegáció"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "Jelentések"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "Otthon."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "Űrlapok, rekordok, dokumentumok, munkafolyamat-futtatások és ügynökök."
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. Töltse ki a közzétett űrlapokat a UForms címen, és kövesse nyomon beküldéseit."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "A URecords együtt vezeti a működési nyilvántartásokat és azok bizonyítékait."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. Állítsa be vállalkozása működését. Kezdje a Mission and Objectives elemmel a cél és annak tulajdonosának meghatározásához."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "Nyissa meg az irányítópultot és a jelentéseket."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "Kezelje feladatait és jóváhagyásait."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "Nyissa meg az űrlapokat, rekordokat, dokumentumokat, munkafolyamatokat és ügynököket."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "Állítson be célokat, forrásokat, képzést és hozzáférést."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "Berendezés ellenőrzés"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "Műszak átadás"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "Biztonsági ellenőrzés"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "Munkafolyamat futtatása"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "Karbantartási napló"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "Felvétel"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "Verzió"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "Űrlap benyújtása"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "Kézi rögzítés"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · Mentett rekordok"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "Tekintse meg a mentett rekordokat és állapotukat."
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "A UEngine futtatásokat, kivételeket és aktív munkafolyamatokat jelenít meg."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "A delegálás megmutatja, hogy ki és mikor fedezi a feladatokat és jóváhagyásokat."
     }
   }
 }

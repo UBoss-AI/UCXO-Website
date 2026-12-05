@@ -108,7 +108,7 @@ def render_tour(locale, messages):
     timeline = []
     for chapter in TOUR_DATA['tourChapters']:
         label = chapter['label']
-        spoken = {'UDashview': 'U Dashview', 'U&Me': 'U and Me', 'USpace': 'U Space', 'UMaster': 'U Master'}[label]
+        spoken = {'U&Me': 'U and Me', 'UWork': 'U Work', 'UMasters': 'U Masters'}.get(label, messages.get(label, label))
         announcements.append({**cue(spoken, .3), 'label': label})
         start = position
         steps = [cue(messages[step['text']], .3) for step in chapter['steps']]

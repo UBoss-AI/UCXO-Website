@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "የUCXO መተግበሪያን ለማግኘት ይህን QR ይቃኙ"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "ናሙና የስራ ቦታ"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "ባለቤት"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "ጊዜ"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "በማንኛውም ጊዜ"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "ካርዶች"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "ዝርዝር"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "ሞጁሎች አጠቃላይ እይታ"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "እርስዎ ማየት የሚችሉት ሁሉም ዓላማዎች"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "ንቁ - ሩጫዎች ሊጀምሩ ይችላሉ።"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "ማገገም ያስፈልገዋል"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "የእርስዎ ረቂቆች እና የተመለሱ ቅጾች"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "የማለፊያ ፈተና ያስፈልጋል"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "ለማቀድ ንቁ ሰዎች"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "ለማቀድ ይገኛል።"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "በግምገማ ላይ ያሉ ፍቺዎች"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "የሚወሰንበት እና የሚገመገምበት"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "ለእርስዎ ተመድቧል፣ አልጨረሰም"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "ውሳኔዎን በመጠባበቅ ላይ"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "የአሠራር መዝገቦች"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "አሁን ንቁ"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "በመለያ የገቡ ንቁ ሰዎች"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "ማንኛውም ባለቤት"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "ጠቅላላ ኩባንያ"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "ወደ ውጪ ላክ"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "ክትትልን ይመድቡ"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "የእኔ ክፍሎች"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "ማስረጃ"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "አሁን ምንም ክፍት የለም።"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "የተጠናቀቀ አሳይ"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "የፍለጋ መታወቂያ፣ ርዕስ፣ ምንጭ ወይም የተመደበ"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "ማንኛውም ማስረጃ ይገለጻል።"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "የስራ ፍሰት"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "ናሙና ቅጽ"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "ናሙና ሰነድ"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "ናሙና መዝገብ"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "ማገገም ያስፈልገዋል"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "ንቁ ትርጓሜዎች"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "ናሙና ተጠቃሚ"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "አዲስ የስራ እቃ"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "ናሙና ሥራ ንጥል"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "አዲስ እቅድ"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "ለግምገማ ዝግጁ"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "የናሙና እቅድ"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "ምንም ዓላማ አልተገናኘም።"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "የቀጥታ ስሪት"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "አጽዳቂ"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "አልተሰየመም።"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "ይጀምራል"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "በእጅ ጅምር"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "ተባባሪ ሠራተኞች"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "ልዑካን"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "ሪፖርቶች"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "ቤት።"
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me"
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork"
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "ቅጾች፣ መዝገቦች፣ ሰነዶች፣ የስራ ፍሰት ሂደቶች እና ወኪሎች።"
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork የታተሙ ቅጾችን በUForms ይሙሉ እና ያስገቡትን ይከታተሉ።"
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords የተግባር መዝገቦችን እና ማስረጃዎቻቸውን አንድ ላይ ያስቀምጣል።"
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "ዳሽቦርዱን ይክፈቱ እና ሪፖርት ያድርጉ።"
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "የእርስዎን ተግባራት እና ማጽደቆች ያስተዳድሩ።"
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "ቅጾችን፣ መዝገቦችን፣ ሰነዶችን፣ የስራ ሂደቶችን እና ወኪሎችን ክፈት።"
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "ዓላማዎችን፣ ግብዓቶችን፣ ስልጠናዎችን እና መዳረሻን ያዘጋጁ።"
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters"
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters ንግድዎ እንዴት እንደሚሰራ ያዋቅሩ። ግቡን እና ባለቤቱን ለመወሰን በሚስዮን እና አላማዎች ይጀምሩ።"
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "የመሳሪያዎች ምርመራ"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "ሽግግር ርክክብ"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "የደህንነት ፍተሻ"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "የስራ ፍሰት ሩጫ"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "የጥገና መዝገብ"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "መዝገብ"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "ሥሪት"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "ቅጽ ማስረከብ"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "በእጅ መዝገብ"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · የተቀመጡ መዝገቦች"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "የተቀመጡ መዝገቦችን እና ሁኔታቸውን ይመልከቱ።"
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine ሩጫዎችን፣ ልዩ ሁኔታዎችን እና ንቁ የስራ ፍሰቶችን ያሳያል።"
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "ውክልና ማን ተግባራትን እና ማፅደቆችን እና መቼ እንደሚሸፍን ያሳያል።"
     }
   }
 }

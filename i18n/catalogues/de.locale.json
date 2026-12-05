@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "Scannen Sie diesen QR-Code, um die UCXO-App zu erhalten"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "Beispielarbeitsplatz"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "Besitzer"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "Zeitraum"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "Jederzeit"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "Karten"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "Liste"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "Modulübersicht"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "Alle Ziele können Sie sehen"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "Aktiv – Läufe können gestartet werden"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "Läuft, die wiederhergestellt werden müssen"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "Ihre Entwürfe und zurückgesandten Formulare"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "Brauchen Sie eine bestandene Prüfung"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "Aktive Menschen, mit denen man planen kann"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "Zur Terminvereinbarung verfügbar"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "Definitionen im Rückblick"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "Wo darüber entschieden und überprüft wird"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "Ihnen zugewiesen, nicht abgeschlossen"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "Ich warte auf deine Entscheidung"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "Betriebsaufzeichnungen"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "Jetzt aktiv"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "Aktive Personen mit Anmeldung"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "Jeder Besitzer"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "Ganzes Unternehmen"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "Exportieren"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "Weisen Sie eine Nachverfolgung zu"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "Meine Abteilungen"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "Beweise"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "Im Moment ist nichts offen"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "Show abgeschlossen"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "Such-ID, Titel, Quelle oder Beauftragter"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "Irgendein Beweiszustand"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "Arbeitsablauf"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "Musterformular"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "Beispieldokument"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "Beispielaufzeichnung"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "Braucht Erholung"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "Aktive Definitionen"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "Beispielbenutzer"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "Neues Arbeitselement"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "Beispielarbeitsaufgabe"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "Neuer Plan"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "Bereit zur Überprüfung"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "Beispielplan"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "Kein Ziel verknüpft"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "Live-Version"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "Genehmiger"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "Nicht benannt"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "Beginnt"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "Manueller Start"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "Hilfsarbeiter"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "Delegation"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "Berichte"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "Zuhause."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "Formulare, Datensätze, Dokumente, Workflowläufe und Agenten."
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. Füllen Sie veröffentlichte Formulare in UForms aus und verfolgen Sie Ihre Einsendungen."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords führt Betriebsaufzeichnungen und deren Beweise zusammen."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. Richten Sie ein, wie Ihr Unternehmen funktioniert. Beginnen Sie mit Mission und Zielen, um das Ziel und seinen Eigentümer zu definieren."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "Öffnen Sie das Dashboard und die Berichte."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "Verwalten Sie Ihre Aufgaben und Genehmigungen."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "Öffnen Sie Formulare, Datensätze, Dokumente, Workflows und Agenten."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "Richten Sie Ziele, Ressourcen, Schulungen und Zugang ein."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "Geräteinspektion"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "Schichtübergabe"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "Sicherheitscheck"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "Workflow-Ausführung"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "Wartungsprotokoll"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "Aufnahme"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "Version"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "Formulareinreichung"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "Manuelle Aufzeichnung"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · Gespeicherte Datensätze"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "Sehen Sie sich gespeicherte Datensätze und deren Status an."
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine zeigt Ausführungen, Ausnahmen und aktive Workflows an."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "Durch die Delegation wird angezeigt, wer wann Aufgaben und Genehmigungen übernimmt."
     }
   }
 }

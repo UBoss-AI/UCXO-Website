@@ -7,7 +7,7 @@ export type ProductPreview = {
 export const allProductPreviews:ProductPreview[]=[
   {
     "id": "udashview",
-    "label": "UDashview",
+    "label": "Home",
     "kicker": "UDashview",
     "heading": "Your starting point.",
     "emphasis": "See the big picture.",
@@ -24,8 +24,7 @@ export const allProductPreviews:ProductPreview[]=[
         "page": 1,
         "description": "UCXO UDashview with company and department context, Overview and Activity tabs, and the visible workspace map."
       }
-    ],
-    "note": "The dashboard map continues below the PDF capture. This preview preserves the exact visible screen; it does not invent the missing portion."
+    ]
   },
   {
     "id": "u-and-me",
@@ -56,15 +55,14 @@ export const allProductPreviews:ProductPreview[]=[
   },
   {
     "id": "uspace",
-    "label": "USpace",
-    "kicker": "USpace",
+    "label": "UWork",
+    "kicker": "UWork",
     "heading": "Everyday work.",
     "emphasis": "In one place.",
-    "copy": "Forms, records, workflow runs, and training.",
+    "copy": "Forms, records, documents, workflow runs, and agents.",
     "highlights": [
       "Forms & records",
-      "U-Engine · Workflow runs",
-      "Assigned learning"
+      "U-Engine · Workflow runs"
     ],
     "screens": [
       {
@@ -84,19 +82,13 @@ export const allProductPreviews:ProductPreview[]=[
         "label": "U-Engine",
         "page": 7,
         "description": "The original UEngine Runs screen, preserving its exact UI label and No runs yet state."
-      },
-      {
-        "id": "utraining",
-        "label": "UTraining",
-        "page": 8,
-        "description": "UTraining showing the assigned Packaging line safety lesson, progress and assessment requirement."
       }
     ]
   },
   {
     "id": "umasters",
-    "label": "UMaster",
-    "kicker": "UMaster",
+    "label": "UMasters",
+    "kicker": "UMasters",
     "heading": "Set up the business.",
     "emphasis": "Plan the work.",
     "copy": "Objectives, resources, workflow design, and access.",
@@ -153,6 +145,12 @@ export const allProductPreviews:ProductPreview[]=[
         "label": "UUsers",
         "page": 16,
         "description": "UUsers with platform identities, account states and administrator access context."
+      },
+      {
+        "id": "utraining",
+        "label": "UTraining",
+        "page": 8,
+        "description": "UTraining showing the assigned Packaging line safety lesson, progress and assessment requirement."
       }
     ]
   },

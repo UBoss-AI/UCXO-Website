@@ -1,4 +1,6 @@
 'use client';
+import CurrentProductScreen from './CurrentProductScreen';
+import { hasCurrentProductScreen } from './product-screen-source';
 import LocalizedArtwork from '@/i18n/LocalizedArtwork';
 import {useLocalize} from '@/i18n/LocaleProvider';
 import {useId} from 'react';
@@ -9,6 +11,7 @@ import panels from './product-screen-color-panels.json';
 /** Theme the original pixels without changing text, sample data, or navigation targets. */
 export default function ProductScreenImage({screen,alt='',active=false,theme='dark',navigationTone=false}:{screen:string;alt?:string;active?:boolean;theme?:'dark'|'light';navigationTone?:boolean}){const localize=useLocalize();
  const id=useId().replace(/[^a-zA-Z0-9]/g,''),body=`screen-body-${id}`,nav=`screen-nav-${id}`;
+ if(hasCurrentProductScreen(screen))return <CurrentProductScreen screen={screen} alt={alt} active={active} theme={theme}/>;
  if(theme==='light')return <><img className="product-screen-dark-image" data-theme="light" src={`/product-previews/${screen}.webp`} width="2612" height="1794" alt={alt} loading={active?'eager':'lazy'} draggable={false}/><ProductScreenLabels screen={screen}/><LocalizedArtwork screen={screen} theme={theme} navigationTone={navigationTone}/></>;
  return localize(<>
   <svg className="product-screen-filters" width="0" height="0" aria-hidden="true" focusable="false"><defs>

@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "Duba wannan QR don samun manhajar UCXO"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "Misalin filin aiki"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "Mai shi"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "Lokaci"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "Jerin"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "Mai aiki - ana iya farawa gudu"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "Gudun yana buƙatar farfadowa"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "Zayyanawar ku da dawo da fom"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": ".\nBukatar gwajin wucewa"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": ".\nMutane masu aiki don tsarawa"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": ".\nBayanan aiki"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "Aiki yanzu"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": ".\nMutane masu aiki tare da sa hannu"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": ".\nDuk mai shi"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "Kamfanin gaba daya"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": ".\nfitarwa"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": ".\nSanya mai biyo baya"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": ".\nSassan nawa"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "Shaida"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "Babu wani abu da ya buɗe a yanzu"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "Nuna an gama"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "Bincika ID, take, tushe ko wanda aka ba shi"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "Samfurin samfurin"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "Yana buƙatar murmurewa"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "Ma'anoni masu aiki"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "Misali mai amfani"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": ".\nSabon kayan aiki"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": ".\nSamfurin kayan aiki"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": ".\nMai yarda"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "Ba suna"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": ".\nfarawa"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": ".\nFarawa da hannu"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "Abokan aiki"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": ".\nWakilai"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "Kowane lokaci"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "Katuna"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "Modules bayyani"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "Duk manufofin da kuke iya gani"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "Akwai don tsarawa"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "Ma'anar a cikin bita"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "Inda aka yanke shawara kuma a duba"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "An ba ku, ba a gama ba"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "Jiran shawarar ku"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "Duk wata shedar shaida"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "Gudun aiki"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "Misalin takarda"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "Misali rikodin"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "Sabon shiri"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "Shirye don dubawa"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "Samfurin shirin"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "Babu makasudin da aka haɗa"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "Sigar rayuwa"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "Rahotanni"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "Gida"
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. Cika fom ɗin da aka buga a cikin UForms sannan ku bi diddigin abubuwan da kuka gabatar."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "Bude dashboard da rahotanni."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "Sarrafa ayyukanku da yarda."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": ".\nBude fom, rikodin, takardu, ayyukan aiki, da wakilai."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": ".\nSaita manufofi, albarkatu, horo, da samun dama."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "Forms, records, takardu, gudanar da aiki, da wakilai."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords yana adana bayanan aiki da shaidarsu tare."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. Tsara yadda kasuwancin ku ke aiki. Fara da manufa da Maƙasudai don ayyana manufa da mai shi."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "Binciken kayan aiki"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "Shift handover"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "Tabbatar da aminci"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "Yi rikodin"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "Rikodin hannu"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · An adana bayanai"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "Duba adana bayanai da matsayinsu."
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "Gudun aikin aiki"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "log ɗin kulawa"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "Sigar"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "ƙaddamar da fom"
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine yana nuna gudu, keɓancewa, da gudanawar aiki."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "Wakilin yana nuna wanda ke rufe ayyuka da yarda, da lokacin."
     }
   }
 }

@@ -11,7 +11,7 @@ export const productTourIntro={
 export const allTourChapters:TourChapter[]=[
   {
     "id": "udashview",
-    "label": "UDashview",
+    "label": "Home",
     "kicker": "UDashview",
     "heading": "Your starting point.",
     "emphasis": "See the big picture.",
@@ -23,10 +23,10 @@ export const allTourChapters:TourChapter[]=[
         "title": "Your workspace overview",
         "text": "UDashview. Your starting point. See your company, choose a department, and open the module you need.",
         "focus": {
-          "x": 34,
-          "y": 19,
-          "w": 62,
-          "h": 29
+          "x": 27.1,
+          "y": 23.2,
+          "w": 69,
+          "h": 71
         }
       },
       {
@@ -35,10 +35,10 @@ export const allTourChapters:TourChapter[]=[
         "title": "Views and department scope",
         "text": "Use Overview for a quick view, or Activity to follow updates. The view controls offer a map, cards, board, and list.",
         "focus": {
-          "x": 34,
-          "y": 10,
-          "w": 62,
-          "h": 9
+          "x": 27.1,
+          "y": 9,
+          "w": 69,
+          "h": 13
         }
       }
     ]
@@ -57,10 +57,10 @@ export const allTourChapters:TourChapter[]=[
         "title": "UDO · My Tasks",
         "text": "U&Me. Your tasks and approvals. UDO shows work assigned to you.",
         "focus": {
-          "x": 34,
-          "y": 10,
-          "w": 62,
-          "h": 26
+          "x": 27,
+          "y": 28,
+          "w": 70,
+          "h": 25
         }
       },
       {
@@ -69,10 +69,10 @@ export const allTourChapters:TourChapter[]=[
         "title": "Assignments, status and search",
         "text": "Filter by status, search for a task, or check work you assigned to someone else.",
         "focus": {
-          "x": 34,
-          "y": 40,
-          "w": 62,
-          "h": 30
+          "x": 27,
+          "y": 9.1,
+          "w": 70,
+          "h": 18.2
         }
       },
       {
@@ -80,93 +80,77 @@ export const allTourChapters:TourChapter[]=[
         "screen": "uapprove",
         "title": "UApprove · Your decision queue",
         "text": "Open UApprove to review requests waiting for your decision. Approve, return, or reject the work.",
-        "click": [
-          15.5,
-          36.2
-        ],
         "focus": {
-          "x": 34,
-          "y": 30,
-          "w": 62,
-          "h": 22
-        }
+          "x": 27,
+          "y": 9,
+          "w": 70,
+          "h": 40
+        },
+        "click": [
+          15.1,
+          33.5
+        ]
       }
     ]
   },
   {
     "id": "uspace",
-    "label": "USpace",
-    "kicker": "USpace",
+    "label": "UWork",
+    "kicker": "UWork",
     "heading": "Everyday work.",
     "emphasis": "In one place.",
-    "summary": "Forms, records, workflow runs, and training.",
+    "summary": "Forms, records, documents, workflow runs, and agents.",
     "steps": [
       {
         "id": "forms",
         "screen": "uforms",
         "title": "UForms · Published forms",
-        "text": "USpace. Where you do the work. Fill published forms in UForms and track your submissions.",
+        "text": "UWork. Fill published forms in UForms and track your submissions.",
         "focus": {
-          "x": 34,
-          "y": 45,
-          "w": 62,
-          "h": 50
+          "x": 27,
+          "y": 16,
+          "w": 70,
+          "h": 55
         }
       },
       {
         "id": "records",
         "screen": "urecords",
-        "title": "URecords · Evidence and documents",
-        "text": "URecords stores documents and evidence, with their revision and approval details.",
-        "click": [
-          15.5,
-          53.7
-        ],
+        "title": "URecords · Saved records",
+        "text": "See saved records and their status.",
         "focus": {
-          "x": 34,
-          "y": 53,
-          "w": 62,
-          "h": 33
-        }
+          "x": 27,
+          "y": 26.5,
+          "w": 70,
+          "h": 34
+        },
+        "click": [
+          15.1,
+          47.5
+        ]
       },
       {
         "id": "runs",
         "screen": "uengine",
         "title": "U-Engine · Workflow runs",
-        "text": "U-Engine shows workflow runs, progress, and exceptions. This sample has no runs yet.",
-        "click": [
-          15.5,
-          59.2
-        ],
+        "text": "UEngine shows runs, exceptions, and active workflows.",
         "focus": {
-          "x": 34,
+          "x": 27,
           "y": 10,
-          "w": 62,
-          "h": 80
-        }
-      },
-      {
-        "id": "training",
-        "screen": "utraining",
-        "title": "UTraining · Assigned learning",
-        "text": "UTraining brings together assigned lessons, due dates, and assessments.",
+          "w": 70,
+          "h": 56
+        },
         "click": [
-          15.5,
-          64.9
-        ],
-        "focus": {
-          "x": 34,
-          "y": 43,
-          "w": 62,
-          "h": 34
-        }
+          15.1,
+          56.4
+        ]
       }
     ]
   },
   {
     "id": "umasters",
-    "label": "UMaster",
-    "kicker": "UMaster",
+    "label": "UMasters",
+    "kicker": "UMasters",
     "heading": "Set up the business.",
     "emphasis": "Plan the work.",
     "summary": "Objectives, resources, workflow design, and access.",
@@ -175,12 +159,12 @@ export const allTourChapters:TourChapter[]=[
         "id": "objectives",
         "screen": "mission-objectives",
         "title": "Mission & Objectives",
-        "text": "UMaster. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+        "text": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
         "focus": {
-          "x": 34,
-          "y": 27,
-          "w": 62,
-          "h": 43
+          "x": 27,
+          "y": 10,
+          "w": 70,
+          "h": 38
         }
       },
       {
@@ -188,15 +172,11 @@ export const allTourChapters:TourChapter[]=[
         "screen": "work-planner",
         "title": "Work Planner",
         "text": "Work Planner schedules jobs with the people and equipment they need.",
-        "click": [
-          15.5,
-          51.6
-        ],
         "focus": {
-          "x": 34,
-          "y": 29,
-          "w": 62,
-          "h": 60
+          "x": 27,
+          "y": 10,
+          "w": 70,
+          "h": 55
         }
       },
       {
@@ -204,79 +184,91 @@ export const allTourChapters:TourChapter[]=[
         "screen": "engine-planner",
         "title": "Engine Planner",
         "text": "Engine Planner defines the workflow. Test it, get approval, and activate it before execution.",
-        "click": [
-          15.5,
-          57.2
-        ],
         "focus": {
-          "x": 34,
-          "y": 51,
-          "w": 62,
-          "h": 43
-        }
+          "x": 27,
+          "y": 9,
+          "w": 70,
+          "h": 49
+        },
+        "click": [
+          15.1,
+          74.9
+        ]
       },
       {
         "id": "people",
         "screen": "hr-master",
         "title": "HR Master",
         "text": "HR Master manages roles, skills, and staff availability.",
-        "click": [
-          15.5,
-          62.8
-        ],
         "focus": {
-          "x": 34,
-          "y": 26,
-          "w": 62,
-          "h": 62
-        }
+          "x": 27,
+          "y": 10,
+          "w": 70,
+          "h": 48
+        },
+        "click": [
+          15.1,
+          79.3
+        ]
       },
       {
         "id": "equipment",
         "screen": "machine-master",
         "title": "Machine Master",
         "text": "Machine Master manages equipment capacity, availability, and maintenance.",
-        "click": [
-          15.5,
-          68.3
-        ],
         "focus": {
-          "x": 34,
-          "y": 27,
-          "w": 62,
-          "h": 61
-        }
+          "x": 27,
+          "y": 9,
+          "w": 70,
+          "h": 52
+        },
+        "click": [
+          15.1,
+          83.8
+        ]
       },
       {
         "id": "templates",
         "screen": "forms-master",
         "title": "Forms Master",
         "text": "Forms Master creates and publishes the templates your team fills in UForms.",
-        "click": [
-          15.5,
-          74
-        ],
         "focus": {
-          "x": 34,
-          "y": 43,
-          "w": 62,
-          "h": 31
-        }
+          "x": 27,
+          "y": 9,
+          "w": 70,
+          "h": 52
+        },
+        "click": [
+          15.1,
+          88.3
+        ]
+      },
+      {
+        "id": "training",
+        "screen": "utraining",
+        "title": "UTraining · Assigned learning",
+        "text": "UTraining brings together assigned lessons, due dates, and assessments.",
+        "focus": {
+          "x": 27,
+          "y": 16,
+          "w": 70,
+          "h": 54
+        },
+        "click": [
+          15.1,
+          92.7
+        ]
       },
       {
         "id": "delegation",
         "screen": "delegation-master",
-        "title": "Delegation Master",
-        "text": "Delegation Master defines who can take over a task or approval, and for how long.",
-        "click": [
-          15.5,
-          79.6
-        ],
+        "title": "Delegation",
+        "text": "Delegation shows who covers tasks and approvals, and when.",
         "focus": {
-          "x": 34,
+          "x": 27,
           "y": 10,
-          "w": 62,
-          "h": 38
+          "w": 70,
+          "h": 50
         }
       },
       {
@@ -284,15 +276,11 @@ export const allTourChapters:TourChapter[]=[
         "screen": "uusers",
         "title": "UUsers",
         "text": "UUsers manages user accounts, roles, and access permissions.",
-        "click": [
-          15.5,
-          85.2
-        ],
         "focus": {
-          "x": 34,
+          "x": 27,
           "y": 10,
-          "w": 62,
-          "h": 40
+          "w": 70,
+          "h": 58
         }
       }
     ]

@@ -362,15 +362,10 @@
       ],
       "scene": "delegation-master",
       "activeHomepageScene": true,
-      "asset": "public/product-previews/delegation-master.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 60,
-      "lowConfidenceText": [
-        {
-          "text": "AIl",
-          "confidence": 0.6869133909543356
-        }
-      ],
+      "asset": "public/product-previews/current/delegation-master.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 51,
+      "lowConfidenceText": [],
       "locales": [
         "es",
         "de",
@@ -406,7 +401,7 @@
         "ha",
         "am"
       ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
     },
     {
       "routes": [
@@ -415,15 +410,10 @@
       ],
       "scene": "engine-planner",
       "activeHomepageScene": true,
-      "asset": "public/product-previews/engine-planner.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 57,
-      "lowConfidenceText": [
-        {
-          "text": "Q",
-          "confidence": 0.6101582646369934
-        }
-      ],
+      "asset": "public/product-previews/current/engine-planner.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 105,
+      "lowConfidenceText": [],
       "locales": [
         "es",
         "de",
@@ -459,7 +449,7 @@
         "ha",
         "am"
       ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
     },
     {
       "routes": [
@@ -468,15 +458,10 @@
       ],
       "scene": "forms-master",
       "activeHomepageScene": true,
-      "asset": "public/product-previews/forms-master.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 48,
-      "lowConfidenceText": [
-        {
-          "text": "AII",
-          "confidence": 0.7837384144465128
-        }
-      ],
+      "asset": "public/product-previews/current/forms-master.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 70,
+      "lowConfidenceText": [],
       "locales": [
         "es",
         "de",
@@ -512,7 +497,7 @@
         "ha",
         "am"
       ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
     },
     {
       "routes": [
@@ -521,15 +506,10 @@
       ],
       "scene": "hr-master",
       "activeHomepageScene": true,
-      "asset": "public/product-previews/hr-master.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 72,
-      "lowConfidenceText": [
-        {
-          "text": "W",
-          "confidence": 0.7330247759819031
-        }
-      ],
+      "asset": "public/product-previews/current/hr-master.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 50,
+      "lowConfidenceText": [],
       "locales": [
         "es",
         "de",
@@ -565,7 +545,7 @@
         "ha",
         "am"
       ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
     },
     {
       "routes": [
@@ -627,19 +607,10 @@
       ],
       "scene": "machine-master",
       "activeHomepageScene": true,
-      "asset": "public/product-previews/machine-master.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 61,
-      "lowConfidenceText": [
-        {
-          "text": "AIl3",
-          "confidence": 0.7906000167131424
-        },
-        {
-          "text": "S",
-          "confidence": 0.7750709056854248
-        }
-      ],
+      "asset": "public/product-previews/current/machine-master.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 82,
+      "lowConfidenceText": [],
       "locales": [
         "es",
         "de",
@@ -675,7 +646,7 @@
         "ha",
         "am"
       ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
     },
     {
       "routes": [
@@ -684,15 +655,10 @@
       ],
       "scene": "mission-objectives",
       "activeHomepageScene": true,
-      "asset": "public/product-previews/mission-objectives.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 58,
-      "lowConfidenceText": [
-        {
-          "text": "All 1",
-          "confidence": 0.733562421798706
-        }
-      ],
+      "asset": "public/product-previews/current/mission-objectives.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 36,
+      "lowConfidenceText": [],
       "locales": [
         "es",
         "de",
@@ -728,7 +694,7 @@
         "ha",
         "am"
       ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
     },
     {
       "routes": [
@@ -847,61 +813,8 @@
       ],
       "scene": "uapprove",
       "activeHomepageScene": true,
-      "asset": "public/product-previews/uapprove.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 41,
-      "lowConfidenceText": [
-        {
-          "text": "D",
-          "confidence": 0.7330750226974487
-        }
-      ],
-      "locales": [
-        "es",
-        "de",
-        "fr",
-        "pt",
-        "it",
-        "nl",
-        "pl",
-        "uk",
-        "ru",
-        "ro",
-        "cs",
-        "hu",
-        "el",
-        "sv",
-        "da",
-        "nb",
-        "fi",
-        "zh-Hans",
-        "zh-Hant",
-        "ja",
-        "ko",
-        "id",
-        "ms",
-        "vi",
-        "th",
-        "fil",
-        "ar",
-        "tr",
-        "fa",
-        "he",
-        "sw",
-        "ha",
-        "am"
-      ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
-    },
-    {
-      "routes": [
-        "/",
-        "/carousel-preview/"
-      ],
-      "scene": "udashview",
-      "activeHomepageScene": true,
-      "asset": "public/product-previews/udashview.webp",
-      "overlay": "i18n/artwork-text.json",
+      "asset": "public/product-previews/current/uapprove.webp",
+      "overlay": "components/current-tour-artwork.json",
       "recognizedTextBoxes": 49,
       "lowConfidenceText": [],
       "locales": [
@@ -939,124 +852,18 @@
         "ha",
         "am"
       ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
     },
     {
       "routes": [
         "/",
         "/carousel-preview/"
       ],
-      "scene": "udo",
+      "scene": "udashview",
       "activeHomepageScene": true,
-      "asset": "public/product-previews/udo.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 53,
-      "lowConfidenceText": [
-        {
-          "text": "All",
-          "confidence": 0.6980778515338898
-        }
-      ],
-      "locales": [
-        "es",
-        "de",
-        "fr",
-        "pt",
-        "it",
-        "nl",
-        "pl",
-        "uk",
-        "ru",
-        "ro",
-        "cs",
-        "hu",
-        "el",
-        "sv",
-        "da",
-        "nb",
-        "fi",
-        "zh-Hans",
-        "zh-Hant",
-        "ja",
-        "ko",
-        "id",
-        "ms",
-        "vi",
-        "th",
-        "fil",
-        "ar",
-        "tr",
-        "fa",
-        "he",
-        "sw",
-        "ha",
-        "am"
-      ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
-    },
-    {
-      "routes": [
-        "/",
-        "/carousel-preview/"
-      ],
-      "scene": "uengine",
-      "activeHomepageScene": true,
-      "asset": "public/product-previews/uengine.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 46,
-      "lowConfidenceText": [
-        {
-          "text": "AIl0",
-          "confidence": 0.6576283276081085
-        }
-      ],
-      "locales": [
-        "es",
-        "de",
-        "fr",
-        "pt",
-        "it",
-        "nl",
-        "pl",
-        "uk",
-        "ru",
-        "ro",
-        "cs",
-        "hu",
-        "el",
-        "sv",
-        "da",
-        "nb",
-        "fi",
-        "zh-Hans",
-        "zh-Hant",
-        "ja",
-        "ko",
-        "id",
-        "ms",
-        "vi",
-        "th",
-        "fil",
-        "ar",
-        "tr",
-        "fa",
-        "he",
-        "sw",
-        "ha",
-        "am"
-      ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
-    },
-    {
-      "routes": [
-        "/",
-        "/carousel-preview/"
-      ],
-      "scene": "uforms",
-      "activeHomepageScene": true,
-      "asset": "public/product-previews/uforms.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 58,
+      "asset": "public/product-previews/current/udashview.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 95,
       "lowConfidenceText": [],
       "locales": [
         "es",
@@ -1093,7 +900,151 @@
         "ha",
         "am"
       ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
+    },
+    {
+      "routes": [
+        "/",
+        "/carousel-preview/"
+      ],
+      "scene": "udo",
+      "activeHomepageScene": true,
+      "asset": "public/product-previews/current/udo.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 63,
+      "lowConfidenceText": [],
+      "locales": [
+        "es",
+        "de",
+        "fr",
+        "pt",
+        "it",
+        "nl",
+        "pl",
+        "uk",
+        "ru",
+        "ro",
+        "cs",
+        "hu",
+        "el",
+        "sv",
+        "da",
+        "nb",
+        "fi",
+        "zh-Hans",
+        "zh-Hant",
+        "ja",
+        "ko",
+        "id",
+        "ms",
+        "vi",
+        "th",
+        "fil",
+        "ar",
+        "tr",
+        "fa",
+        "he",
+        "sw",
+        "ha",
+        "am"
+      ],
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
+    },
+    {
+      "routes": [
+        "/",
+        "/carousel-preview/"
+      ],
+      "scene": "uengine",
+      "activeHomepageScene": true,
+      "asset": "public/product-previews/current/uengine.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 61,
+      "lowConfidenceText": [],
+      "locales": [
+        "es",
+        "de",
+        "fr",
+        "pt",
+        "it",
+        "nl",
+        "pl",
+        "uk",
+        "ru",
+        "ro",
+        "cs",
+        "hu",
+        "el",
+        "sv",
+        "da",
+        "nb",
+        "fi",
+        "zh-Hans",
+        "zh-Hant",
+        "ja",
+        "ko",
+        "id",
+        "ms",
+        "vi",
+        "th",
+        "fil",
+        "ar",
+        "tr",
+        "fa",
+        "he",
+        "sw",
+        "ha",
+        "am"
+      ],
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
+    },
+    {
+      "routes": [
+        "/",
+        "/carousel-preview/"
+      ],
+      "scene": "uforms",
+      "activeHomepageScene": true,
+      "asset": "public/product-previews/current/uforms.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 66,
+      "lowConfidenceText": [],
+      "locales": [
+        "es",
+        "de",
+        "fr",
+        "pt",
+        "it",
+        "nl",
+        "pl",
+        "uk",
+        "ru",
+        "ro",
+        "cs",
+        "hu",
+        "el",
+        "sv",
+        "da",
+        "nb",
+        "fi",
+        "zh-Hans",
+        "zh-Hant",
+        "ja",
+        "ko",
+        "id",
+        "ms",
+        "vi",
+        "th",
+        "fil",
+        "ar",
+        "tr",
+        "fa",
+        "he",
+        "sw",
+        "ha",
+        "am"
+      ],
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
     },
     {
       "routes": [
@@ -1203,119 +1154,9 @@
       ],
       "scene": "urecords",
       "activeHomepageScene": true,
-      "asset": "public/product-previews/urecords.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 55,
-      "lowConfidenceText": [
-        {
-          "text": "B",
-          "confidence": 0.7502627372741699
-        }
-      ],
-      "locales": [
-        "es",
-        "de",
-        "fr",
-        "pt",
-        "it",
-        "nl",
-        "pl",
-        "uk",
-        "ru",
-        "ro",
-        "cs",
-        "hu",
-        "el",
-        "sv",
-        "da",
-        "nb",
-        "fi",
-        "zh-Hans",
-        "zh-Hant",
-        "ja",
-        "ko",
-        "id",
-        "ms",
-        "vi",
-        "th",
-        "fil",
-        "ar",
-        "tr",
-        "fa",
-        "he",
-        "sw",
-        "ha",
-        "am"
-      ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
-    },
-    {
-      "routes": [
-        "/",
-        "/carousel-preview/"
-      ],
-      "scene": "utraining",
-      "activeHomepageScene": true,
-      "asset": "public/product-previews/utraining.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 58,
-      "lowConfidenceText": [
-        {
-          "text": "op",
-          "confidence": 0.736272543668747
-        },
-        {
-          "text": "AlI",
-          "confidence": 0.7290628254413605
-        }
-      ],
-      "locales": [
-        "es",
-        "de",
-        "fr",
-        "pt",
-        "it",
-        "nl",
-        "pl",
-        "uk",
-        "ru",
-        "ro",
-        "cs",
-        "hu",
-        "el",
-        "sv",
-        "da",
-        "nb",
-        "fi",
-        "zh-Hans",
-        "zh-Hant",
-        "ja",
-        "ko",
-        "id",
-        "ms",
-        "vi",
-        "th",
-        "fil",
-        "ar",
-        "tr",
-        "fa",
-        "he",
-        "sw",
-        "ha",
-        "am"
-      ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
-    },
-    {
-      "routes": [
-        "/",
-        "/carousel-preview/"
-      ],
-      "scene": "uusers",
-      "activeHomepageScene": true,
-      "asset": "public/product-previews/uusers.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 58,
+      "asset": "public/product-previews/current/urecords.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 86,
       "lowConfidenceText": [],
       "locales": [
         "es",
@@ -1352,7 +1193,103 @@
         "ha",
         "am"
       ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
+    },
+    {
+      "routes": [
+        "/",
+        "/carousel-preview/"
+      ],
+      "scene": "utraining",
+      "activeHomepageScene": true,
+      "asset": "public/product-previews/current/utraining.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 49,
+      "lowConfidenceText": [],
+      "locales": [
+        "es",
+        "de",
+        "fr",
+        "pt",
+        "it",
+        "nl",
+        "pl",
+        "uk",
+        "ru",
+        "ro",
+        "cs",
+        "hu",
+        "el",
+        "sv",
+        "da",
+        "nb",
+        "fi",
+        "zh-Hans",
+        "zh-Hant",
+        "ja",
+        "ko",
+        "id",
+        "ms",
+        "vi",
+        "th",
+        "fil",
+        "ar",
+        "tr",
+        "fa",
+        "he",
+        "sw",
+        "ha",
+        "am"
+      ],
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
+    },
+    {
+      "routes": [
+        "/",
+        "/carousel-preview/"
+      ],
+      "scene": "uusers",
+      "activeHomepageScene": true,
+      "asset": "public/product-previews/current/uusers.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 69,
+      "lowConfidenceText": [],
+      "locales": [
+        "es",
+        "de",
+        "fr",
+        "pt",
+        "it",
+        "nl",
+        "pl",
+        "uk",
+        "ru",
+        "ro",
+        "cs",
+        "hu",
+        "el",
+        "sv",
+        "da",
+        "nb",
+        "fi",
+        "zh-Hans",
+        "zh-Hant",
+        "ja",
+        "ko",
+        "id",
+        "ms",
+        "vi",
+        "th",
+        "fil",
+        "ar",
+        "tr",
+        "fa",
+        "he",
+        "sw",
+        "ha",
+        "am"
+      ],
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
     },
     {
       "routes": [
@@ -1414,9 +1351,9 @@
       ],
       "scene": "work-planner",
       "activeHomepageScene": true,
-      "asset": "public/product-previews/work-planner.webp",
-      "overlay": "i18n/artwork-text.json",
-      "recognizedTextBoxes": 57,
+      "asset": "public/product-previews/current/work-planner.webp",
+      "overlay": "components/current-tour-artwork.json",
+      "recognizedTextBoxes": 72,
       "lowConfidenceText": [],
       "locales": [
         "es",
@@ -1453,7 +1390,7 @@
         "ha",
         "am"
       ],
-      "status": "Fluent and pixel-level review required; OCR coverage does not certify every English pixel is masked."
+      "status": "Staging screen with generic demo data and separately localized interface labels. Fluent and layout review required."
     },
     {
       "routes": [
@@ -1669,7 +1606,7 @@
   "guidedTour": [
     {
       "route": "/",
-      "chapter": "UDashview",
+      "chapter": "Home",
       "steps": [
         {
           "id": "workspace",
@@ -1771,7 +1708,7 @@
     },
     {
       "route": "/",
-      "chapter": "USpace",
+      "chapter": "UWork",
       "steps": [
         {
           "id": "forms",
@@ -1784,10 +1721,6 @@
         {
           "id": "runs",
           "scene": "uengine"
-        },
-        {
-          "id": "training",
-          "scene": "utraining"
         }
       ],
       "locales": [
@@ -1828,7 +1761,7 @@
     },
     {
       "route": "/",
-      "chapter": "UMaster",
+      "chapter": "UMasters",
       "steps": [
         {
           "id": "objectives",
@@ -1853,6 +1786,10 @@
         {
           "id": "templates",
           "scene": "forms-master"
+        },
+        {
+          "id": "training",
+          "scene": "utraining"
         },
         {
           "id": "delegation",

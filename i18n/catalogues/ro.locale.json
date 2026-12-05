@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "Scanează acest cod QR pentru a obține aplicația UCXO"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "Exemplu de spațiu de lucru"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "Proprietar"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "Perioada"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "Oricând"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "Carduri"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "Lista"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "Prezentare generală a modulelor"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "Toate obiectivele le puteți vedea"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "Activ — rulările pot începe"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "Funcționează care necesită recuperare"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "Ciornele și formularele returnate"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "Am nevoie de un test de promovare"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "Persoane active cu care să planificați"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "Disponibil pentru programare"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "Definiții în revizuire"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "Unde se decide și se revizuiește"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "Ti-a fost atribuit, neterminat"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "Astept decizia ta"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "Înregistrări operaționale"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "Activ acum"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "Persoane active cu conectare"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "Orice proprietar"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "Întreaga companie"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "Exportați"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "Atribuiți o urmărire"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "Departamentele mele"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "Dovezi"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "Nimic deschis acum"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "Emisiune finalizată"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "Căutați ID, titlu, sursă sau destinatar"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "Orice stare de probă"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "Fluxul de lucru"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "Exemplu de formular"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "Exemplu de document"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "Exemplu de înregistrare"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "Are nevoie de recuperare"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "Definiții active"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "Exemplu de utilizator"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "Nou articol de lucru"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "Exemplu de articol de lucru"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "Plan nou"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "Gata de revizuire"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "Exemplu de plan"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "Niciun obiectiv legat"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "Versiune live"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "Aprobator"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "Nu este numit"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "Începe"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "Pornire manuală"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "Lucrători asociați"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "Delegare"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "Rapoarte"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "Acasă."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "Formulare, înregistrări, documente, fluxuri de lucru și agenți."
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. Completați formularele publicate în UForms și urmăriți-vă trimiterile."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords păstrează evidențele operaționale și dovezile acestora împreună."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. Configurați cum funcționează afacerea dvs. Începeți cu Misiunea și Obiectivele pentru a defini scopul și proprietarul acestuia."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "Deschideți tabloul de bord și rapoartele."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "Gestionați-vă sarcinile și aprobările."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "Deschideți formulare, înregistrări, documente, fluxuri de lucru și agenți."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "Stabiliți obiective, resurse, instruire și acces."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "Verificarea echipamentelor"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "Predarea schimburilor"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "Verificare de siguranță"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "Rularea fluxului de lucru"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "Jurnal de întreținere"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "Înregistrează"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "Versiune"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "Depunerea formularului"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "Înregistrare manuală"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · Înregistrări salvate"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "Vedeți înregistrările salvate și starea acestora."
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine arată rulări, excepții și fluxuri de lucru active."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "Delegarea arată cine acoperă sarcinile și aprobările și când."
     }
   }
 }

@@ -22,7 +22,7 @@ export default function ProductPreviewCard({preview,index}:{preview:ProductPrevi
       <div className="product-preview-visual">
         <div className="product-preview-image-top"><span><i/>{preview.label} <small>/ {screen.label}</small></span><button type="button" onClick={expand} aria-label={`Expand ${preview.label} screen`}><Expand size={14}/>View full screen</button></div>
         <button type="button" className="product-preview-image" onClick={expand} aria-label={`Inspect original ${screen.label} screen`}>
-          <ProductScreenImage screen={screen.id} alt={screen.description} active={index===0} theme={index%2===0?'dark':'light'}/>
+          <ProductScreenImage screen={screen.id} alt={screen.description} active={index===0} theme="light"/>
           <span className="product-preview-image-hint"><Expand size={14}/>Inspect original screen</span>
         </button>
         <p className="product-preview-touch-hint"><Expand size={12}/>Tap the screen to inspect it at full size.</p>
@@ -33,7 +33,7 @@ export default function ProductPreviewCard({preview,index}:{preview:ProductPrevi
     {preview.note&&<p className="product-preview-source-note">Reference note: {preview.note}</p>}
     <dialog ref={dialog} className="product-preview-dialog" aria-label={`${screen.label} original software screen`} onClick={event=>{if(event.target===event.currentTarget)dialog.current?.close();}}>
       <div className="product-preview-dialog-bar"><div><strong>{screen.label}</strong><span>Original UCXO software · PDF page {screen.page}</span></div><div><button type="button" onClick={()=>setActualSize(x=>!x)}>{actualSize?<Minus size={16}/>:<Maximize2 size={16}/>} {actualSize?'Fit to window':'Actual size'}</button><button type="button" aria-label="Close screen preview" onClick={()=>dialog.current?.close()} autoFocus><X size={20}/></button></div></div>
-      <div className={`product-preview-dialog-image ${actualSize?'is-actual-size':''}`}><ProductScreenImage screen={screen.id} alt={screen.description} active theme={index%2===0?'dark':'light'}/></div>
+      <div className={`product-preview-dialog-image ${actualSize?'is-actual-size':''}`}><ProductScreenImage screen={screen.id} alt={screen.description} active theme="light"/></div>
     </dialog>
   </article>);
 }

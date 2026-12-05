@@ -19,3 +19,11 @@ html[dir=rtl] .tour-window,html[dir=rtl] .tour-track,html[dir=rtl] .tour-slide,h
   .tour-demo-bar > div { min-width: 0; gap: 3px; }
   .tour-demo-bar > div button { min-width: 32px; padding-inline: 4px; }
 }
+
+@media (max-width: 700px) {
+  .header .brand { flex-shrink: 0; }
+  .header .header-actions { flex: 0 1 auto; min-width: 0; }
+  .header .header-actions > a { min-width: 0; }
+  .header .header-actions > a > span { min-width: 0; overflow-wrap: anywhere; }
+  .header .language-selector { flex-shrink: 0; }
+}

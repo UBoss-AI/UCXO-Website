@@ -1,5 +1,5 @@
 {
-  "sourceMessages": 1167,
+  "sourceMessages": 1244,
   "locales": [
     {
       "locale": "es",
@@ -143,6 +143,14 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -437,6 +445,26 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_a6d910ba93b7f894",
+          "source": "Delegation"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
+        },
+        {
+          "key": "m_dd167905de0defca",
+          "source": "Version"
         }
       ],
       "extra": []
@@ -635,6 +663,22 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
+        },
+        {
+          "key": "m_dd167905de0defca",
+          "source": "Version"
         }
       ],
       "extra": []
@@ -809,6 +853,14 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -991,6 +1043,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -1197,6 +1261,10 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
         }
       ],
       "extra": []
@@ -1339,6 +1407,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -1493,6 +1573,18 @@
         {
           "key": "m_dbeaba72a4b4177d",
           "source": "UPingme/Workspacesettings/Channelsettings"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -1579,6 +1671,18 @@
         {
           "key": "m_cc6ba49ff9483624",
           "source": "UCXO/WorkPlanner"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -1861,6 +1965,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -2103,6 +2219,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -2377,6 +2505,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -2607,6 +2747,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -2921,6 +3073,30 @@
         {
           "key": "m_fe9427cadbd929fd",
           "source": "AGENT ACTION → INTEGRATION"
+        },
+        {
+          "key": "m_6e795d4d3cc21c5c",
+          "source": "Period"
+        },
+        {
+          "key": "m_a6d910ba93b7f894",
+          "source": "Delegation"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
+        },
+        {
+          "key": "m_dd167905de0defca",
+          "source": "Version"
         }
       ],
       "extra": []
@@ -3219,6 +3395,26 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_d52c5865b87c9702",
+          "source": "Live version"
+        },
+        {
+          "key": "m_a6d910ba93b7f894",
+          "source": "Delegation"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -3497,6 +3693,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -3735,6 +3943,22 @@
         {
           "key": "m_661927000b67ea5f",
           "source": "FORM / INPUT → CONDITION"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
+        },
+        {
+          "key": "m_bfdd510698ef3ccb",
+          "source": "Record"
         }
       ],
       "extra": []
@@ -4013,6 +4237,14 @@
         {
           "key": "m_60d797ccdf617593",
           "source": "UCXO / UUsers"
+        },
+        {
+          "key": "m_bf3c2e10ab02f971",
+          "source": "UEngine shows runs, exceptions, and active workflows."
+        },
+        {
+          "key": "m_5cfac222c669e808",
+          "source": "Delegation shows who covers tasks and approvals, and when."
         }
       ],
       "extra": []
@@ -4127,6 +4359,14 @@
         {
           "key": "m_dbeaba72a4b4177d",
           "source": "UPingme/Workspacesettings/Channelsettings"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -4305,6 +4545,14 @@
         {
           "key": "m_b8a7e24e95497806",
           "source": "slide"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -4579,6 +4827,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -4761,6 +5021,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -4859,6 +5131,10 @@
         {
           "key": "m_cc6ba49ff9483624",
           "source": "UCXO/WorkPlanner"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
         }
       ],
       "extra": []
@@ -5389,6 +5665,22 @@
         {
           "key": "m_b766c64f87483525",
           "source": "TEST → REVIEW → ACTIVATE"
+        },
+        {
+          "key": "m_3ebb5648c8bcb293",
+          "source": "Approver"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -5475,6 +5767,14 @@
         {
           "key": "m_60d797ccdf617593",
           "source": "UCXO / UUsers"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -5621,6 +5921,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -5819,6 +6131,18 @@
         {
           "key": "m_661927000b67ea5f",
           "source": "FORM / INPUT → CONDITION"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -6073,6 +6397,18 @@
         {
           "key": "m_cc6ba49ff9483624",
           "source": "UCXO/WorkPlanner"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -6315,6 +6651,18 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
         }
       ],
       "extra": []
@@ -6465,6 +6813,22 @@
         {
           "key": "m_904e6b5f5be54c3e",
           "source": "Rao, Arjun Mehta"
+        },
+        {
+          "key": "m_4cd80c9059976f44",
+          "source": "U&Me."
+        },
+        {
+          "key": "m_33ccb0c93507b871",
+          "source": "UWork."
+        },
+        {
+          "key": "m_eed568e730f9c1cd",
+          "source": "UMasters."
+        },
+        {
+          "key": "m_9f45e0b69dc2d1d6",
+          "source": "Shift handover"
         }
       ],
       "extra": []
@@ -6561,87 +6925,87 @@
     {
       "locale": "es",
       "status": "draft",
-      "unreviewedIdentical": 34
+      "unreviewedIdentical": 36
     },
     {
       "locale": "de",
       "status": "draft",
-      "unreviewedIdentical": 71
+      "unreviewedIdentical": 76
     },
     {
       "locale": "fr",
       "status": "draft",
-      "unreviewedIdentical": 47
+      "unreviewedIdentical": 51
     },
     {
       "locale": "pt",
       "status": "draft",
-      "unreviewedIdentical": 41
+      "unreviewedIdentical": 43
     },
     {
       "locale": "it",
       "status": "draft",
-      "unreviewedIdentical": 43
+      "unreviewedIdentical": 46
     },
     {
       "locale": "nl",
       "status": "draft",
-      "unreviewedIdentical": 49
+      "unreviewedIdentical": 50
     },
     {
       "locale": "pl",
       "status": "draft",
-      "unreviewedIdentical": 33
+      "unreviewedIdentical": 36
     },
     {
       "locale": "uk",
       "status": "draft",
-      "unreviewedIdentical": 36
+      "unreviewedIdentical": 39
     },
     {
       "locale": "ru",
       "status": "draft",
-      "unreviewedIdentical": 19
+      "unreviewedIdentical": 22
     },
     {
       "locale": "ro",
       "status": "draft",
-      "unreviewedIdentical": 68
+      "unreviewedIdentical": 71
     },
     {
       "locale": "cs",
       "status": "draft",
-      "unreviewedIdentical": 58
+      "unreviewedIdentical": 61
     },
     {
       "locale": "hu",
       "status": "draft",
-      "unreviewedIdentical": 66
+      "unreviewedIdentical": 69
     },
     {
       "locale": "el",
       "status": "draft",
-      "unreviewedIdentical": 55
+      "unreviewedIdentical": 58
     },
     {
       "locale": "sv",
       "status": "draft",
-      "unreviewedIdentical": 76
+      "unreviewedIdentical": 82
     },
     {
       "locale": "da",
       "status": "draft",
-      "unreviewedIdentical": 72
+      "unreviewedIdentical": 77
     },
     {
       "locale": "nb",
       "status": "draft",
-      "unreviewedIdentical": 67
+      "unreviewedIdentical": 70
     },
     {
       "locale": "fi",
       "status": "draft",
-      "unreviewedIdentical": 57
+      "unreviewedIdentical": 61
     },
     {
       "locale": "zh-Hans",
@@ -6656,67 +7020,67 @@
     {
       "locale": "ja",
       "status": "draft",
-      "unreviewedIdentical": 24
+      "unreviewedIdentical": 26
     },
     {
       "locale": "ko",
       "status": "draft",
-      "unreviewedIdentical": 26
+      "unreviewedIdentical": 28
     },
     {
       "locale": "id",
       "status": "draft",
-      "unreviewedIdentical": 42
+      "unreviewedIdentical": 44
     },
     {
       "locale": "ms",
       "status": "draft",
-      "unreviewedIdentical": 66
+      "unreviewedIdentical": 69
     },
     {
       "locale": "vi",
       "status": "draft",
-      "unreviewedIdentical": 43
+      "unreviewedIdentical": 46
     },
     {
       "locale": "th",
       "status": "draft",
-      "unreviewedIdentical": 22
+      "unreviewedIdentical": 23
     },
     {
       "locale": "fil",
       "status": "draft",
-      "unreviewedIdentical": 130
+      "unreviewedIdentical": 134
     },
     {
       "locale": "ar",
       "status": "draft",
-      "unreviewedIdentical": 19
+      "unreviewedIdentical": 21
     },
     {
       "locale": "tr",
       "status": "draft",
-      "unreviewedIdentical": 34
+      "unreviewedIdentical": 37
     },
     {
       "locale": "fa",
       "status": "draft",
-      "unreviewedIdentical": 47
+      "unreviewedIdentical": 50
     },
     {
       "locale": "he",
       "status": "draft",
-      "unreviewedIdentical": 61
+      "unreviewedIdentical": 64
     },
     {
       "locale": "sw",
       "status": "draft",
-      "unreviewedIdentical": 58
+      "unreviewedIdentical": 61
     },
     {
       "locale": "ha",
       "status": "draft",
-      "unreviewedIdentical": 35
+      "unreviewedIdentical": 39
     },
     {
       "locale": "am",

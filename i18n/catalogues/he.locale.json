@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "סרקו את קוד ה-QR כדי להוריד את אפליקציית UCXO"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "אזור עבודה לדוגמא"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "בעלים"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "תקופה"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "בכל זמן"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "קלפים"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "רשימה"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "סקירת מודולים"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "כל היעדים אתה יכול לראות"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "פעיל - ריצות יכולות להתחיל"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "ריצות דורשות התאוששות"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "הטיוטות והטפסים שהוחזרו"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "צריך מבחן עובר"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "אנשים פעילים לתכנן איתם"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "זמין לתזמון"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "הגדרות בסקירה"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "היכן הוחלט ונבדק"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "הוקצה לך, לא הסתיים"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "מחכה להחלטה שלך"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "רישומים תפעוליים"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "פעיל עכשיו"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "אנשים פעילים עם כניסה"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "כל בעלים"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "כל החברה"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "ייצוא"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "הקצה מעקב"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "המחלקות שלי"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "עדות"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "שום דבר לא פתוח כרגע"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "ההצגה הושלמה"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "חיפוש מזהה, כותרת, מקור או מוקצה"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "כל הוכחה"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "זרימת עבודה"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "טופס לדוגמא"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "מסמך לדוגמה"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "רשומה לדוגמה"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "זקוק להחלמה"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "הגדרות פעילות"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "משתמש לדוגמה"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "פריט עבודה חדש"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "פריט עבודה לדוגמא"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "תוכנית חדשה"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "מוכן לסקירה"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "תוכנית לדוגמה"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "אין קשר למטרה"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "גרסה חיה"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "מאשר"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "לא בשם"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "מתחיל"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "התחלה ידנית"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "עובדים שותפים"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "משלחת"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "דוחות"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "בית."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "טפסים, רשומות, מסמכים, ריצות זרימת עבודה וסוכנים."
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. מלא טפסים שפורסמו ב-UForms ועקוב אחר ההגשות שלך."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords שומר רישומים תפעוליים והראיות שלהם יחד."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. הגדר כיצד העסק שלך עובד. התחל עם משימה ויעדים כדי להגדיר את המטרה ואת בעליה."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "פתח את לוח המחוונים ואת הדוחות."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "נהל את המשימות והאישורים שלך."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "פתח טפסים, רשומות, מסמכים, זרימות עבודה וסוכנים."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "הגדר יעדים, משאבים, הדרכה וגישה."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "בדיקת ציוד"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "מסירת משמרת"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "בדיקת בטיחות"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "הפעלת זרימת עבודה"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "יומן תחזוקה"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "הקלט"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "גרסה"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "הגשת טופס"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "תיעוד ידני"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · רשומות שמורות"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "ראה רשומות שמורות והסטטוס שלהן."
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine מציג ריצות, חריגים וזרימות עבודה פעילות."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "האצלה מציגה מי מכסה משימות ואישורים ומתי."
     }
   }
 }

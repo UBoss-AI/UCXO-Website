@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "Скануйте цей QR-код, щоб отримати застосунок UCXO"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "Зразок робочого простору"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "Власник"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "Крапка"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "У будь-який час"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "картки"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "Список"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "Огляд модулів"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "Ви бачите всі цілі"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "Активний — можна починати забіги"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "Запуски потребують відновлення"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "Ваші чернетки та повернуті форми"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "Потрібна здача тесту"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "Активні люди для планування"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "Доступно для планування"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "Огляд визначення"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "Де прийнято рішення та перевірено"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "Призначено вам, не закінчено"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "Чекаю на ваше рішення"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "Оперативний облік"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "Активний зараз"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "Активні люди з авторизацією"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "Будь-який власник"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "Вся компанія"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "Експорт"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "Призначити подальше спостереження"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "Мої відділи"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "Докази"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "Зараз нічого не відкрито"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "Показ завершено"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "Ідентифікатор пошуку, назва, джерело або правонаступник"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "Будь-який стан доказів"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "робочий процес"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "Зразок форми"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "Зразок документа"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "Зразок запису"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "Потребує відновлення"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "Активні визначення"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "Зразок користувача"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "Новий робочий елемент"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "Зразок робочого елемента"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "Новий план"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "Готовий до огляду"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "Зразок плану"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "Жодна мета не пов’язана"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "Жива версія"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "Затверджувач"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "Не названо"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "Запускається"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "Ручний запуск"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "Співробітники"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "Делегування"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "Звіти"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "додому."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "Форми, записи, документи, робочі процеси та агенти."
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. Заповнюйте опубліковані форми в UForms та відстежуйте свої надсилання."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords зберігає оперативні записи та їх докази разом."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. Налаштуйте, як працює ваш бізнес. Почніть із Місії та Цілей, щоб визначити мету та її власника."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "Відкрийте інформаційну панель і звіти."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "Керуйте своїми завданнями та погодженнями."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "Відкриті форми, записи, документи, робочі процеси та агенти."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "Встановіть цілі, ресурси, навчання та доступ."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "Перевірка обладнання"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "Здача зміни"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "Перевірка безпеки"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "Запуск робочого процесу"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "Журнал технічного обслуговування"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "запис"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "Версія"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "Подання форми"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "Ручний запис"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · Збережені записи"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "Перегляньте збережені записи та їх статус."
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine показує запуски, винятки та активні робочі процеси."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "Делегування показує, хто покриває завдання та затвердження та коли."
     }
   }
 }

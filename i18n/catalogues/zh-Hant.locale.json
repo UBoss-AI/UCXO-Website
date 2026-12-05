@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "掃描此 QR 碼取得 UCXO 應用程式"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "範例工作區"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "業主"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "期間"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "任何時間"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "卡片"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "清單"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "模組概述"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "您可以看到的所有目標"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "活動 — 跑步可以開始"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "需要恢復的運行"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "您的草稿和退回的表格"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "需要通過測試"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "與活躍的人一起制定計劃"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "可用於調度"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "正在審查中的定義"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "決定和審查的地方"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "分配給你了，還沒完成"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "等待你的決定"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "操作記錄"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "現在活躍"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "已登入的活躍用戶"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "任何業主"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "全公司"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "出口"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "分配後續行動"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "我的部門"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "證據"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "現在什麼都沒有開放"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "顯示已完成"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "搜尋 ID、標題、來源或受讓人"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "任何證據表明"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "工作流程"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "樣本表格"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "樣本文件"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "樣本記錄"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "需要恢復"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "主動定義"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "樣本用戶"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "新工作項目"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "範例工作項"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "新計劃"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "準備審查"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "範例計劃"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "沒有目標關聯"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "現場版"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "審核人"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "未命名"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "開始"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "手動啟動"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "助理工人"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "代表團"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "報告"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "回家。"
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me。"
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork. 工作。"
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "表格、記錄、文件、工作流程運行和代理。"
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. 填寫UForms中發布的表格並追蹤您的提交情況。"
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords 將操作記錄及其證據保存在一起。"
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters. UMaster。"
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. 設定您的業務運作方式。從使命和目標開始，定義目標及其所有者。"
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "打開儀表板和報告。"
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "管理您的任務和批准。"
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "開啟表格、記錄、文件、工作流程和代理程式。"
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "設定目標、資源、訓練和存取權限。"
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "設備巡檢"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "交接班"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "安全檢查"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "工作流程運行"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "維護日誌"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "記錄"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "版本"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "表格提交"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "手動記錄"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords·已儲存記錄"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "查看已儲存的記錄及其狀態。"
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine 顯示運行、異常和活動工作流程。"
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "委派顯示誰負責任務和審批以及何時負責。"
     }
   }
 }

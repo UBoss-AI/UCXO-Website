@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "برای دریافت اپلیکیشن UCXO این کد QR را اسکن کنید"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "نمونه فضای کاری"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "مالک"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "دوره"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "هر زمان"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "کارت ها"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "فهرست کنید"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "نمای کلی ماژول ها"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "همه اهداف را می توانید ببینید"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "فعال - اجراها می توانند شروع شوند"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "اجرا می شود که نیاز به بازیابی دارد"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "پیش نویس ها و فرم های برگشتی شما"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "نیاز به آزمون قبولی"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "افراد فعال برای برنامه ریزی"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "برای زمان بندی موجود است"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "تعاریف در حال بررسی"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "جایی که در مورد آن تصمیم گیری و بررسی می شود"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "به شما محول شده، تمام نشده است"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "منتظر تصمیم شما هستم"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "سوابق عملیاتی"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "اکنون فعال است"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "افراد فعال با ورود به سیستم"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "هر مالکی"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "کل شرکت"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "صادرات"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "پیگیری تعیین کنید"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "بخش های من"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "شواهد"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "فعلا چیزی باز نیست"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "نمایش کامل شد"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "شناسه، عنوان، منبع یا گیرنده جستجو"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "هر مدرکی بیان می کند"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "گردش کار"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "فرم نمونه"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "نمونه سند"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "نمونه رکورد"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "نیاز به بهبودی دارد"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "تعاریف فعال"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "کاربر نمونه"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "مورد کار جدید"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "نمونه کار"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "طرح جدید"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "آماده برای بررسی"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "نمونه طرح"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "هیچ هدفی مرتبط نیست"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "نسخه زنده"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "تایید کننده"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "نامگذاری نشده است"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "شروع می شود"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "شروع دستی"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "کارگران همکار"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "هیئت نمایندگی"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "گزارش ها"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "صفحه اصلی."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "فرم ها، سوابق، اسناد، گردش کار و عوامل."
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. فرم های منتشر شده را در UForms پر کنید و موارد ارسالی خود را پیگیری کنید."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords سوابق عملیاتی و شواهد آنها را با هم نگه می دارد."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. نحوه عملکرد کسب و کار خود را تنظیم کنید. با ماموریت و اهداف شروع کنید تا هدف و صاحب آن را تعریف کنید."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "داشبورد را باز کنید و گزارش دهید."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "وظایف و تاییدیه های خود را مدیریت کنید."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "فرم ها، سوابق، اسناد، گردش کار و نمایندگان را باز کنید."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "اهداف، منابع، آموزش و دسترسی را تنظیم کنید."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "بازرسی تجهیزات"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "تحویل شیفت"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "بررسی ایمنی"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "گردش کار اجرا شود"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "گزارش تعمیر و نگهداری"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "ضبط کنید"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "نسخه"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "ارسال فرم"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "ثبت دستی"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · سوابق ذخیره شده"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "رکوردهای ذخیره شده و وضعیت آنها را مشاهده کنید."
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine اجراها، استثناها و گردش‌های کاری فعال را نشان می‌دهد."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "تفویض اختیار نشان می دهد که چه کسی وظایف و تاییدیه ها را پوشش می دهد و چه زمانی."
     }
   }
 }

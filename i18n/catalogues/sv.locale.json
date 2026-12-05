@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "Skanna den här QR-koden för att hämta UCXO-appen"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "Exempel på arbetsyta"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "Ägare"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "Period"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "När som helst"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "Kort"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "Lista"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "Modulöversikt"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "Alla mål du kan se"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "Aktiv — körningar kan starta"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "Kör som behöver återhämtning"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "Dina utkast och returnerade formulär"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "Behöver ett godkänt test"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "Aktiva människor att planera med"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "Tillgänglig för schemaläggning"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "Definitioner i granskning"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "Där det beslutas om och granskas"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "Tilldelad till dig, inte färdig"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "Väntar på ditt beslut"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "Driftsregister"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "Aktiv nu"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "Aktiva personer med inloggning"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "Vilken ägare som helst"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "Hela företaget"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "Exportera"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "Tilldela en uppföljning"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "Mina avdelningar"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "Bevis"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "Inget öppet just nu"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "Visa avslutad"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "Sök-ID, titel, källa eller mottagare"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "Alla bevis"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "Arbetsflöde"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "Provformulär"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "Exempeldokument"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "Exempel på rekord"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "Behöver återhämtning"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "Aktiva definitioner"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "Exempel användare"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "Nytt arbetsobjekt"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "Exempel på arbetsobjekt"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "Ny plan"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "Klar för granskning"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "Exempelplan"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "Inget mål kopplat"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "Liveversion"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "Godkännare"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "Inte namngiven"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "Startar"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "Manuell start"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "Associerade arbetare"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "Delegation"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "Rapporter"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "Hem."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "Formulär, poster, dokument, arbetsflödeskörningar och agenter."
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. Fyll publicerade formulär i UForms och spåra dina bidrag."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords håller operativa register och deras bevis tillsammans."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. Ställ in hur ditt företag fungerar. Börja med uppdrag och mål för att definiera målet och dess ägare."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "Öppna instrumentpanelen och rapporter."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "Hantera dina uppgifter och godkännanden."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "Öppna formulär, poster, dokument, arbetsflöden och agenter."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "Sätt upp mål, resurser, utbildning och tillgång."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "Inspektion av utrustning"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "Skiftöverlämning"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "Säkerhetskontroll"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "Arbetsflödeskörning"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "Underhållslogg"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "Spela in"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "Version"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "Inlämning av formulär"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "Manuell registrering"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · Sparade poster"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "Se sparade poster och deras status."
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine visar körningar, undantag och aktiva arbetsflöden."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "Delegering visar vem som täcker uppgifter och godkännanden och när."
     }
   }
 }

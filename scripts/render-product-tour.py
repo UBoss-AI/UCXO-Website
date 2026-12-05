@@ -8,7 +8,7 @@ import numpy as np
 from kokoro_onnx import Kokoro
 source=json.loads(subprocess.check_output(['node','-e',"const d=require('./components/product-tour-data.ts');process.stdout.write(JSON.stringify({intro:d.productTourIntro,chapters:d.tourChapters}))"],cwd=root))
 voice=Kokoro(str(root/'.media-models/kokoro-v1.0.int8.onnx'),str(root/'.media-models/voices-v1.0.bin'))
-pronunciations={'UCXO.AI':'you see ex oh dot ay eye','UDashview':'You Dash View','U&Me':'You and Me','USpace':'You Space','UMaster':'You Master','UPingme':'You Ping Me','U-Engine':'You Engine','UApprove':'You Approve','UForms':'You Forms','URecords':'You Records','UTraining':'You Training','UUsers':'You Users','UDO':'You Do','UCXO':'U C X O','SOPs':'S O Ps','HR Master':'H R Master'}
+pronunciations={'UCXO.AI':'you see ex oh dot ay eye','UDashview':'You Dash View','U&Me':'You and Me','USpace':'You Space','UWork':'You Work','UMasters':'You Masters','UMaster':'You Master','UPingme':'You Ping Me','U-Engine':'You Engine','UApprove':'You Approve','UForms':'You Forms','URecords':'You Records','UTraining':'You Training','UUsers':'You Users','UDO':'You Do','UCXO':'U C X O','SOPs':'S O Ps','HR Master':'H R Master'}
 parts=[];cursor=0;rate=24000
 
 def render(text,minimum=0,gap=.35):

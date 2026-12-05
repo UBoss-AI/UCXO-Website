@@ -4,3 +4,19 @@
 .product-screen-dark-navigation>img{display:block;width:100%;height:auto;user-select:none}
 
 .product-screen-dark-feature{position:absolute;inset:0;display:block;width:100%;height:auto;pointer-events:none;clip-path:inset(35.7% 5.5% 20.1% 34.85% round 1.45cqw)}
+
+/* Current staging captures use the expanded application sidebar. */
+.current-product-screen{position:relative;container-type:inline-size;direction:ltr;isolation:isolate}
+.current-product-screen>img{display:block;width:100%;height:auto}
+.current-product-screen[data-theme=dark]>img:first-child{filter:invert(.88) hue-rotate(180deg)}
+.current-product-screen>.current-screen-navigation{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,100% 8%,25.1% 8%,25.1% 100%,0 100%)}
+.current-screen-labels{position:absolute;inset:0;pointer-events:none}
+.current-screen-labels span{position:absolute;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.15;font-family:system-ui,sans-serif}
+.current-product-screen[data-theme=dark] .current-screen-labels span[data-content=true]{filter:invert(.88) hue-rotate(180deg)}
+
+.current-product-screen > .current-staging-screen {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+}
+.current-product-screen > .current-staging-screen[data-loaded=true] { visibility: visible; }

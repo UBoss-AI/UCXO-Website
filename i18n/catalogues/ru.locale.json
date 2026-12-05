@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "Отсканируйте этот QR-код, чтобы получить приложение UCXO"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "Пример рабочей области"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "Владелец"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "Период"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "В любое время"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "Карты"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "Список"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "Обзор модулей"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "Все цели вы можете увидеть"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "Активный — забеги могут начинаться"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "Требует восстановления"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "Ваши черновики и возвращенные формы"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "Нужен проходной тест"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "Активные люди, с которыми можно планировать"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "Доступно для планирования"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "Определения на рассмотрении"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "Где оно принимается и рассматривается"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "Назначено вам, но не закончено"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "Ждем вашего решения"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "Операционные записи"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "Активен сейчас"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "Активные люди, вошедшие в систему"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "Любой владелец"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "Вся компания"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "Экспорт"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "Назначить наблюдение"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "Мои отделы"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "Доказательства"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "Сейчас ничего не открыто"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "Показать завершено"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "Идентификатор поиска, название, источник или правопреемник"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "Любые доказательства заявляют"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "Рабочий процесс"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "Образец формы"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "Образец документа"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "Образец записи"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "Требуется восстановление"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "Активные определения"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "Пример пользователя"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "Новый рабочий элемент"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "Пример рабочего элемента"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "Новый план"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "Готово к рассмотрению"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "Пример плана"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "Нет связанных целей"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "Живая версия"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "утверждающий"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "Не назван"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "Начинается"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "Ручной запуск"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "Ассоциированные работники"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "Делегирование"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "Отчеты"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "Домой."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "Формы, записи, документы, рабочие процессы и агенты."
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. Заполняйте опубликованные формы в UForms и отслеживайте свои заявки."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords хранит оперативные записи и их доказательства вместе."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. Настройте, как будет работать ваш бизнес. Начните с Миссии и Целей, чтобы определить цель и ее владельца."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "Откройте панель мониторинга и отчеты."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "Управляйте своими задачами и утверждениями."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "Открытые формы, записи, документы, рабочие процессы и агенты."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "Установите цели, ресурсы, обучение и доступ."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "Проверка оборудования"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "Передача смены"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "Проверка безопасности"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "Запуск рабочего процесса"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "Журнал обслуживания"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "Запись"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "Версия"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "Отправка формы"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "Ручная запись"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · Сохраненные записи"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "Просматривайте сохраненные записи и их статус."
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine показывает запуски, исключения и активные рабочие процессы."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "Делегирование показывает, кто и когда отвечает за задачи и утверждения."
     }
   }
 }

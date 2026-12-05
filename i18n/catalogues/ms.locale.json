@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "Imbas QR ini untuk mendapatkan aplikasi UCXO"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "Contoh ruang kerja"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "Pemilik"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "Tempoh"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "bila-bila masa"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "Kad"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "Senaraikan"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "Gambaran keseluruhan modul"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "Semua objektif anda boleh lihat"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "Aktif — larian boleh dimulakan"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "Larian memerlukan pemulihan"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "Draf anda dan borang yang dikembalikan"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "Perlu ujian lulus"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "Orang yang aktif untuk merancang"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "Tersedia untuk penjadualan"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "Definisi dalam semakan"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "Di mana ia diputuskan dan disemak"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "Ditugaskan kepada anda, belum selesai"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "Menunggu keputusan anda"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "Rekod operasi"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "Aktif sekarang"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "Orang aktif dengan log masuk"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "Mana-mana pemilik"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "Seluruh syarikat"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "Eksport"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "Tetapkan tindakan susulan"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "Jabatan saya"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "Bukti"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "Tiada apa yang terbuka sekarang"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "Tayangan selesai"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "ID carian, tajuk, sumber atau penerima serah hak"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "Sebarang bukti nyatakan"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "Aliran kerja"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "Contoh borang"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "Contoh dokumen"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "Contoh rekod"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "Memerlukan pemulihan"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "Definisi aktif"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "Contoh pengguna"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "Item kerja baharu"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "Contoh item kerja"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "Pelan baru"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "Sedia untuk semakan"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "Contoh pelan"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "Tiada objektif dikaitkan"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "Versi langsung"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "Pelulus"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "Tidak dinamakan"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "Bermula"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "Permulaan manual"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "Pekerja bersekutu"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "Perwakilan"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "Laporan"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "Rumah."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "Borang, rekod, dokumen, aliran kerja dan ejen."
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. Isi borang yang diterbitkan dalam UForms dan jejaki penyerahan anda."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords menyimpan rekod operasi dan buktinya bersama-sama."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. Sediakan cara perniagaan anda berfungsi. Mulakan dengan Misi dan Objektif untuk menentukan matlamat dan pemiliknya."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "Buka papan pemuka dan laporan."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "Urus tugas dan kelulusan anda."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "Buka borang, rekod, dokumen, aliran kerja dan ejen."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "Sediakan objektif, sumber, latihan dan akses."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "Pemeriksaan peralatan"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "Penyerahan syif"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "Pemeriksaan keselamatan"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "Larian aliran kerja"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "Log penyelenggaraan"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "Rekod"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "Versi"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "Penyerahan borang"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "Rekod manual"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · Rekod disimpan"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "Lihat rekod yang disimpan dan statusnya."
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine menunjukkan larian, pengecualian dan aliran kerja aktif."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "Delegasi menunjukkan siapa yang meliputi tugas dan kelulusan, dan bila."
     }
   }
 }

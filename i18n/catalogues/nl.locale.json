@@ -4668,6 +4668,314 @@
     "m_778c3a8a0cba76ee": {
       "source": "Scan this QR to get the UCXO App",
       "text": "Scan deze QR-code om de UCXO-app te downloaden"
+    },
+    "m_01822ab06c0c4d52": {
+      "source": "Sample workspace",
+      "text": "Voorbeeld werkruimte"
+    },
+    "m_4b1b8aa3608a26da": {
+      "source": "Owner",
+      "text": "Eigenaar"
+    },
+    "m_6e795d4d3cc21c5c": {
+      "source": "Period",
+      "text": "Periode"
+    },
+    "m_5e7de49a40c3d754": {
+      "source": "Any time",
+      "text": "Elk moment"
+    },
+    "m_a52fcbbc33644d31": {
+      "source": "Cards",
+      "text": "Kaarten"
+    },
+    "m_6f202f54a7b2d8fe": {
+      "source": "List",
+      "text": "Lijst"
+    },
+    "m_fba9252714e48e18": {
+      "source": "Modules overview",
+      "text": "Moduleoverzicht"
+    },
+    "m_a4e315f7ef19cb82": {
+      "source": "All objectives you can see",
+      "text": "Alle doelstellingen die u kunt zien"
+    },
+    "m_299928366d6e84ac": {
+      "source": "Active — runs can start",
+      "text": "Actief: hardlopen kan beginnen"
+    },
+    "m_f9b4297d7b15f8ed": {
+      "source": "Runs needing recovery",
+      "text": "Hardlopen die herstel nodig hebben"
+    },
+    "m_4de6cd35be013a54": {
+      "source": "Your drafts and returned forms",
+      "text": "Uw concepten en geretourneerde formulieren"
+    },
+    "m_7e03be3a527da05b": {
+      "source": "Need a passing test",
+      "text": "Een slaagtest nodig"
+    },
+    "m_e32f0646898d9037": {
+      "source": "Active people to plan with",
+      "text": "Actieve mensen om mee te plannen"
+    },
+    "m_a46be7e3fb66327c": {
+      "source": "Available for scheduling",
+      "text": "Beschikbaar voor planning"
+    },
+    "m_21bdad26387b075d": {
+      "source": "Definitions in review",
+      "text": "Definities worden beoordeeld"
+    },
+    "m_847c722eb822fe5d": {
+      "source": "Where it is decided on and reviewed",
+      "text": "Waar het wordt besloten en beoordeeld"
+    },
+    "m_8c0216a85cb25a77": {
+      "source": "Assigned to you, not finished",
+      "text": "Aan jou toegewezen, niet afgemaakt"
+    },
+    "m_3564eeaf3beabc27": {
+      "source": "Waiting on your decision",
+      "text": "Wachten op uw beslissing"
+    },
+    "m_517822d1bcd63daa": {
+      "source": "Operational records",
+      "text": "Operationele gegevens"
+    },
+    "m_441658c6e1861714": {
+      "source": "Active now",
+      "text": "Nu actief"
+    },
+    "m_2156055345a1552f": {
+      "source": "Active people with sign-in",
+      "text": "Actieve mensen met aanmelding"
+    },
+    "m_e121484a2c5054e0": {
+      "source": "Any owner",
+      "text": "Elke eigenaar"
+    },
+    "m_be9532d244fd8f88": {
+      "source": "Whole company",
+      "text": "Hele bedrijf"
+    },
+    "m_3664895579f0a7e6": {
+      "source": "Export",
+      "text": "Exporteren"
+    },
+    "m_bf79a975f1031f2b": {
+      "source": "Assign a follow-up",
+      "text": "Wijs een vervolg toe"
+    },
+    "m_b6912e0398995836": {
+      "source": "My departments",
+      "text": "Mijn afdelingen"
+    },
+    "m_03867aea70acaf4c": {
+      "source": "Evidence",
+      "text": "Bewijs"
+    },
+    "m_9d417b2beb3f2a58": {
+      "source": "Nothing open right now",
+      "text": "Er is momenteel niets open"
+    },
+    "m_2943d006bb6a3d98": {
+      "source": "Show completed",
+      "text": "Toon voltooid"
+    },
+    "m_96cbb4b83b8ee709": {
+      "source": "Search ID, title, source or assignee",
+      "text": "Zoek ID, titel, bron of rechthebbende"
+    },
+    "m_3b4eac4c0d8b0ddc": {
+      "source": "Any evidence state",
+      "text": "Elk bewijs staat"
+    },
+    "m_2e2d5c5649b718b5": {
+      "source": "Workflow",
+      "text": "Werkstroom"
+    },
+    "m_cb880fdac73b1c43": {
+      "source": "Sample form",
+      "text": "Voorbeeldformulier"
+    },
+    "m_078a0ccbc33a7c76": {
+      "source": "Sample document",
+      "text": "Voorbeelddocument"
+    },
+    "m_295dbd62da375874": {
+      "source": "Sample record",
+      "text": "Voorbeeldrecord"
+    },
+    "m_6f70fe68769c97d7": {
+      "source": "Needs recovery",
+      "text": "Herstel nodig"
+    },
+    "m_7014bc0817d51bc3": {
+      "source": "Active definitions",
+      "text": "Actieve definities"
+    },
+    "m_8f7ba72f410a5d47": {
+      "source": "Sample user",
+      "text": "Voorbeeldgebruiker"
+    },
+    "m_4b01264de9bb48fc": {
+      "source": "New work item",
+      "text": "Nieuw werkitem"
+    },
+    "m_8ef603a4db981867": {
+      "source": "Sample work item",
+      "text": "Voorbeeld werkitem"
+    },
+    "m_0e646825df9c2964": {
+      "source": "New plan",
+      "text": "Nieuw plan"
+    },
+    "m_75c2a5c81da1cad8": {
+      "source": "Ready for review",
+      "text": "Klaar voor beoordeling"
+    },
+    "m_353c980a185414ea": {
+      "source": "Sample plan",
+      "text": "Voorbeeldplan"
+    },
+    "m_f2a9e6570cafcf8a": {
+      "source": "No objective linked",
+      "text": "Geen doelstelling gekoppeld"
+    },
+    "m_d52c5865b87c9702": {
+      "source": "Live version",
+      "text": "Live-versie"
+    },
+    "m_3ebb5648c8bcb293": {
+      "source": "Approver",
+      "text": "Goedkeurder"
+    },
+    "m_49d90445ad7ec73d": {
+      "source": "Not named",
+      "text": "Niet genoemd"
+    },
+    "m_96dbedeca7dfb7fa": {
+      "source": "Starts",
+      "text": "Begint"
+    },
+    "m_444bc7122afb3db9": {
+      "source": "Manual start",
+      "text": "Handmatig starten"
+    },
+    "m_2e38f819183d3c8b": {
+      "source": "Associate workers",
+      "text": "Geassocieerde werknemers"
+    },
+    "m_a6d910ba93b7f894": {
+      "source": "Delegation",
+      "text": "delegatie"
+    },
+    "m_dacca3cba3f346a4": {
+      "source": "Reports",
+      "text": "Rapporten"
+    },
+    "m_ff013b3f9d3a1652": {
+      "source": "Home.",
+      "text": "Thuis."
+    },
+    "m_4cd80c9059976f44": {
+      "source": "U&Me.",
+      "text": "U&Me."
+    },
+    "m_33ccb0c93507b871": {
+      "source": "UWork.",
+      "text": "UWork. UWerk."
+    },
+    "m_227e64593ea97e75": {
+      "source": "Forms, records, documents, workflow runs, and agents.",
+      "text": "Formulieren, records, documenten, workflowruns en agenten."
+    },
+    "m_5ece80caa5e77ead": {
+      "source": "UWork. Fill published forms in UForms and track your submissions.",
+      "text": "UWork. Vul gepubliceerde formulieren in UForms in en volg uw inzendingen."
+    },
+    "m_2a544593ce4d2544": {
+      "source": "URecords keeps operational records and their evidence together.",
+      "text": "URecords houdt operationele gegevens en hun bewijsmateriaal bij elkaar."
+    },
+    "m_eed568e730f9c1cd": {
+      "source": "UMasters.",
+      "text": "UMasters. UMaster's."
+    },
+    "m_ddcfa4f9c2a6995d": {
+      "source": "UMasters. Set up how your business works. Start with Mission and Objectives to define the goal and its owner.",
+      "text": "UMasters. Stel in hoe uw bedrijf werkt. Begin met Missie en Doelstellingen om het doel en de eigenaar ervan te definiëren."
+    },
+    "m_3540baf54af5a3c7": {
+      "source": "Open the dashboard and reports.",
+      "text": "Open het dashboard en de rapporten."
+    },
+    "m_390c13922e4e8624": {
+      "source": "Manage your tasks and approvals.",
+      "text": "Beheer uw taken en goedkeuringen."
+    },
+    "m_6fd45134ce11b71b": {
+      "source": "Open forms, records, documents, workflows, and agents.",
+      "text": "Open formulieren, records, documenten, workflows en agenten."
+    },
+    "m_c17cdfc5b16c4276": {
+      "source": "Set up objectives, resources, training, and access.",
+      "text": "Stel doelstellingen, middelen, training en toegang in."
+    },
+    "m_412b29024acb1422": {
+      "source": "Equipment inspection",
+      "text": "Inspectie van apparatuur"
+    },
+    "m_9f45e0b69dc2d1d6": {
+      "source": "Shift handover",
+      "text": "Overdracht van de ploeg"
+    },
+    "m_e92cb2cbf3e23ee1": {
+      "source": "Safety check",
+      "text": "Veiligheidscontrole"
+    },
+    "m_d6d341d3854e3044": {
+      "source": "Workflow run",
+      "text": "Workflow uitgevoerd"
+    },
+    "m_eb17bf709a64ced7": {
+      "source": "Maintenance log",
+      "text": "Onderhoudslogboek"
+    },
+    "m_bfdd510698ef3ccb": {
+      "source": "Record",
+      "text": "Opnemen"
+    },
+    "m_dd167905de0defca": {
+      "source": "Version",
+      "text": "Versie"
+    },
+    "m_2e84a1afd9bc4c44": {
+      "source": "Form submission",
+      "text": "Formulier indienen"
+    },
+    "m_fd8ebe7c700e6656": {
+      "source": "Manual record",
+      "text": "Handmatig opnemen"
+    },
+    "m_df4686c629893109": {
+      "source": "URecords · Saved records",
+      "text": "URecords · Opgeslagen records"
+    },
+    "m_6797631793598e5e": {
+      "source": "See saved records and their status.",
+      "text": "Bekijk opgeslagen records en hun status."
+    },
+    "m_bf3c2e10ab02f971": {
+      "source": "UEngine shows runs, exceptions, and active workflows.",
+      "text": "UEngine toont runs, uitzonderingen en actieve workflows."
+    },
+    "m_5cfac222c669e808": {
+      "source": "Delegation shows who covers tasks and approvals, and when.",
+      "text": "Delegatie laat zien wie taken en goedkeuringen uitvoert, en wanneer."
     }
   }
 }
