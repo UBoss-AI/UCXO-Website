@@ -1,0 +1,49 @@
+.pitch-hero {
+  min-height: min(680px, 95svh);
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(230px, .65fr);
+  align-items: center;
+  gap: clamp(32px, 7vw, 115px);
+  padding-block: clamp(138px, 16vw, 230px) clamp(56px, 9vw, 125px);
+  background: radial-gradient(ellipse at 84% 27%, #3a18554f, transparent 61%);
+}
+.pitch-hero h1 { font-size: clamp(35px, 5.25vw, 86px); line-height: 1.03; letter-spacing: -.058em; margin: 20px 0; }
+.pitch-one-liner { color: #ded0eb; max-width: 640px; font-size: clamp(17px, 2vw, 26px); line-height: 1.5; }
+.pitch-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-block-start: 24px; }
+.pitch-actions .button { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.pitch-secondary { color: #e4d3f1; border: 1px solid #735396; background: #2a1739; }
+.pitch-promises { list-style: none; padding: 0; margin: 0; border-block: 1px solid #68487c; }
+.pitch-promises li { display: flex; align-items: center; gap: 14px; padding: 20px 4px; color: #ece1f6; }
+.pitch-promises li + li { border-block-start: 1px solid #422951; }
+.pitch-promises svg, .pitch-module > svg { color: #c585ff; flex-shrink: 0; }
+.pitch-modules, .pitch-industries, .pitch-erp { padding-block: clamp(42px, 7vw, 105px); }
+.pitch-modules h2, .pitch-industries h2, .pitch-erp h2 { font-size: clamp(28px, 4vw, 56px); letter-spacing: -.04em; line-height: 1.13; margin-bottom: 28px; }
+.pitch-module-grid, .pitch-industry-grid { display: grid; gap: 14px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.pitch-industry-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pitch-module { border: 1px solid #4a315e; border-radius: 12px; padding: 22px; background: #130c1d; overflow-wrap: anywhere; }
+.pitch-module h3 { font-size: 21px; margin: 12px 0 8px; }
+.pitch-module p, .pitch-erp p, .pitch-modules-note { color: #c2b2cc; line-height: 1.6; }
+.pitch-module .pitch-module-title { color: #eadbf6; margin-bottom: 6px; font-weight: 600; }
+.pitch-modules-note { margin-top: 18px; }
+.pitch-erp { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 24px; }
+.pitch-erp .text-action { margin-top: 18px; }
+.pitch-erp .eyebrow { margin-bottom: 10px; }
+@media (max-width: 900px) { .pitch-module-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 700px) {
+  .pitch-hero { grid-template-columns: minmax(0,1fr); gap: 28px; min-height: 0; padding-block-start: 112px; }
+  .pitch-promises li { padding-block: 12px; }
+  .pitch-industry-grid, .pitch-erp { grid-template-columns: minmax(0,1fr); }
+  .pitch-module { padding: 14px; }
+  .pitch-module h3 { font-size: 17px; }
+}
+
+.footer-contact { display: flex; flex-wrap: wrap; gap: 9px 18px; padding-block: 20px; color: #dbcbe8; font-size: 13px; }
+.footer-contact a:hover { color: #fff; }
+.client-context { max-width: 1760px; margin: 0 auto; padding-inline: 0; list-style: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 20px; color: #bcadc7; font-size: 13px; padding-block: 12px; }
+.client-context strong { color: #eee2f5; }
+
+.privacy-page{max-width:54rem;padding-block:clamp(8rem,12vw,11rem) clamp(4rem,8vw,8rem)}
+.privacy-page h1{font-size:clamp(2.6rem,6vw,4.75rem);line-height:1.05;margin:0 0 1.3rem}
+.privacy-page h2{font-size:1.25rem;margin:2rem 0 .55rem}
+.privacy-page p{color:#c7b8d3;line-height:1.65}
+.privacy-page a{text-decoration:underline;text-underline-offset:.2em}

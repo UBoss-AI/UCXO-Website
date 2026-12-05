@@ -1885,10 +1885,6 @@
       "source": "Prefer email?",
       "text": "Thích email hơn?"
     },
-    "m_4654a8b856c3d84a": {
-      "source": "info@ubossai.com",
-      "text": "info@ubossai.com"
-    },
     "m_d7b726f9014133a7": {
       "source": "PERSONAL DEMO",
       "text": "DEMO CÁ NHÂN"
@@ -4976,6 +4972,398 @@
     "m_5cfac222c669e808": {
       "source": "Delegation shows who covers tasks and approvals, and when.",
       "text": "Ủy quyền cho biết ai sẽ thực hiện các nhiệm vụ và phê duyệt cũng như khi nào."
+    },
+    "m_13296469a040b167": {
+      "source": "Interest: {value}",
+      "text": "Lãi suất: {value}"
+    },
+    "m_32ee720859533956": {
+      "source": "Current ERP: {value}",
+      "text": "ERP hiện tại: {value}"
+    },
+    "m_397efe48ed06d8fa": {
+      "source": "I’m interested in",
+      "text": "tôi quan tâm đến"
+    },
+    "m_1c0a3f390f2db076": {
+      "source": "A demo",
+      "text": "Bản demo"
+    },
+    "m_8052e64cb5e802a9": {
+      "source": "A 30-day pilot",
+      "text": "Thí điểm 30 ngày"
+    },
+    "m_555c0c7cbf086c05": {
+      "source": "A partnership",
+      "text": "Một quan hệ đối tác"
+    },
+    "m_c511e4521b37dc56": {
+      "source": "Current ERP",
+      "text": "ERP hiện tại"
+    },
+    "m_e016fa2dbd8d4ca7": {
+      "source": "Select if applicable",
+      "text": "Chọn nếu có"
+    },
+    "m_4b0a8cbe6776e921": {
+      "source": "Other ERP",
+      "text": "ERP khác"
+    },
+    "m_f5a98902c4484a35": {
+      "source": "No ERP",
+      "text": "Không có ERP"
+    },
+    "m_ba445cff3898a3f2": {
+      "source": "Privacy policy",
+      "text": "Chính sách bảo mật"
+    },
+    "m_76c86c4c32432be3": {
+      "source": "Modules",
+      "text": "Mô-đun"
+    },
+    "m_5dab502bfba3c3df": {
+      "source": "Partners",
+      "text": "Đối tác"
+    },
+    "m_39eb16d16ce1f032": {
+      "source": "sales@ubossai.com",
+      "text": "sales@ubossai.com"
+    },
+    "m_67fb07c493a6533f": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™.",
+      "text": "UCXO.ai™ là sản phẩm của UBOSS AI™."
+    },
+    "m_f41c78c518a17bf0": {
+      "source": "UCXO.ai™ home",
+      "text": "UCXO.ai™ nhà"
+    },
+    "m_1f97f8366d381e4d": {
+      "source": "by UBOSS AI™",
+      "text": "bởi UBOSS AI™"
+    },
+    "m_86e3ce8aa1465eb1": {
+      "source": "Start a 30-day pilot",
+      "text": "Bắt đầu thí điểm 30 ngày"
+    },
+    "m_689a870091140ecf": {
+      "source": "Read the case study",
+      "text": "Đọc nghiên cứu trường hợp"
+    },
+    "m_55a2c81987d15318": {
+      "source": "Business Mission Management",
+      "text": "Quản lý sứ mệnh kinh doanh"
+    },
+    "m_4464f9e5aa1e0ac2": {
+      "source": "Set business objectives and connect them to owners, plans, and outcomes.",
+      "text": "Đặt mục tiêu kinh doanh và kết nối chúng với chủ sở hữu, kế hoạch và kết quả."
+    },
+    "m_504f883a1692a0d4": {
+      "source": "Workflow Execution",
+      "text": "Thực thi quy trình làm việc"
+    },
+    "m_d424e4e08c7ba8c3": {
+      "source": "Run approved workflows and track progress, exceptions, and handoffs.",
+      "text": "Chạy quy trình công việc đã được phê duyệt và theo dõi tiến độ, ngoại lệ và chuyển giao."
+    },
+    "m_481743066eda7cd2": {
+      "source": "Work Notifications",
+      "text": "Thông báo công việc"
+    },
+    "m_1ec319689fa9d55d": {
+      "source": "Send reminders, escalations, and conversations to the people responsible for the work.",
+      "text": "Gửi lời nhắc, báo cáo và cuộc trò chuyện tới những người chịu trách nhiệm về công việc."
+    },
+    "m_a3206c30cb7d9027": {
+      "source": "Smart Task Management",
+      "text": "Quản lý tác vụ thông minh"
+    },
+    "m_2e1043dfea41a3d0": {
+      "source": "Give people a clear place to receive, complete, and track assigned tasks.",
+      "text": "Cung cấp cho mọi người một nơi rõ ràng để nhận, hoàn thành và theo dõi các nhiệm vụ được giao."
+    },
+    "m_298e1a802d8cbc13": {
+      "source": "Digital Records",
+      "text": "Bản ghi kỹ thuật số"
+    },
+    "m_1cfb732c4281a303": {
+      "source": "Keep completed forms, decisions, and workflow evidence together.",
+      "text": "Giữ các biểu mẫu, quyết định và bằng chứng quy trình làm việc đã hoàn thành cùng nhau."
+    },
+    "m_bfdc78bbdd8e3997": {
+      "source": "Digital Forms",
+      "text": "Biểu mẫu kỹ thuật số"
+    },
+    "m_e971b7215f5b9c3c": {
+      "source": "Capture structured information and use it to start or advance a workflow.",
+      "text": "Nắm bắt thông tin có cấu trúc và sử dụng nó để bắt đầu hoặc nâng cao quy trình làm việc."
+    },
+    "m_dfa1060efd77c9f2": {
+      "source": "Approval Workflow Automation",
+      "text": "Tự động hóa quy trình phê duyệt"
+    },
+    "m_9d7a8476a0167a4a": {
+      "source": "Automate hierarchy-based approvals for faster, transparent, and accountable decisions.",
+      "text": "Tự động hóa hoạt động phê duyệt dựa trên hệ thống phân cấp để đưa ra quyết định nhanh hơn, minh bạch và có trách nhiệm hơn."
+    },
+    "m_5f78edbd9038883b": {
+      "source": "Business Visibility",
+      "text": "Tầm nhìn doanh nghiệp"
+    },
+    "m_4d8c1bb214c4a3e6": {
+      "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
+      "text": "Xem mức độ ưu tiên, nhiệm vụ, phê duyệt và tiến độ công việc trong một không gian làm việc."
+    },
+    "m_60ea11af2cae4bb4": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
+      "text": "UCXO.ai™ — Nền tảng AI tác nhân toàn diện"
+    },
+    "m_bce232502c498c43": {
+      "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
+      "text": "Một nền tảng thông minh. Quy trình làm việc thông minh hơn. Hiệu suất kinh doanh tốt hơn."
+    },
+    "m_7d34b26b6427bdae": {
+      "source": "Watch the workflow explainer",
+      "text": "Xem phần giải thích quy trình làm việc"
+    },
+    "m_2d548f31dfd557ad": {
+      "source": "Enhanced Visibility",
+      "text": "Khả năng hiển thị nâng cao"
+    },
+    "m_6f52f425453aa3c9": {
+      "source": "Intelligent Control",
+      "text": "Điều khiển thông minh"
+    },
+    "m_7a978b605e4e186e": {
+      "source": "Seamless Process Automation",
+      "text": "Tự động hóa quy trình liền mạch"
+    },
+    "m_d59921d83a6eba97": {
+      "source": "The 8 modules of UCXO.ai™",
+      "text": "8 mô-đun của UCXO.ai™"
+    },
+    "m_8c8d734786818909": {
+      "source": "Plus UTraining, Work Planner, Engine Planner and the Masters for setup.",
+      "text": "Ngoài ra UTraining, Công cụ lập kế hoạch công việc, Engine Planner và Chuyên gia thiết lập."
+    },
+    "m_70e435b936266168": {
+      "source": "Workflows by industry",
+      "text": "Quy trình làm việc theo ngành"
+    },
+    "m_7a57416d74a94cfc": {
+      "source": "Pharma and medical devices",
+      "text": "Dược phẩm và thiết bị y tế"
+    },
+    "m_5bbd0dee3e3eaaa1": {
+      "source": "SOP revision and training",
+      "text": "Sửa đổi và đào tạo SOP"
+    },
+    "m_e5a1a519a1a74c75": {
+      "source": "Route revised procedures for approval, then assign training and keep the completion evidence.",
+      "text": "Lộ trình các thủ tục sửa đổi để phê duyệt, sau đó phân công đào tạo và lưu giữ bằng chứng hoàn thành."
+    },
+    "m_c6838ed989fd7d93": {
+      "source": "Manufacturing",
+      "text": "Sản xuất"
+    },
+    "m_c9f388a0b41a0bda": {
+      "source": "Production planning",
+      "text": "Lập kế hoạch sản xuất"
+    },
+    "m_52aebf9ca2e34f2a": {
+      "source": "Connect readiness checks, work assignments, and production handoffs.",
+      "text": "Kết nối kiểm tra mức độ sẵn sàng, phân công công việc và bàn giao sản xuất."
+    },
+    "m_bf4ddd2b64d21649": {
+      "source": "Purchasing and quality",
+      "text": "Mua hàng và chất lượng"
+    },
+    "m_ba50b672bff5b994": {
+      "source": "Purchase and quality approvals",
+      "text": "Mua hàng và phê duyệt chất lượng"
+    },
+    "m_c42bab28e1aa2195": {
+      "source": "Send requests to the right approver with the records they need to decide.",
+      "text": "Gửi yêu cầu đến đúng người phê duyệt kèm theo hồ sơ họ cần quyết định."
+    },
+    "m_85452b271332d73a": {
+      "source": "ERP users and implementation partners",
+      "text": "Người dùng ERP và đối tác triển khai"
+    },
+    "m_65f73443f3a18be0": {
+      "source": "Works alongside SAP and Oracle",
+      "text": "Hoạt động cùng với SAP và Oracle"
+    },
+    "m_48361ec72490876c": {
+      "source": "Keep SAP or Oracle for your system of record. Use UCXO.ai™ to coordinate the forms, tasks, approvals, and handoffs around it. We can discuss the integration points your workflow needs.",
+      "text": "Giữ SAP hoặc Oracle cho hệ thống hồ sơ của bạn. Sử dụng UCXO.ai™ để điều phối các biểu mẫu, nhiệm vụ, phê duyệt và chuyển giao xung quanh nó. Chúng ta có thể thảo luận về các điểm tích hợp mà quy trình làm việc của bạn cần."
+    },
+    "m_66a18f4d2672008d": {
+      "source": "Become a partner",
+      "text": "Trở thành đối tác"
+    },
+    "m_81ac457f6f2c1650": {
+      "source": "UObjective (Mission & Objectives) connects committed work and resources through Work Planner and Engine Planner.",
+      "text": "UObjective (Sứ mệnh & Mục tiêu) kết nối công việc và nguồn lực đã cam kết thông qua Công cụ lập kế hoạch công việc và Engine Planner."
+    },
+    "m_c508518efd30573f": {
+      "source": "How UCXO.ai™ works",
+      "text": "UCXO.ai™ hoạt động như thế nào"
+    },
+    "m_a0300717ba55d3c9": {
+      "source": "See UCXO.ai™ with a workflow from your business.",
+      "text": "Xem UCXO.ai™ với quy trình làm việc từ doanh nghiệp của bạn."
+    },
+    "m_69c29fa37599edb1": {
+      "source": "Schedule with Pranav Singh",
+      "text": "Lên lịch với Pranav Singh"
+    },
+    "m_9b4fcae3703dd368": {
+      "source": "Contact us for a time during UK, European, or US business hours.",
+      "text": "Hãy liên hệ với chúng tôi trong giờ làm việc của Vương quốc Anh, Châu Âu hoặc Hoa Kỳ trong thời gian chờ đợi."
+    },
+    "m_9d86159047779dc9": {
+      "source": "UObjective — Business Mission Management",
+      "text": "UObjective — Quản lý sứ mệnh kinh doanh"
+    },
+    "m_81b325c6a81b2059": {
+      "source": "UDo — Smart Task Management",
+      "text": "UDo — Quản lý tác vụ thông minh"
+    },
+    "m_80bb18a34dfb3e8c": {
+      "source": "See UCXO.ai™ in action.",
+      "text": "Xem UCXO.ai™ đang hoạt động."
+    },
+    "m_807df229794f05f9": {
+      "source": "This notice describes how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "Thông báo này mô tả cách trang web UCXO.ai™ xử lý các yêu cầu demo và tùy chọn ngôn ngữ."
+    },
+    "m_20d951fe30a8fd10": {
+      "source": "Demo enquiries",
+      "text": "Yêu cầu demo"
+    },
+    "m_4a208be7a1e13a6e": {
+      "source": "The demo form prepares a message in your email app. If you send it, UBOSS AI™ receives the contact, company, and workflow details you choose to share. We use those details to reply, arrange a demo, and discuss the next steps you request.",
+      "text": "Biểu mẫu demo chuẩn bị một tin nhắn trong ứng dụng email của bạn. Nếu bạn gửi nó, UBOSS AI™ sẽ nhận được thông tin chi tiết về liên hệ, công ty và quy trình làm việc mà bạn chọn chia sẻ. Chúng tôi sử dụng những thông tin chi tiết đó để trả lời, sắp xếp bản demo và thảo luận về các bước tiếp theo mà bạn yêu cầu."
+    },
+    "m_fecdc1f70c03ff2b": {
+      "source": "Language preferences",
+      "text": "Tùy chọn ngôn ngữ"
+    },
+    "m_3646ddb64e3836e5": {
+      "source": "The site saves your language choice in your browser. If you change languages while filling in the form, the site temporarily keeps the draft in that browser tab.",
+      "text": "Trang web lưu lựa chọn ngôn ngữ của bạn trong trình duyệt của bạn. Nếu bạn thay đổi ngôn ngữ trong khi điền vào biểu mẫu, trang web sẽ tạm thời giữ bản nháp trong tab trình duyệt đó."
+    },
+    "m_2b5c3d26721ae9c3": {
+      "source": "Contact",
+      "text": "Liên hệ"
+    },
+    "m_1d87f02be125a405": {
+      "source": "For questions about your enquiry or to request a correction or deletion, email",
+      "text": "Đối với các câu hỏi về yêu cầu của bạn hoặc yêu cầu chỉnh sửa hoặc xóa, hãy gửi email"
+    },
+    "m_c55b4256b37d5d64": {
+      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
+      "text": "UCXO.AI — Nền tảng AI tác nhân toàn diện dành cho doanh nghiệp"
+    },
+    "m_c60dff45c48a5f61": {
+      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI là một nền tảng AI dành cho doanh nghiệp. Quản lý các SOP và tài liệu, tự động hóa quy trình phê duyệt cũng như kết nối các biểu mẫu và hồ sơ kỹ thuật số."
+    },
+    "m_1df4593cf0bd8774": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
+      "text": "UCXO.ai™ — Nền tảng AI tác nhân toàn diện của UBOSS AI™"
+    },
+    "m_1ac34adf7388fd2e": {
+      "source": "Book a demo — UCXO.ai™",
+      "text": "Đặt bản demo — UCXO.ai™"
+    },
+    "m_5013432203659d93": {
+      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
+      "text": "Yêu cầu bản demo UCXO.ai™ hoặc bản thử nghiệm 30 ngày và mang đến quy trình làm việc từ doanh nghiệp của bạn."
+    },
+    "m_afed34b534c085c1": {
+      "source": "How it works — UCXO.ai™",
+      "text": "Cách thức hoạt động — UCXO.ai™"
+    },
+    "m_ad46378d810681b0": {
+      "source": "Privacy policy — UCXO.ai™",
+      "text": "Chính sách bảo mật — UCXO.ai™"
+    },
+    "m_62db12c43759a86c": {
+      "source": "Learn how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "Tìm hiểu cách trang web UCXO.ai™ xử lý các yêu cầu demo và tùy chọn ngôn ngữ."
+    },
+    "m_44fba5804ad44187": {
+      "source": "Who is UCXO.ai™ for?",
+      "text": "UCXO.ai™ dành cho ai?"
+    },
+    "m_6778b5274f888051": {
+      "source": "For business owners, operations leaders, and teams coordinating procedures, approvals, and records across departments.",
+      "text": "Dành cho chủ doanh nghiệp, lãnh đạo hoạt động và các nhóm điều phối các thủ tục, phê duyệt và hồ sơ giữa các phòng ban."
+    },
+    "m_5f11be2919493744": {
+      "source": "Does it work with SAP or Oracle?",
+      "text": "Nó có hoạt động với SAP hoặc Oracle không?"
+    },
+    "m_f0323972df573a68": {
+      "source": "UCXO.ai™ works alongside an ERP. Discuss your existing systems and integration needs during the demo.",
+      "text": "UCXO.ai™ hoạt động cùng với ERP. Thảo luận về các hệ thống hiện có và nhu cầu tích hợp của bạn trong buổi demo."
+    },
+    "m_5feeeeb5d1dfd82a": {
+      "source": "How do I start?",
+      "text": "Tôi phải bắt đầu như thế nào?"
+    },
+    "m_b94880c6c8b8ee99": {
+      "source": "Book a demo or ask about a 30-day pilot.",
+      "text": "Đặt bản demo hoặc hỏi về chương trình thí điểm 30 ngày."
+    },
+    "m_a10a53854bca1823": {
+      "source": "See the product in action",
+      "text": "Xem sản phẩm đang hoạt động"
+    },
+    "m_69db1583c0e26968": {
+      "source": "Discuss a pilot",
+      "text": "Thảo luận về một phi công"
+    },
+    "m_a1e31ce5d4120783": {
+      "source": "Choose one workflow to try with your team.",
+      "text": "Chọn một quy trình làm việc để thử với nhóm của bạn."
+    },
+    "m_118fc93037ad876c": {
+      "source": "SOPs, approvals, and training",
+      "text": "SOP, phê duyệt và đào tạo"
+    },
+    "m_dd84425b72da12c6": {
+      "source": "LinkedIn",
+      "text": "LinkedIn"
+    },
+    "m_bad57ef7837c8e6b": {
+      "source": "Instagram",
+      "text": "Instagram"
+    },
+    "m_fb7accfff8c6f8ea": {
+      "source": "YouTube",
+      "text": "YouTube"
+    },
+    "m_6a40edf1fc87a29f": {
+      "source": "WhatsApp",
+      "text": "WhatsApp"
+    },
+    "m_5a06b98b21528d30": {
+      "source": "SAP",
+      "text": "SAP"
+    },
+    "m_dc7620ebfc35d54e": {
+      "source": "Oracle",
+      "text": "Oracle"
+    },
+    "m_0539b197f030b70c": {
+      "source": "Pranav Singh",
+      "text": "Pranav Singh"
+    },
+    "m_ba79363a52e5343a": {
+      "source": "SPM Medicare",
+      "text": "SPM Medicare"
     }
   }
 }

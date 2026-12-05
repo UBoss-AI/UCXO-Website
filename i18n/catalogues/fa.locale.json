@@ -1881,10 +1881,6 @@
       "source": "Prefer email?",
       "text": "ایمیل را ترجیح می دهید؟"
     },
-    "m_4654a8b856c3d84a": {
-      "source": "info@ubossai.com",
-      "text": "info@ubossai.com"
-    },
     "m_d7b726f9014133a7": {
       "source": "PERSONAL DEMO",
       "text": "دموی شخصی"
@@ -4976,6 +4972,398 @@
     "m_5cfac222c669e808": {
       "source": "Delegation shows who covers tasks and approvals, and when.",
       "text": "تفویض اختیار نشان می دهد که چه کسی وظایف و تاییدیه ها را پوشش می دهد و چه زمانی."
+    },
+    "m_13296469a040b167": {
+      "source": "Interest: {value}",
+      "text": "علاقه: {value}"
+    },
+    "m_32ee720859533956": {
+      "source": "Current ERP: {value}",
+      "text": "ERP فعلی: {value}"
+    },
+    "m_397efe48ed06d8fa": {
+      "source": "I’m interested in",
+      "text": "من علاقه مند هستم"
+    },
+    "m_1c0a3f390f2db076": {
+      "source": "A demo",
+      "text": "یک نسخه ی نمایشی"
+    },
+    "m_8052e64cb5e802a9": {
+      "source": "A 30-day pilot",
+      "text": "یک خلبان 30 روزه"
+    },
+    "m_555c0c7cbf086c05": {
+      "source": "A partnership",
+      "text": "یک مشارکت"
+    },
+    "m_c511e4521b37dc56": {
+      "source": "Current ERP",
+      "text": "ERP فعلی"
+    },
+    "m_e016fa2dbd8d4ca7": {
+      "source": "Select if applicable",
+      "text": "در صورت امکان انتخاب کنید"
+    },
+    "m_4b0a8cbe6776e921": {
+      "source": "Other ERP",
+      "text": "ERP دیگر"
+    },
+    "m_f5a98902c4484a35": {
+      "source": "No ERP",
+      "text": "بدون ERP"
+    },
+    "m_ba445cff3898a3f2": {
+      "source": "Privacy policy",
+      "text": "سیاست حفظ حریم خصوصی"
+    },
+    "m_76c86c4c32432be3": {
+      "source": "Modules",
+      "text": "ماژول ها"
+    },
+    "m_5dab502bfba3c3df": {
+      "source": "Partners",
+      "text": "شرکا"
+    },
+    "m_39eb16d16ce1f032": {
+      "source": "sales@ubossai.com",
+      "text": "sales@ubossai.com"
+    },
+    "m_67fb07c493a6533f": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™.",
+      "text": "UCXO.ai™ محصول UBOSS AI™ است."
+    },
+    "m_f41c78c518a17bf0": {
+      "source": "UCXO.ai™ home",
+      "text": "UCXO.ai™ خانه"
+    },
+    "m_1f97f8366d381e4d": {
+      "source": "by UBOSS AI™",
+      "text": "توسط UBOSS AI™"
+    },
+    "m_86e3ce8aa1465eb1": {
+      "source": "Start a 30-day pilot",
+      "text": "یک پایلوت 30 روزه را شروع کنید"
+    },
+    "m_689a870091140ecf": {
+      "source": "Read the case study",
+      "text": "مطالعه موردی را بخوانید"
+    },
+    "m_55a2c81987d15318": {
+      "source": "Business Mission Management",
+      "text": "مدیریت ماموریت تجاری"
+    },
+    "m_4464f9e5aa1e0ac2": {
+      "source": "Set business objectives and connect them to owners, plans, and outcomes.",
+      "text": "اهداف تجاری را تعیین کنید و آنها را به مالکان، برنامه ها و نتایج مرتبط کنید."
+    },
+    "m_504f883a1692a0d4": {
+      "source": "Workflow Execution",
+      "text": "اجرای گردش کار"
+    },
+    "m_d424e4e08c7ba8c3": {
+      "source": "Run approved workflows and track progress, exceptions, and handoffs.",
+      "text": "گردش کار تایید شده را اجرا کنید و پیشرفت، استثناها و دستکاری ها را پیگیری کنید."
+    },
+    "m_481743066eda7cd2": {
+      "source": "Work Notifications",
+      "text": "اطلاعیه های کاری"
+    },
+    "m_1ec319689fa9d55d": {
+      "source": "Send reminders, escalations, and conversations to the people responsible for the work.",
+      "text": "یادآوری ها، تشدیدها و مکالمات را برای افراد مسئول کار ارسال کنید."
+    },
+    "m_a3206c30cb7d9027": {
+      "source": "Smart Task Management",
+      "text": "مدیریت وظایف هوشمند"
+    },
+    "m_2e1043dfea41a3d0": {
+      "source": "Give people a clear place to receive, complete, and track assigned tasks.",
+      "text": "به افراد مکانی واضح برای دریافت، تکمیل و پیگیری وظایف محول شده بدهید."
+    },
+    "m_298e1a802d8cbc13": {
+      "source": "Digital Records",
+      "text": "سوابق دیجیتال"
+    },
+    "m_1cfb732c4281a303": {
+      "source": "Keep completed forms, decisions, and workflow evidence together.",
+      "text": "فرم های تکمیل شده، تصمیمات و مدارک گردش کار را با هم نگه دارید."
+    },
+    "m_bfdc78bbdd8e3997": {
+      "source": "Digital Forms",
+      "text": "فرم های دیجیتال"
+    },
+    "m_e971b7215f5b9c3c": {
+      "source": "Capture structured information and use it to start or advance a workflow.",
+      "text": "اطلاعات ساختاریافته را ضبط کنید و از آن برای شروع یا پیشبرد یک گردش کار استفاده کنید."
+    },
+    "m_dfa1060efd77c9f2": {
+      "source": "Approval Workflow Automation",
+      "text": "تأیید اتوماسیون گردش کار"
+    },
+    "m_9d7a8476a0167a4a": {
+      "source": "Automate hierarchy-based approvals for faster, transparent, and accountable decisions.",
+      "text": "تأییدیه های مبتنی بر سلسله مراتب را برای تصمیم گیری های سریع تر، شفاف و پاسخگو به طور خودکار انجام دهید."
+    },
+    "m_5f78edbd9038883b": {
+      "source": "Business Visibility",
+      "text": "دید کسب و کار"
+    },
+    "m_4d8c1bb214c4a3e6": {
+      "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
+      "text": "اولویت ها، وظایف، تاییدیه ها و پیشرفت گردش کار را در یک فضای کاری مشاهده کنید."
+    },
+    "m_60ea11af2cae4bb4": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
+      "text": "UCXO.ai™ - یک پلتفرم هوش مصنوعی عامل کل نگر"
+    },
+    "m_bce232502c498c43": {
+      "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
+      "text": "یک پلتفرم هوشمند گردش کار هوشمندتر عملکرد تجاری بهتر"
+    },
+    "m_7d34b26b6427bdae": {
+      "source": "Watch the workflow explainer",
+      "text": "توضیح دهنده گردش کار را تماشا کنید"
+    },
+    "m_2d548f31dfd557ad": {
+      "source": "Enhanced Visibility",
+      "text": "دید تقویت شده"
+    },
+    "m_6f52f425453aa3c9": {
+      "source": "Intelligent Control",
+      "text": "کنترل هوشمند"
+    },
+    "m_7a978b605e4e186e": {
+      "source": "Seamless Process Automation",
+      "text": "اتوماسیون فرآیند بدون درز"
+    },
+    "m_d59921d83a6eba97": {
+      "source": "The 8 modules of UCXO.ai™",
+      "text": "8 ماژول UCXO.ai™"
+    },
+    "m_8c8d734786818909": {
+      "source": "Plus UTraining, Work Planner, Engine Planner and the Masters for setup.",
+      "text": "به علاوه UTraining، Work Planner، Engine Planner و Masters برای راه‌اندازی."
+    },
+    "m_70e435b936266168": {
+      "source": "Workflows by industry",
+      "text": "گردش کار بر اساس صنعت"
+    },
+    "m_7a57416d74a94cfc": {
+      "source": "Pharma and medical devices",
+      "text": "داروسازی و تجهیزات پزشکی"
+    },
+    "m_5bbd0dee3e3eaaa1": {
+      "source": "SOP revision and training",
+      "text": "بازنگری و آموزش SOP"
+    },
+    "m_e5a1a519a1a74c75": {
+      "source": "Route revised procedures for approval, then assign training and keep the completion evidence.",
+      "text": "روش‌های اصلاح شده را برای تأیید مسیریابی کنید، سپس آموزش اختصاص دهید و مدارک تکمیل را نگه دارید."
+    },
+    "m_c6838ed989fd7d93": {
+      "source": "Manufacturing",
+      "text": "تولید"
+    },
+    "m_c9f388a0b41a0bda": {
+      "source": "Production planning",
+      "text": "برنامه ریزی تولید"
+    },
+    "m_52aebf9ca2e34f2a": {
+      "source": "Connect readiness checks, work assignments, and production handoffs.",
+      "text": "بررسی های آمادگی، تکالیف کاری و تحویل تولید را به هم وصل کنید."
+    },
+    "m_bf4ddd2b64d21649": {
+      "source": "Purchasing and quality",
+      "text": "خرید و کیفیت"
+    },
+    "m_ba50b672bff5b994": {
+      "source": "Purchase and quality approvals",
+      "text": "تاییدیه های خرید و کیفیت"
+    },
+    "m_c42bab28e1aa2195": {
+      "source": "Send requests to the right approver with the records they need to decide.",
+      "text": "درخواست‌ها را با سوابقی که برای تصمیم‌گیری نیاز دارند به تأییدکننده مناسب ارسال کنید."
+    },
+    "m_85452b271332d73a": {
+      "source": "ERP users and implementation partners",
+      "text": "کاربران ERP و شرکای پیاده سازی"
+    },
+    "m_65f73443f3a18be0": {
+      "source": "Works alongside SAP and Oracle",
+      "text": "در کنار SAP و Oracle کار می‌کند"
+    },
+    "m_48361ec72490876c": {
+      "source": "Keep SAP or Oracle for your system of record. Use UCXO.ai™ to coordinate the forms, tasks, approvals, and handoffs around it. We can discuss the integration points your workflow needs.",
+      "text": "SAP یا Oracle را برای سیستم ثبت خود نگه دارید. از UCXO.ai™ برای هماهنگ کردن فرم‌ها، وظایف، تاییدیه‌ها و تحویل‌ها در اطراف آن استفاده کنید. ما می توانیم نقاط یکپارچه سازی مورد نیاز گردش کار شما را مورد بحث قرار دهیم."
+    },
+    "m_66a18f4d2672008d": {
+      "source": "Become a partner",
+      "text": "شریک شوید"
+    },
+    "m_81ac457f6f2c1650": {
+      "source": "UObjective (Mission & Objectives) connects committed work and resources through Work Planner and Engine Planner.",
+      "text": "UObjective (ماموریت و اهداف) کار و منابع متعهد را از طریق Work Planner و Engine Planner به هم متصل می‌کند."
+    },
+    "m_c508518efd30573f": {
+      "source": "How UCXO.ai™ works",
+      "text": "نحوه کار UCXO.ai™"
+    },
+    "m_a0300717ba55d3c9": {
+      "source": "See UCXO.ai™ with a workflow from your business.",
+      "text": "UCXO.ai™ را با گردش کار از کسب و کار خود ببینید."
+    },
+    "m_69c29fa37599edb1": {
+      "source": "Schedule with Pranav Singh",
+      "text": "برنامه ریزی با Pranav Singh"
+    },
+    "m_9b4fcae3703dd368": {
+      "source": "Contact us for a time during UK, European, or US business hours.",
+      "text": "برای مدتی در ساعات کاری انگلستان، اروپا یا ایالات متحده با ما تماس بگیرید."
+    },
+    "m_9d86159047779dc9": {
+      "source": "UObjective — Business Mission Management",
+      "text": "UObjective - مدیریت ماموریت تجاری"
+    },
+    "m_81b325c6a81b2059": {
+      "source": "UDo — Smart Task Management",
+      "text": "UDo - مدیریت وظایف هوشمند"
+    },
+    "m_80bb18a34dfb3e8c": {
+      "source": "See UCXO.ai™ in action.",
+      "text": "UCXO.ai™ را در عمل ببینید."
+    },
+    "m_807df229794f05f9": {
+      "source": "This notice describes how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "این اخطار توضیح می‌دهد که چگونه وب‌سایت UCXO.ai™ درخواست‌های نمایشی و اولویت‌های زبان را مدیریت می‌کند."
+    },
+    "m_20d951fe30a8fd10": {
+      "source": "Demo enquiries",
+      "text": "سوالات نسخه ی نمایشی"
+    },
+    "m_4a208be7a1e13a6e": {
+      "source": "The demo form prepares a message in your email app. If you send it, UBOSS AI™ receives the contact, company, and workflow details you choose to share. We use those details to reply, arrange a demo, and discuss the next steps you request.",
+      "text": "فرم دمو پیامی را در برنامه ایمیل شما آماده می کند. اگر آن را ارسال کنید، UBOSS AI™ اطلاعات تماس، شرکت و جریان کاری را که برای اشتراک‌گذاری انتخاب کرده‌اید دریافت می‌کند. ما از این جزئیات برای پاسخ دادن، ترتیب یک نسخه نمایشی و بحث در مورد مراحل بعدی درخواستی شما استفاده می کنیم."
+    },
+    "m_fecdc1f70c03ff2b": {
+      "source": "Language preferences",
+      "text": "ترجیحات زبان"
+    },
+    "m_3646ddb64e3836e5": {
+      "source": "The site saves your language choice in your browser. If you change languages while filling in the form, the site temporarily keeps the draft in that browser tab.",
+      "text": "سایت انتخاب زبان شما را در مرورگر شما ذخیره می کند. اگر هنگام پر کردن فرم زبان را تغییر دهید، سایت به طور موقت پیش نویس را در آن برگه مرورگر نگه می دارد."
+    },
+    "m_2b5c3d26721ae9c3": {
+      "source": "Contact",
+      "text": "تماس بگیرید"
+    },
+    "m_1d87f02be125a405": {
+      "source": "For questions about your enquiry or to request a correction or deletion, email",
+      "text": "برای سؤالات مربوط به درخواست خود یا درخواست اصلاح یا حذف، ایمیل بزنید"
+    },
+    "m_c55b4256b37d5d64": {
+      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
+      "text": "UCXO.AI - پلتفرم هوش مصنوعی عامل کل نگر برای تجارت"
+    },
+    "m_c60dff45c48a5f61": {
+      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI یک پلتفرم هوش مصنوعی عاملی برای تجارت است. SOPها و اسناد را مدیریت کنید، گردش کار تأیید را خودکار کنید و فرم‌ها و سوابق دیجیتال را به هم متصل کنید."
+    },
+    "m_1df4593cf0bd8774": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
+      "text": "UCXO.ai™ - یک پلتفرم هوش مصنوعی عامل جامع توسط UBOSS AI™"
+    },
+    "m_1ac34adf7388fd2e": {
+      "source": "Book a demo — UCXO.ai™",
+      "text": "رزرو نسخه نمایشی — UCXO.ai™"
+    },
+    "m_5013432203659d93": {
+      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
+      "text": "یک نسخه آزمایشی UCXO.ai™ یا یک آزمایش 30 روزه درخواست کنید و جریان کاری را از کسب و کار خود بیاورید."
+    },
+    "m_afed34b534c085c1": {
+      "source": "How it works — UCXO.ai™",
+      "text": "چگونه کار می کند — UCXO.ai™"
+    },
+    "m_ad46378d810681b0": {
+      "source": "Privacy policy — UCXO.ai™",
+      "text": "سیاست حفظ حریم خصوصی — UCXO.ai™"
+    },
+    "m_62db12c43759a86c": {
+      "source": "Learn how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "بیاموزید که چگونه وب‌سایت UCXO.ai™ درخواست‌های نمایشی و اولویت‌های زبان را مدیریت می‌کند."
+    },
+    "m_44fba5804ad44187": {
+      "source": "Who is UCXO.ai™ for?",
+      "text": "UCXO.ai™ برای چه کسی است؟"
+    },
+    "m_6778b5274f888051": {
+      "source": "For business owners, operations leaders, and teams coordinating procedures, approvals, and records across departments.",
+      "text": "برای صاحبان مشاغل، رهبران عملیات و تیم هایی که رویه ها، تأییدیه ها و سوابق را در بخش ها هماهنگ می کنند."
+    },
+    "m_5f11be2919493744": {
+      "source": "Does it work with SAP or Oracle?",
+      "text": "با SAP یا Oracle کار میکنه؟"
+    },
+    "m_5feeeeb5d1dfd82a": {
+      "source": "How do I start?",
+      "text": "چگونه شروع کنم؟"
+    },
+    "m_b94880c6c8b8ee99": {
+      "source": "Book a demo or ask about a 30-day pilot.",
+      "text": "یک نسخه آزمایشی رزرو کنید یا در مورد یک خلبان 30 روزه بپرسید."
+    },
+    "m_a10a53854bca1823": {
+      "source": "See the product in action",
+      "text": "محصول را در عمل ببینید"
+    },
+    "m_69db1583c0e26968": {
+      "source": "Discuss a pilot",
+      "text": "در مورد یک خلبان بحث کنید"
+    },
+    "m_a1e31ce5d4120783": {
+      "source": "Choose one workflow to try with your team.",
+      "text": "یک گردش کار را انتخاب کنید تا با تیم خود امتحان کنید."
+    },
+    "m_118fc93037ad876c": {
+      "source": "SOPs, approvals, and training",
+      "text": "SOP ها، تاییدیه ها و آموزش ها"
+    },
+    "m_dd84425b72da12c6": {
+      "source": "LinkedIn",
+      "text": "لینکدین"
+    },
+    "m_bad57ef7837c8e6b": {
+      "source": "Instagram",
+      "text": "اینستاگرام"
+    },
+    "m_fb7accfff8c6f8ea": {
+      "source": "YouTube",
+      "text": "یوتیوب"
+    },
+    "m_6a40edf1fc87a29f": {
+      "source": "WhatsApp",
+      "text": "واتس اپ"
+    },
+    "m_5a06b98b21528d30": {
+      "source": "SAP",
+      "text": "SAP"
+    },
+    "m_dc7620ebfc35d54e": {
+      "source": "Oracle",
+      "text": "Oracle"
+    },
+    "m_0539b197f030b70c": {
+      "source": "Pranav Singh",
+      "text": "Pranav Singh"
+    },
+    "m_ba79363a52e5343a": {
+      "source": "SPM Medicare",
+      "text": "SPM Medicare"
+    },
+    "m_f0323972df573a68": {
+      "source": "UCXO.ai™ works alongside an ERP. Discuss your existing systems and integration needs during the demo.",
+      "text": "UCXO.AI™ در کنار یک ERP کار می کند. در مورد سیستم‌های موجود و نیازهای یکپارچه‌سازی خود در طول دمو بحث کنید."
     }
   }
 }

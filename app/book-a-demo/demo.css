@@ -4,3 +4,9 @@
 @media(max-width:760px){.demo-page{padding:115px 6% 30px}.demo-layout{grid-template-columns:1fr;gap:30px;max-width:560px}.demo-intro{padding:8px 0 0}.demo-intro h1{font-size:45px;letter-spacing:-2px;margin-top:20px}.demo-lead{font-size:13px;max-width:360px}.demo-journey{margin:25px 0}.demo-journey>span{font-size:8px}.demo-expect{display:none}.demo-email{margin-top:15px}.demo-form-panel{padding:25px 22px}.demo-bottom-note{margin-top:30px}}
 @media(max-width:380px){.demo-form-panel{padding:22px 17px}.demo-fields{grid-template-columns:1fr;gap:0}.demo-form-panel>h2{font-size:23px}.demo-intro h1{font-size:39px}.demo-email{font-size:9px}.demo-form-top{letter-spacing:.8px}}
 @media(prefers-reduced-motion:reduce){.demo-form input,.demo-form textarea,.demo-form select,.demo-submit{transition:none}.demo-success{animation:none}.demo-submit:hover{transform:none}.demo-spinner{animation-duration:2s}}
+
+.demo-scheduling{margin-top:1.6rem;padding-top:1.25rem;border-top:1px solid var(--line,#392848)}
+.demo-scheduling h3{font-size:1rem;margin:0 0 .4rem}
+.demo-scheduling p{margin:0 0 .65rem;color:#c4b5d0}
+.demo-scheduling div{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+.demo-scheduling a,.demo-data-note a{text-decoration:underline;text-underline-offset:.2em}

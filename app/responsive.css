@@ -86,14 +86,6 @@ input, select, textarea { max-width: 100%; }
   .story-player .story-tabs button { min-height: 48px; font-size: 12px; }
   .story-player .story-start { position: relative; inset: auto; order: 5; align-self: flex-start; }
 
-  .header .nav { display: none; }
-  .header .mobile-menu { display: grid; place-items: center; min-width: 40px; min-height: 44px; }
-  .header .nav.open {
-    display: flex; position: absolute; top: 100%; left: 0; right: 0;
-    flex-direction: column; align-items: stretch; gap: 0; padding: 12px 6%;
-    background: #110b1c; border-bottom: 1px solid #57416e; z-index: 30;
-  }
-  .header .nav.open a { padding: 14px 0; font-size: 15px; }
   .demo-page .demo-layout { grid-template-columns: 1fr; gap: 36px; max-width: 760px; }
   .demo-page .demo-intro { padding-top: 0; }
 }

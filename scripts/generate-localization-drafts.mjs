@@ -3,7 +3,7 @@ import fs from 'node:fs/promises';
 const root='i18n/catalogues/';
 const source=JSON.parse(await fs.readFile(root+'en.json','utf8'));
 const locales=JSON.parse(await fs.readFile('i18n/locales.json','utf8')).map(x=>x.code).filter(x=>x!=='en');
-const protect=/UUsers|UAvatar|UAvator|UCXO\.AI|\{[A-Za-z0-9_]+\}|{{\s*\w+\s*}}|UDashview|U&Me|USpace|UMaster|UPingme|UApprove|UForms|URecords|UTraining|UDO|U-Engine|UEngine|Engine Planner|UCXO|UBOSS|[\w.+-]+@ubossai\.com|\+917303089502/gi;
+const protect=/Pranav Singh|SPM Medicare|UBOSS AI™?|UCXO\.ai™?|UObjective|\bSAP\b|\bOracle\b|UDocs|UUsers|UAvatar|UAvator|UCXO\.AI|\{[A-Za-z0-9_]+\}|{{\s*\w+\s*}}|UDashview|U&Me|USpace|UMaster|UPingme|UApprove|UForms|URecords|UTraining|UDO|U-Engine|UEngine|Engine Planner|UCXO|UBOSS|[\w.+-]+@ubossai\.com|\+917303089502/gi;
 const digit=s=>s.replace(/[٠-٩۰-۹０-９]/g,c=>String(c.codePointAt(0)%16<10?c.codePointAt(0)%16:c.codePointAt(0)-0x6f0));
 const brandByLower=new Map(Object.entries(JSON.parse(await fs.readFile('i18n/glossary.json','utf8'))).map(([source,target])=>[source.toLowerCase(),target]));
 const target=code=>({'zh-Hans':'zh-CN','zh-Hant':'zh-TW',nb:'no',fil:'tl'}[code]||code);

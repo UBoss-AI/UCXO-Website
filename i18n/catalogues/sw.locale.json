@@ -1881,10 +1881,6 @@
       "source": "Prefer email?",
       "text": "Je, unapendelea barua pepe?"
     },
-    "m_4654a8b856c3d84a": {
-      "source": "info@ubossai.com",
-      "text": "info@ubossai.com"
-    },
     "m_d7b726f9014133a7": {
       "source": "PERSONAL DEMO",
       "text": "DEMU BINAFSI"
@@ -4976,6 +4972,398 @@
     "m_5cfac222c669e808": {
       "source": "Delegation shows who covers tasks and approvals, and when.",
       "text": "Uteuzi huonyesha ni nani anayeshughulikia kazi na idhini, na wakati gani."
+    },
+    "m_13296469a040b167": {
+      "source": "Interest: {value}",
+      "text": "Riba: {value}"
+    },
+    "m_32ee720859533956": {
+      "source": "Current ERP: {value}",
+      "text": "ERP ya sasa: {value}"
+    },
+    "m_397efe48ed06d8fa": {
+      "source": "I’m interested in",
+      "text": "Ninavutiwa na"
+    },
+    "m_1c0a3f390f2db076": {
+      "source": "A demo",
+      "text": "Onyesho"
+    },
+    "m_8052e64cb5e802a9": {
+      "source": "A 30-day pilot",
+      "text": "Rubani wa siku 30"
+    },
+    "m_555c0c7cbf086c05": {
+      "source": "A partnership",
+      "text": "Ushirikiano"
+    },
+    "m_c511e4521b37dc56": {
+      "source": "Current ERP",
+      "text": "ERP ya sasa"
+    },
+    "m_e016fa2dbd8d4ca7": {
+      "source": "Select if applicable",
+      "text": "Chagua ikiwa inafaa"
+    },
+    "m_4b0a8cbe6776e921": {
+      "source": "Other ERP",
+      "text": "ERP nyingine"
+    },
+    "m_f5a98902c4484a35": {
+      "source": "No ERP",
+      "text": "Hakuna ERP"
+    },
+    "m_ba445cff3898a3f2": {
+      "source": "Privacy policy",
+      "text": "Sera ya faragha"
+    },
+    "m_76c86c4c32432be3": {
+      "source": "Modules",
+      "text": "Moduli"
+    },
+    "m_5dab502bfba3c3df": {
+      "source": "Partners",
+      "text": "Washirika"
+    },
+    "m_39eb16d16ce1f032": {
+      "source": "sales@ubossai.com",
+      "text": "sales@ubossai.com"
+    },
+    "m_67fb07c493a6533f": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™.",
+      "text": "UCXO.ai™ ni bidhaa ya UBOSS AI™."
+    },
+    "m_f41c78c518a17bf0": {
+      "source": "UCXO.ai™ home",
+      "text": "UCXO.ai™ nyumbani"
+    },
+    "m_1f97f8366d381e4d": {
+      "source": "by UBOSS AI™",
+      "text": "na UBOSS AI™"
+    },
+    "m_86e3ce8aa1465eb1": {
+      "source": "Start a 30-day pilot",
+      "text": "Anzisha majaribio ya siku 30"
+    },
+    "m_689a870091140ecf": {
+      "source": "Read the case study",
+      "text": "Soma kifani"
+    },
+    "m_55a2c81987d15318": {
+      "source": "Business Mission Management",
+      "text": "Usimamizi wa Misheni ya Biashara"
+    },
+    "m_4464f9e5aa1e0ac2": {
+      "source": "Set business objectives and connect them to owners, plans, and outcomes.",
+      "text": "Weka malengo ya biashara na uwaunganishe na wamiliki, mipango na matokeo."
+    },
+    "m_504f883a1692a0d4": {
+      "source": "Workflow Execution",
+      "text": "Utekelezaji wa mtiririko wa kazi"
+    },
+    "m_d424e4e08c7ba8c3": {
+      "source": "Run approved workflows and track progress, exceptions, and handoffs.",
+      "text": "Endesha utiririshaji wa kazi ulioidhinishwa na ufuatilie maendeleo, vighairi na makabidhiano."
+    },
+    "m_481743066eda7cd2": {
+      "source": "Work Notifications",
+      "text": "Arifa za Kazi"
+    },
+    "m_1ec319689fa9d55d": {
+      "source": "Send reminders, escalations, and conversations to the people responsible for the work.",
+      "text": "Tuma vikumbusho, mienendo na mazungumzo kwa watu wanaohusika na kazi."
+    },
+    "m_a3206c30cb7d9027": {
+      "source": "Smart Task Management",
+      "text": "Smart Task Management"
+    },
+    "m_2e1043dfea41a3d0": {
+      "source": "Give people a clear place to receive, complete, and track assigned tasks.",
+      "text": "Wape watu mahali wazi pa kupokea, kukamilisha na kufuatilia kazi walizokabidhiwa."
+    },
+    "m_298e1a802d8cbc13": {
+      "source": "Digital Records",
+      "text": "Rekodi za Dijitali"
+    },
+    "m_1cfb732c4281a303": {
+      "source": "Keep completed forms, decisions, and workflow evidence together.",
+      "text": "Weka fomu zilizokamilishwa, maamuzi, na ushahidi wa mtiririko wa kazi pamoja."
+    },
+    "m_bfdc78bbdd8e3997": {
+      "source": "Digital Forms",
+      "text": "Fomu za Dijiti"
+    },
+    "m_e971b7215f5b9c3c": {
+      "source": "Capture structured information and use it to start or advance a workflow.",
+      "text": "Nasa maelezo yaliyoundwa na uyatumie kuanzisha au kuendeleza utiririshaji wa kazi."
+    },
+    "m_dfa1060efd77c9f2": {
+      "source": "Approval Workflow Automation",
+      "text": "Uidhinishaji wa Mtiririko wa Kazi otomatiki"
+    },
+    "m_9d7a8476a0167a4a": {
+      "source": "Automate hierarchy-based approvals for faster, transparent, and accountable decisions.",
+      "text": "Rekebisha uidhinishaji unaotegemea uongozi kwa maamuzi ya haraka, ya uwazi na ya uwajibikaji."
+    },
+    "m_5f78edbd9038883b": {
+      "source": "Business Visibility",
+      "text": "Mwonekano wa Biashara"
+    },
+    "m_4d8c1bb214c4a3e6": {
+      "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
+      "text": "Angalia vipaumbele, kazi, idhini na maendeleo ya mtiririko wa kazi katika nafasi moja ya kazi."
+    },
+    "m_60ea11af2cae4bb4": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
+      "text": "UCXO.ai™ — Jukwaa la AI la Kiajenti Kamili"
+    },
+    "m_bce232502c498c43": {
+      "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
+      "text": "Jukwaa Moja la Akili. Mitiririko Mahiri zaidi. Utendaji Bora wa Biashara."
+    },
+    "m_7d34b26b6427bdae": {
+      "source": "Watch the workflow explainer",
+      "text": "Tazama kielezi cha mtiririko wa kazi"
+    },
+    "m_2d548f31dfd557ad": {
+      "source": "Enhanced Visibility",
+      "text": "Mwonekano Ulioimarishwa"
+    },
+    "m_6f52f425453aa3c9": {
+      "source": "Intelligent Control",
+      "text": "Udhibiti wa Akili"
+    },
+    "m_7a978b605e4e186e": {
+      "source": "Seamless Process Automation",
+      "text": "Mifumo ya Mchakato wa Kiotomatiki"
+    },
+    "m_d59921d83a6eba97": {
+      "source": "The 8 modules of UCXO.ai™",
+      "text": "Moduli 8 za UCXO.ai™"
+    },
+    "m_8c8d734786818909": {
+      "source": "Plus UTraining, Work Planner, Engine Planner and the Masters for setup.",
+      "text": "Plus UTraining, Work Planner, Engine Planner na Masters kwa ajili ya kusanidi."
+    },
+    "m_70e435b936266168": {
+      "source": "Workflows by industry",
+      "text": "Mtiririko wa kazi kwa tasnia"
+    },
+    "m_7a57416d74a94cfc": {
+      "source": "Pharma and medical devices",
+      "text": "Pharma na vifaa vya matibabu"
+    },
+    "m_5bbd0dee3e3eaaa1": {
+      "source": "SOP revision and training",
+      "text": "Marekebisho na mafunzo ya SOP"
+    },
+    "m_e5a1a519a1a74c75": {
+      "source": "Route revised procedures for approval, then assign training and keep the completion evidence.",
+      "text": "Taratibu zilizorekebishwa za njia za kuidhinishwa, kisha toa mafunzo na uweke ushahidi wa kukamilisha."
+    },
+    "m_c6838ed989fd7d93": {
+      "source": "Manufacturing",
+      "text": "Utengenezaji"
+    },
+    "m_c9f388a0b41a0bda": {
+      "source": "Production planning",
+      "text": "Mipango ya uzalishaji"
+    },
+    "m_52aebf9ca2e34f2a": {
+      "source": "Connect readiness checks, work assignments, and production handoffs.",
+      "text": "Unganisha ukaguzi wa utayari, mgawo wa kazi, na mikono ya uzalishaji."
+    },
+    "m_bf4ddd2b64d21649": {
+      "source": "Purchasing and quality",
+      "text": "Ununuzi na ubora"
+    },
+    "m_ba50b672bff5b994": {
+      "source": "Purchase and quality approvals",
+      "text": "Ununuzi na vibali vya ubora"
+    },
+    "m_c42bab28e1aa2195": {
+      "source": "Send requests to the right approver with the records they need to decide.",
+      "text": "Tuma maombi kwa mwidhinishaji sahihi na rekodi wanazohitaji kuamua."
+    },
+    "m_85452b271332d73a": {
+      "source": "ERP users and implementation partners",
+      "text": "Watumiaji wa ERP na washirika wa utekelezaji"
+    },
+    "m_65f73443f3a18be0": {
+      "source": "Works alongside SAP and Oracle",
+      "text": "Inafanya kazi kando SAP na Oracle"
+    },
+    "m_48361ec72490876c": {
+      "source": "Keep SAP or Oracle for your system of record. Use UCXO.ai™ to coordinate the forms, tasks, approvals, and handoffs around it. We can discuss the integration points your workflow needs.",
+      "text": "Weka SAP au Oracle kwa mfumo wako wa kurekodi. Tumia UCXO.ai™ kuratibu fomu, kazi, idhini na vibali vinavyoizunguka. Tunaweza kujadili pointi za ujumuishaji mahitaji yako ya mtiririko wa kazi."
+    },
+    "m_66a18f4d2672008d": {
+      "source": "Become a partner",
+      "text": "Kuwa mshirika"
+    },
+    "m_81ac457f6f2c1650": {
+      "source": "UObjective (Mission & Objectives) connects committed work and resources through Work Planner and Engine Planner.",
+      "text": "UObjective (Dhamira na Malengo) huunganisha kazi na nyenzo za kujitolea kupitia Mpangilio wa Kazi na Engine Planner."
+    },
+    "m_c508518efd30573f": {
+      "source": "How UCXO.ai™ works",
+      "text": "Jinsi UCXO.ai™ inavyofanya kazi"
+    },
+    "m_a0300717ba55d3c9": {
+      "source": "See UCXO.ai™ with a workflow from your business.",
+      "text": "Angalia UCXO.ai™ na mtiririko wa kazi kutoka kwa biashara yako."
+    },
+    "m_69c29fa37599edb1": {
+      "source": "Schedule with Pranav Singh",
+      "text": "Ratiba na Pranav Singh"
+    },
+    "m_9b4fcae3703dd368": {
+      "source": "Contact us for a time during UK, European, or US business hours.",
+      "text": "Wasiliana nasi kwa muda katika saa za kazi za Uingereza, Ulaya, au Marekani."
+    },
+    "m_9d86159047779dc9": {
+      "source": "UObjective — Business Mission Management",
+      "text": "UObjective — Usimamizi wa Misheni ya Biashara"
+    },
+    "m_81b325c6a81b2059": {
+      "source": "UDo — Smart Task Management",
+      "text": "UDo — Usimamizi wa Kazi Mahiri"
+    },
+    "m_80bb18a34dfb3e8c": {
+      "source": "See UCXO.ai™ in action.",
+      "text": "Tazama UCXO.ai™ inavyotenda."
+    },
+    "m_807df229794f05f9": {
+      "source": "This notice describes how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "Notisi hii inaeleza jinsi tovuti ya UCXO.ai™ inavyoshughulikia maswali ya onyesho na mapendeleo ya lugha."
+    },
+    "m_20d951fe30a8fd10": {
+      "source": "Demo enquiries",
+      "text": "Maswali ya demo"
+    },
+    "m_4a208be7a1e13a6e": {
+      "source": "The demo form prepares a message in your email app. If you send it, UBOSS AI™ receives the contact, company, and workflow details you choose to share. We use those details to reply, arrange a demo, and discuss the next steps you request.",
+      "text": "Fomu ya onyesho hutayarisha ujumbe katika programu yako ya barua pepe. Ukituma, UBOSS AI™ hupokea maelezo ya anwani, kampuni na mtiririko wa kazi unaochagua kushiriki. Tunatumia maelezo hayo kujibu, kupanga onyesho, na kujadili hatua zinazofuata unazoomba."
+    },
+    "m_fecdc1f70c03ff2b": {
+      "source": "Language preferences",
+      "text": "Mapendeleo ya lugha"
+    },
+    "m_3646ddb64e3836e5": {
+      "source": "The site saves your language choice in your browser. If you change languages while filling in the form, the site temporarily keeps the draft in that browser tab.",
+      "text": "Tovuti huhifadhi chaguo lako la lugha katika kivinjari chako. Ukibadilisha lugha unapojaza fomu, tovuti itaweka rasimu katika kichupo hicho cha kivinjari kwa muda."
+    },
+    "m_2b5c3d26721ae9c3": {
+      "source": "Contact",
+      "text": "Wasiliana"
+    },
+    "m_1d87f02be125a405": {
+      "source": "For questions about your enquiry or to request a correction or deletion, email",
+      "text": "Kwa maswali kuhusu swali lako au kuomba masahihisho au kufutwa, tuma barua pepe"
+    },
+    "m_c55b4256b37d5d64": {
+      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
+      "text": "UCXO.AI — Mfumo wa AI wa Kiajenti Kamili wa Biashara"
+    },
+    "m_c60dff45c48a5f61": {
+      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI ni jukwaa la mawakala la AI la biashara. Dhibiti SOP na hati, rekebisha utendakazi wa kuidhinisha kiotomatiki, na uunganishe fomu na rekodi za kidijitali."
+    },
+    "m_1df4593cf0bd8774": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
+      "text": "UCXO.ai™ — Jukwaa kamili la AI la Wakala na UBOSS AI™"
+    },
+    "m_1ac34adf7388fd2e": {
+      "source": "Book a demo — UCXO.ai™",
+      "text": "Weka nafasi ya onyesho — UCXO.ai™"
+    },
+    "m_5013432203659d93": {
+      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
+      "text": "Omba onyesho la UCXO.ai™ au jaribio la siku 30 na ulete mtiririko wa kazi kutoka kwa biashara yako."
+    },
+    "m_afed34b534c085c1": {
+      "source": "How it works — UCXO.ai™",
+      "text": "Jinsi inavyofanya kazi — UCXO.ai™"
+    },
+    "m_ad46378d810681b0": {
+      "source": "Privacy policy — UCXO.ai™",
+      "text": "Sera ya faragha — UCXO.ai™"
+    },
+    "m_62db12c43759a86c": {
+      "source": "Learn how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "Pata maelezo kuhusu jinsi tovuti ya UCXO.ai™ inavyoshughulikia maswali ya onyesho na mapendeleo ya lugha."
+    },
+    "m_44fba5804ad44187": {
+      "source": "Who is UCXO.ai™ for?",
+      "text": "UCXO.ai™ ni ya nani?"
+    },
+    "m_6778b5274f888051": {
+      "source": "For business owners, operations leaders, and teams coordinating procedures, approvals, and records across departments.",
+      "text": "Kwa wamiliki wa biashara, viongozi wa uendeshaji, na timu zinazoratibu taratibu, idhini na rekodi katika idara zote."
+    },
+    "m_5f11be2919493744": {
+      "source": "Does it work with SAP or Oracle?",
+      "text": "Je, inafanya kazi na SAP au Oracle?"
+    },
+    "m_f0323972df573a68": {
+      "source": "UCXO.ai™ works alongside an ERP. Discuss your existing systems and integration needs during the demo.",
+      "text": "UCXO.ai™ hufanya kazi pamoja na ERP. Jadili mifumo yako iliyopo na mahitaji ya ujumuishaji wakati wa onyesho."
+    },
+    "m_5feeeeb5d1dfd82a": {
+      "source": "How do I start?",
+      "text": "Je, nitaanzaje?"
+    },
+    "m_b94880c6c8b8ee99": {
+      "source": "Book a demo or ask about a 30-day pilot.",
+      "text": "Weka nafasi ya onyesho au uulize kuhusu majaribio ya siku 30."
+    },
+    "m_a10a53854bca1823": {
+      "source": "See the product in action",
+      "text": "Tazama bidhaa inavyofanya kazi"
+    },
+    "m_69db1583c0e26968": {
+      "source": "Discuss a pilot",
+      "text": "Jadili rubani"
+    },
+    "m_a1e31ce5d4120783": {
+      "source": "Choose one workflow to try with your team.",
+      "text": "Chagua mtiririko mmoja wa kazi ili kujaribu na timu yako."
+    },
+    "m_118fc93037ad876c": {
+      "source": "SOPs, approvals, and training",
+      "text": "SOPs, idhini na mafunzo"
+    },
+    "m_dd84425b72da12c6": {
+      "source": "LinkedIn",
+      "text": "LinkedIn"
+    },
+    "m_bad57ef7837c8e6b": {
+      "source": "Instagram",
+      "text": "Instagram"
+    },
+    "m_fb7accfff8c6f8ea": {
+      "source": "YouTube",
+      "text": "YouTube"
+    },
+    "m_6a40edf1fc87a29f": {
+      "source": "WhatsApp",
+      "text": "WhatsApp"
+    },
+    "m_5a06b98b21528d30": {
+      "source": "SAP",
+      "text": "SAP"
+    },
+    "m_dc7620ebfc35d54e": {
+      "source": "Oracle",
+      "text": "Oracle"
+    },
+    "m_0539b197f030b70c": {
+      "source": "Pranav Singh",
+      "text": "Pranav Singh"
+    },
+    "m_ba79363a52e5343a": {
+      "source": "SPM Medicare",
+      "text": "SPM Medicare"
     }
   }
 }

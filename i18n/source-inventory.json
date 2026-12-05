@@ -1,6 +1,6 @@
 {
-  "sourceMessages": 1244,
-  "referencedMessages": 1211,
+  "sourceMessages": 1341,
+  "referencedMessages": 1284,
   "references": {
     "m_a469ab4ca4e55bf5": [
       {
@@ -108,80 +108,208 @@
         "kind": "literal"
       }
     ],
-    "m_853aebc21ffffc85": [
+    "m_1c0a3f390f2db076": [
       {
         "file": "components/demo-email.ts",
         "line": 5,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "jsx"
+      }
+    ],
+    "m_8052e64cb5e802a9": [
+      {
+        "file": "components/demo-email.ts",
+        "line": 5,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "jsx"
+      }
+    ],
+    "m_555c0c7cbf086c05": [
+      {
+        "file": "components/demo-email.ts",
+        "line": 5,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "jsx"
+      }
+    ],
+    "m_5a06b98b21528d30": [
+      {
+        "file": "components/demo-email.ts",
+        "line": 7,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "jsx"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_dc7620ebfc35d54e": [
+      {
+        "file": "components/demo-email.ts",
+        "line": 7,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "jsx"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_4b0a8cbe6776e921": [
+      {
+        "file": "components/demo-email.ts",
+        "line": 7,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "jsx"
+      }
+    ],
+    "m_f5a98902c4484a35": [
+      {
+        "file": "components/demo-email.ts",
+        "line": 7,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "literal"
+      },
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "jsx"
+      }
+    ],
+    "m_13296469a040b167": [
+      {
+        "file": "components/demo-email.ts",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_32ee720859533956": [
+      {
+        "file": "components/demo-email.ts",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_853aebc21ffffc85": [
+      {
+        "file": "components/demo-email.ts",
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_1924cc9c44e94e16": [
       {
         "file": "components/demo-email.ts",
-        "line": 5,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_dc6f10e7c1dab2be": [
       {
         "file": "components/demo-email.ts",
-        "line": 5,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_4234159ef2c2168b": [
       {
         "file": "components/demo-email.ts",
-        "line": 5,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_24069b239ec761dd": [
       {
         "file": "components/demo-email.ts",
-        "line": 5,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_f29a272dd0d5f01e": [
       {
         "file": "components/demo-email.ts",
-        "line": 5,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_658298dfc335b8da": [
       {
         "file": "components/demo-email.ts",
-        "line": 5,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_e18f82013aa2c887": [
       {
         "file": "components/demo-email.ts",
-        "line": 5,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_785e8fde4530ee4b": [
       {
         "file": "components/demo-email.ts",
-        "line": 5,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_b56e9f9193eb3fb5": [
       {
         "file": "components/demo-email.ts",
-        "line": 5,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_64c156068fc120e7": [
       {
         "file": "components/demo-email.ts",
-        "line": 5,
+        "line": 9,
         "kind": "literal"
       }
     ],
@@ -347,149 +475,1055 @@
         "kind": "literal"
       }
     ],
+    "m_397efe48ed06d8fa": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "jsx"
+      }
+    ],
+    "m_c511e4521b37dc56": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "jsx"
+      }
+    ],
+    "m_e016fa2dbd8d4ca7": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 24,
+        "kind": "jsx"
+      }
+    ],
     "m_d06214265ee56a39": [
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 24,
-        "kind": "jsx"
-      }
-    ],
-    "m_59be71333c960fd0": [
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 24,
-        "kind": "jsx"
-      }
-    ],
-    "m_ecb3d512a82f8049": [
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 24,
-        "kind": "literal"
-      }
-    ],
-    "m_d076cfad7715f92e": [
       {
         "file": "components/DemoForm.tsx",
         "line": 25,
         "kind": "jsx"
       }
     ],
-    "m_f7866a04ed272c5c": [
+    "m_59be71333c960fd0": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 25,
+        "kind": "jsx"
+      }
+    ],
+    "m_ecb3d512a82f8049": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 25,
+        "kind": "literal"
+      }
+    ],
+    "m_d076cfad7715f92e": [
       {
         "file": "components/DemoForm.tsx",
         "line": 26,
         "kind": "jsx"
       }
     ],
-    "m_a9e049749b7fbde1": [
+    "m_f7866a04ed272c5c": [
       {
         "file": "components/DemoForm.tsx",
         "line": 27,
+        "kind": "jsx"
+      }
+    ],
+    "m_ba445cff3898a3f2": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 27,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Footer.tsx",
+        "line": 24,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/Privacy.tsx",
+        "line": 11,
+        "kind": "jsx"
+      }
+    ],
+    "m_a9e049749b7fbde1": [
+      {
+        "file": "components/DemoForm.tsx",
+        "line": 28,
         "kind": "jsx"
       }
     ],
     "m_116ab871a28b2c52": [
       {
         "file": "components/DemoForm.tsx",
-        "line": 27,
+        "line": 28,
         "kind": "jsx"
+      }
+    ],
+    "m_dd84425b72da12c6": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 9,
+        "kind": "literal"
+      }
+    ],
+    "m_bad57ef7837c8e6b": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 10,
+        "kind": "literal"
+      }
+    ],
+    "m_fb7accfff8c6f8ea": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 11,
+        "kind": "literal"
+      }
+    ],
+    "m_6a40edf1fc87a29f": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 12,
+        "kind": "literal"
       }
     ],
     "m_452c0b53308475a4": [
       {
         "file": "components/Footer.tsx",
-        "line": 5,
+        "line": 20,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 23,
         "kind": "jsx"
       },
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "literal"
       }
     ],
     "m_c78ffe19571018fb": [
       {
         "file": "components/Footer.tsx",
-        "line": 5,
+        "line": 22,
         "kind": "jsx"
       },
       {
         "file": "components/Header.tsx",
-        "line": 7,
+        "line": 10,
+        "kind": "literal"
+      }
+    ],
+    "m_76c86c4c32432be3": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 22,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Header.tsx",
+        "line": 11,
         "kind": "literal"
       }
     ],
     "m_9c870aa6e5e93270": [
       {
         "file": "components/Footer.tsx",
-        "line": 5,
+        "line": 23,
         "kind": "jsx"
       },
       {
         "file": "components/Header.tsx",
-        "line": 7,
+        "line": 12,
         "kind": "literal"
       }
     ],
     "m_ff27a991e8559d6a": [
       {
         "file": "components/Footer.tsx",
-        "line": 5,
+        "line": 23,
         "kind": "jsx"
       },
       {
         "file": "components/Header.tsx",
-        "line": 7,
+        "line": 13,
         "kind": "literal"
       }
     ],
     "m_141fe8858d27fb6f": [
       {
         "file": "components/Footer.tsx",
-        "line": 5,
+        "line": 24,
         "kind": "jsx"
       },
       {
         "file": "components/Header.tsx",
-        "line": 7,
+        "line": 14,
+        "kind": "literal"
+      }
+    ],
+    "m_5dab502bfba3c3df": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 24,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Header.tsx",
+        "line": 15,
         "kind": "literal"
       }
     ],
     "m_b05d95c62372213f": [
       {
         "file": "components/Footer.tsx",
-        "line": 5,
+        "line": 26,
         "kind": "jsx"
       }
     ],
-    "m_1669a518c1d020c9": [
+    "m_0539b197f030b70c": [
       {
         "file": "components/Footer.tsx",
-        "line": 5,
+        "line": 29,
+        "kind": "jsx"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_39eb16d16ce1f032": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 30,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 21,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 23,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/Privacy.tsx",
+        "line": 18,
+        "kind": "jsx"
+      }
+    ],
+    "m_67fb07c493a6533f": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 38,
         "kind": "jsx"
       }
     ],
     "m_bb5696bc424a7174": [
       {
         "file": "components/Footer.tsx",
+        "line": 39,
+        "kind": "jsx"
+      }
+    ],
+    "m_f41c78c518a17bf0": [
+      {
+        "file": "components/Header.tsx",
+        "line": 22,
+        "kind": "literal"
+      }
+    ],
+    "m_1f97f8366d381e4d": [
+      {
+        "file": "components/Header.tsx",
+        "line": 25,
+        "kind": "jsx"
+      }
+    ],
+    "m_207ecf873e0d545e": [
+      {
+        "file": "components/Header.tsx",
+        "line": 36,
+        "kind": "literal"
+      }
+    ],
+    "m_eb355944b92d1058": [
+      {
+        "file": "components/Header.tsx",
+        "line": 36,
+        "kind": "literal"
+      }
+    ],
+    "m_86e3ce8aa1465eb1": [
+      {
+        "file": "components/Header.tsx",
+        "line": 38,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Header.tsx",
+        "line": 53,
+        "kind": "jsx"
+      }
+    ],
+    "m_778c3a8a0cba76ee": [
+      {
+        "file": "components/Header.tsx",
+        "line": 41,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Header.tsx",
+        "line": 48,
+        "kind": "jsx"
+      }
+    ],
+    "m_beae4de3a674ea95": [
+      {
+        "file": "components/Header.tsx",
+        "line": 51,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 27,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/ProductPreviewCard.tsx",
+        "line": 19,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/Home.tsx",
+        "line": 19,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/HowItWorks.tsx",
+        "line": 11,
+        "kind": "jsx"
+      }
+    ],
+    "m_bfd402b2f6f38125": [
+      {
+        "file": "components/Header.tsx",
+        "line": 52,
+        "kind": "jsx"
+      }
+    ],
+    "m_6ccd5c7856042d36": [
+      {
+        "file": "components/Header.tsx",
+        "line": 54,
+        "kind": "literal"
+      }
+    ],
+    "m_b40b3713b43dc702": [
+      {
+        "file": "components/Header.tsx",
+        "line": 54,
+        "kind": "literal"
+      }
+    ],
+    "m_13ec2943dc2777e4": [
+      {
+        "file": "components/holographic-node.ts",
+        "line": 19,
+        "kind": "literal"
+      }
+    ],
+    "m_478f3bf96d5d3d42": [
+      {
+        "file": "components/holographic-node.ts",
+        "line": 20,
+        "kind": "literal"
+      }
+    ],
+    "m_d072aa117dab568b": [
+      {
+        "file": "components/holographic-node.ts",
+        "line": 22,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "engine-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 36.0625,
+          "y": 72.61146496815286,
+          "w": 7.187499999999999,
+          "h": 2.0928116469517746
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uforms",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 65.125,
+          "y": 85.07734303912648,
+          "w": 7.187499999999999,
+          "h": 2.1838034576888083
+        }
+      }
+    ],
+    "m_3b37210d257add23": [
+      {
+        "file": "components/holographic-node.ts",
+        "line": 22,
+        "kind": "literal"
+      }
+    ],
+    "m_4acc8a696c564acb": [
+      {
+        "file": "components/holographic-node.ts",
+        "line": 22,
+        "kind": "literal"
+      }
+    ],
+    "m_f3a5bea49ea806ef": [
+      {
+        "file": "components/holographic-node.ts",
+        "line": 22,
+        "kind": "literal"
+      }
+    ],
+    "m_464f1959a78496cc": [
+      {
+        "file": "components/holographic-node.ts",
+        "line": 22,
+        "kind": "literal"
+      }
+    ],
+    "m_38ff277310e7d254": [
+      {
+        "file": "components/holographic-node.ts",
+        "line": 22,
+        "kind": "literal"
+      }
+    ],
+    "m_cc5ed2048d1e52e3": [
+      {
+        "file": "components/holographic-node.ts",
+        "line": 22,
+        "kind": "literal"
+      }
+    ],
+    "m_f509660be551dff9": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_35720e28c251e275": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_8bccd87ffa8defaa": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_0b7fce10558f1d40": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_76eab09e8f55ab58": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_70e8e54096d29f6c": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_48d7802ffdbb288d": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_4f192d51f1fd7422": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_04a7a468f22d82fe": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_608a630c71ada6e9": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_8aedbc1c5c61a8cf": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_a8bacb584d32ecbd": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_39095ef130b4752d": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_f00a5304c4e8e4e1": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_715686bb916037c0": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_f6d2bce5bd524a50": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_6a215ed36be2ee83": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_c4185a6988bc3030": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_361181a5f022807f": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_21327d84c5b2443e": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_634a3f97244984a1": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_0ac9b874ffd81378": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_24f14aac3ee255e2": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_b43e070335b3e60e": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_e3a67d9540e9a204": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_d165a69fead94507": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_7cff706172a4e493": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_40ac4244e50fd3b4": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_fbb4eea113d23be0": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_3b2dc321fbf1c318": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_907f41a59a106de2": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_e38572b5a47a0b85": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_c4a2bb75f402cbda": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      },
+      {
+        "file": "views/Home.tsx",
+        "line": 16,
+        "kind": "literal"
+      }
+    ],
+    "m_8a2fc585a267cd51": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_7f568ff18247470e": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_6d15584669042fa8": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_1d8d7f18400f07c4": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_03e69221fe892156": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_76f2ff60bd637d21": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_f8bf1d2d4fd6a364": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 4,
+        "kind": "literal"
+      }
+    ],
+    "m_9e7c140182bcef34": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 5,
+        "kind": "literal"
+      }
+    ],
+    "m_8e2f7ffbbdb947d8": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 5,
+        "kind": "literal"
+      },
+      {
+        "file": "components/ProductTour.tsx",
+        "line": 50,
+        "kind": "literal"
+      },
+      {
+        "file": "components/ProductTour.tsx",
+        "line": 57,
+        "kind": "literal"
+      },
+      {
+        "file": "components/StoryPlayer.tsx",
+        "line": 63,
+        "kind": "literal"
+      }
+    ],
+    "m_48e61e2dd0a22398": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 5,
+        "kind": "literal"
+      },
+      {
+        "file": "components/ProductTour.tsx",
+        "line": 50,
+        "kind": "literal"
+      },
+      {
+        "file": "components/ProductTour.tsx",
+        "line": 57,
+        "kind": "literal"
+      },
+      {
+        "file": "components/StoryPlayer.tsx",
+        "line": 63,
+        "kind": "literal"
+      }
+    ],
+    "m_3a78695388b38b5c": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 5,
+        "kind": "literal"
+      },
+      {
+        "file": "components/product-preview-data.ts",
+        "line": 10,
+        "kind": "literal"
+      },
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 14,
+        "kind": "literal"
+      },
+      {
+        "file": "components/product-tour-timing.ts",
+        "line": 8,
+        "kind": "literal"
+      },
+      {
+        "file": "components/ProductTour.tsx",
+        "line": 14,
+        "kind": "literal"
+      },
+      {
+        "file": "components/ProductTour.tsx",
+        "line": 57,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/LocaleProvider.tsx",
+        "line": 14,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/LocaleProvider.tsx",
+        "line": 14,
+        "kind": "literal"
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 29.377,
+          "y": 3.029,
+          "w": 2.624,
+          "h": 1.486
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udo",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uapprove",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uforms",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "urecords",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uengine",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "utraining",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 8.77,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "mission-objectives",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "work-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "engine-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "hr-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "machine-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "forms-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 10.108,
+          "w": 4.048,
+          "h": 1.672
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "delegation-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 8.703,
+          "y": 4.311,
+          "w": 4.048,
+          "h": 1.672
+        }
+      }
+    ],
+    "m_f4db1e48476f6075": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 5,
+        "kind": "literal"
+      },
+      {
+        "file": "components/ProductTour.tsx",
+        "line": 57,
+        "kind": "literal"
+      },
+      {
+        "file": "components/scene-data.ts",
+        "line": 265,
+        "kind": "literal"
+      },
+      {
+        "file": "components/scene-data.ts",
+        "line": 518,
+        "kind": "literal"
+      },
+      {
+        "file": "components/WorkflowCanvas.tsx",
+        "line": 17,
+        "kind": "literal"
+      },
+      {
+        "file": "components/WorkflowCanvas.tsx",
+        "line": 17,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/LocaleProvider.tsx",
+        "line": 14,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/LocaleProvider.tsx",
+        "line": 14,
+        "kind": "literal"
+      }
+    ],
+    "m_35da71a01acae8cb": [
+      {
+        "file": "components/Journey.tsx",
+        "line": 5,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/Home.tsx",
+        "line": 11,
+        "kind": "jsx"
+      }
+    ],
+    "m_a7f6de1806557f3f": [
+      {
+        "file": "components/Journey.tsx",
         "line": 5,
         "kind": "jsx"
       }
     ],
-    "m_ecc6be18d6c8745b": [
-      {
-        "file": "components/Header.tsx",
-        "line": 6,
-        "kind": "literal"
-      }
-    ],
     "m_8bf9178bd7fe6895": [
-      {
-        "file": "components/Header.tsx",
-        "line": 6,
-        "kind": "jsx"
-      },
       {
         "file": "components/Journey.tsx",
         "line": 5,
@@ -497,7 +1531,7 @@
       },
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       },
       {
@@ -946,783 +1980,6 @@
         }
       }
     ],
-    "m_207ecf873e0d545e": [
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "literal"
-      }
-    ],
-    "m_eb355944b92d1058": [
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "literal"
-      }
-    ],
-    "m_778c3a8a0cba76ee": [
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "jsx"
-      },
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "jsx"
-      }
-    ],
-    "m_beae4de3a674ea95": [
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "literal"
-      },
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "jsx"
-      },
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 19,
-        "kind": "jsx"
-      },
-      {
-        "file": "views/Home.tsx",
-        "line": 16,
-        "kind": "jsx"
-      }
-    ],
-    "m_bfd402b2f6f38125": [
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "literal"
-      },
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "jsx"
-      }
-    ],
-    "m_47de23586e49d833": [
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "literal"
-      },
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "jsx"
-      }
-    ],
-    "m_6ccd5c7856042d36": [
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "literal"
-      }
-    ],
-    "m_b40b3713b43dc702": [
-      {
-        "file": "components/Header.tsx",
-        "line": 7,
-        "kind": "literal"
-      }
-    ],
-    "m_13ec2943dc2777e4": [
-      {
-        "file": "components/holographic-node.ts",
-        "line": 19,
-        "kind": "literal"
-      }
-    ],
-    "m_478f3bf96d5d3d42": [
-      {
-        "file": "components/holographic-node.ts",
-        "line": 20,
-        "kind": "literal"
-      }
-    ],
-    "m_d072aa117dab568b": [
-      {
-        "file": "components/holographic-node.ts",
-        "line": 22,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "engine-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 36.0625,
-          "y": 72.61146496815286,
-          "w": 7.187499999999999,
-          "h": 2.0928116469517746
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uforms",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 65.125,
-          "y": 85.07734303912648,
-          "w": 7.187499999999999,
-          "h": 2.1838034576888083
-        }
-      }
-    ],
-    "m_3b37210d257add23": [
-      {
-        "file": "components/holographic-node.ts",
-        "line": 22,
-        "kind": "literal"
-      }
-    ],
-    "m_4acc8a696c564acb": [
-      {
-        "file": "components/holographic-node.ts",
-        "line": 22,
-        "kind": "literal"
-      }
-    ],
-    "m_f3a5bea49ea806ef": [
-      {
-        "file": "components/holographic-node.ts",
-        "line": 22,
-        "kind": "literal"
-      }
-    ],
-    "m_464f1959a78496cc": [
-      {
-        "file": "components/holographic-node.ts",
-        "line": 22,
-        "kind": "literal"
-      }
-    ],
-    "m_38ff277310e7d254": [
-      {
-        "file": "components/holographic-node.ts",
-        "line": 22,
-        "kind": "literal"
-      }
-    ],
-    "m_cc5ed2048d1e52e3": [
-      {
-        "file": "components/holographic-node.ts",
-        "line": 22,
-        "kind": "literal"
-      }
-    ],
-    "m_f509660be551dff9": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_35720e28c251e275": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_8bccd87ffa8defaa": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_0b7fce10558f1d40": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_76eab09e8f55ab58": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_70e8e54096d29f6c": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_48d7802ffdbb288d": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_4f192d51f1fd7422": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_04a7a468f22d82fe": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_608a630c71ada6e9": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_8aedbc1c5c61a8cf": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_a8bacb584d32ecbd": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_39095ef130b4752d": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_f00a5304c4e8e4e1": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_715686bb916037c0": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_f6d2bce5bd524a50": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_6a215ed36be2ee83": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_c4185a6988bc3030": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_361181a5f022807f": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_21327d84c5b2443e": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_634a3f97244984a1": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_0ac9b874ffd81378": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_24f14aac3ee255e2": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_b43e070335b3e60e": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_e3a67d9540e9a204": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_d165a69fead94507": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_7cff706172a4e493": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_40ac4244e50fd3b4": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_fbb4eea113d23be0": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_3b2dc321fbf1c318": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_907f41a59a106de2": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_e38572b5a47a0b85": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_c4a2bb75f402cbda": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      },
-      {
-        "file": "views/Home.tsx",
-        "line": 14,
-        "kind": "literal"
-      }
-    ],
-    "m_8a2fc585a267cd51": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_7f568ff18247470e": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_6d15584669042fa8": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_1d8d7f18400f07c4": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_03e69221fe892156": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_76f2ff60bd637d21": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_f8bf1d2d4fd6a364": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 4,
-        "kind": "literal"
-      }
-    ],
-    "m_9e7c140182bcef34": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 5,
-        "kind": "literal"
-      }
-    ],
-    "m_8e2f7ffbbdb947d8": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 5,
-        "kind": "literal"
-      },
-      {
-        "file": "components/ProductTour.tsx",
-        "line": 50,
-        "kind": "literal"
-      },
-      {
-        "file": "components/ProductTour.tsx",
-        "line": 57,
-        "kind": "literal"
-      },
-      {
-        "file": "components/StoryPlayer.tsx",
-        "line": 63,
-        "kind": "literal"
-      }
-    ],
-    "m_48e61e2dd0a22398": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 5,
-        "kind": "literal"
-      },
-      {
-        "file": "components/ProductTour.tsx",
-        "line": 50,
-        "kind": "literal"
-      },
-      {
-        "file": "components/ProductTour.tsx",
-        "line": 57,
-        "kind": "literal"
-      },
-      {
-        "file": "components/StoryPlayer.tsx",
-        "line": 63,
-        "kind": "literal"
-      }
-    ],
-    "m_3a78695388b38b5c": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 5,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 10,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 14,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-tour-timing.ts",
-        "line": 8,
-        "kind": "literal"
-      },
-      {
-        "file": "components/ProductTour.tsx",
-        "line": 14,
-        "kind": "literal"
-      },
-      {
-        "file": "components/ProductTour.tsx",
-        "line": 57,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/LocaleProvider.tsx",
-        "line": 14,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/LocaleProvider.tsx",
-        "line": 14,
-        "kind": "literal"
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 29.377,
-          "y": 3.029,
-          "w": 2.624,
-          "h": 1.486
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udo",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uapprove",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uforms",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "urecords",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uengine",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "utraining",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 8.77,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "mission-objectives",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "work-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "engine-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "hr-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "machine-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "forms-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 10.108,
-          "w": 4.048,
-          "h": 1.672
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 8.703,
-          "y": 4.311,
-          "w": 4.048,
-          "h": 1.672
-        }
-      }
-    ],
-    "m_f4db1e48476f6075": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 5,
-        "kind": "literal"
-      },
-      {
-        "file": "components/ProductTour.tsx",
-        "line": 57,
-        "kind": "literal"
-      },
-      {
-        "file": "components/scene-data.ts",
-        "line": 265,
-        "kind": "literal"
-      },
-      {
-        "file": "components/scene-data.ts",
-        "line": 518,
-        "kind": "literal"
-      },
-      {
-        "file": "components/WorkflowCanvas.tsx",
-        "line": 17,
-        "kind": "literal"
-      },
-      {
-        "file": "components/WorkflowCanvas.tsx",
-        "line": 17,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/LocaleProvider.tsx",
-        "line": 14,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/LocaleProvider.tsx",
-        "line": 14,
-        "kind": "literal"
-      }
-    ],
-    "m_5fcc4b3e66c3d453": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 5,
-        "kind": "literal"
-      }
-    ],
-    "m_298a9207a732a11d": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 5,
-        "kind": "literal"
-      }
-    ],
-    "m_a7f6de1806557f3f": [
-      {
-        "file": "components/Journey.tsx",
-        "line": 5,
-        "kind": "jsx"
-      }
-    ],
     "m_39b3366051d3c8a3": [
       {
         "file": "components/Journey.tsx",
@@ -1730,56 +1987,1809 @@
         "kind": "jsx"
       }
     ],
-    "m_82109517f7caad5a": [
-      {
-        "file": "components/Partners.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_605a7c90bec2a281": [
+    "m_ba79363a52e5343a": [
       {
         "file": "components/Partners.tsx",
         "line": 10,
         "kind": "literal"
       }
     ],
+    "m_118fc93037ad876c": [
+      {
+        "file": "components/Partners.tsx",
+        "line": 10,
+        "kind": "literal"
+      }
+    ],
+    "m_605a7c90bec2a281": [
+      {
+        "file": "components/Partners.tsx",
+        "line": 11,
+        "kind": "literal"
+      }
+    ],
     "m_7e9dc538a6483ac6": [
       {
         "file": "components/Partners.tsx",
-        "line": 29,
+        "line": 30,
         "kind": "jsx"
       }
     ],
     "m_ec37f51e80d75344": [
       {
         "file": "components/Partners.tsx",
-        "line": 29,
+        "line": 30,
         "kind": "literal"
       },
       {
         "file": "components/Partners.tsx",
-        "line": 29,
+        "line": 30,
         "kind": "literal"
       }
     ],
     "m_27a03d5704af4607": [
       {
         "file": "components/Partners.tsx",
-        "line": 29,
+        "line": 30,
         "kind": "literal"
       },
       {
         "file": "components/Partners.tsx",
-        "line": 29,
+        "line": 30,
         "kind": "literal"
       }
     ],
     "m_1691b24968755415": [
       {
         "file": "components/Partners.tsx",
-        "line": 30,
+        "line": 35,
         "kind": "literal"
+      }
+    ],
+    "m_689a870091140ecf": [
+      {
+        "file": "components/Partners.tsx",
+        "line": 37,
+        "kind": "jsx"
+      }
+    ],
+    "m_55a2c81987d15318": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_4464f9e5aa1e0ac2": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_14963a6ad9813a40": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 9,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 10,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "delegation-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 27.479526842584168,
+          "w": 4.875,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "engine-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 27.388535031847134,
+          "w": 4.9375,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "forms-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 27.388535031847134,
+          "w": 4.9375,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "hr-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 27.388535031847134,
+          "w": 4.9375,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "machine-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 27.479526842584168,
+          "w": 4.875,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "mission-objectives",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 27.479526842584168,
+          "w": 4.875,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uapprove",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 57.961783439490446,
+          "w": 4.9375,
+          "h": 2.9117379435850776
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udashview",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 57.961783439490446,
+          "w": 4.9375,
+          "h": 2.9117379435850776
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udo",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 58.052775250227484,
+          "w": 5,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uengine",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 58.052775250227484,
+          "w": 5.3125,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uforms",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 58.052775250227484,
+          "w": 5,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "urecords",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 57.961783439490446,
+          "w": 5,
+          "h": 2.9117379435850776
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "utraining",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 57.961783439490446,
+          "w": 5,
+          "h": 2.9117379435850776
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uusers",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 27.388535031847134,
+          "w": 4.9375,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "work-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 27.388535031847134,
+          "w": 4.9375,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 34.329,
+          "y": 48.003,
+          "w": 14.199,
+          "h": 2.021
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udo",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uapprove",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uforms",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "urecords",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uengine",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 34.295,
+          "y": 2.601,
+          "w": 4.967,
+          "h": 2.378
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uengine",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.742,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "utraining",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 54.102,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "mission-objectives",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "work-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "engine-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "hr-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "machine-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "forms-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 55.439,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "delegation-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 49.642,
+          "w": 3.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uusers",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 45.183,
+          "w": 3.521,
+          "h": 1.858
+        }
+      }
+    ],
+    "m_504f883a1692a0d4": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 9,
+        "kind": "literal"
+      }
+    ],
+    "m_d424e4e08c7ba8c3": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 9,
+        "kind": "literal"
+      }
+    ],
+    "m_481743066eda7cd2": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 10,
+        "kind": "literal"
+      }
+    ],
+    "m_1ec319689fa9d55d": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 10,
+        "kind": "literal"
+      }
+    ],
+    "m_a3206c30cb7d9027": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 11,
+        "kind": "literal"
+      }
+    ],
+    "m_2e1043dfea41a3d0": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 11,
+        "kind": "literal"
+      }
+    ],
+    "m_6d0352aed1e0b4f4": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 12,
+        "kind": "literal"
+      },
+      {
+        "file": "components/product-preview-data.ts",
+        "line": 76,
+        "kind": "literal"
+      },
+      {
+        "file": "components/scene-data.ts",
+        "line": 454,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "delegation-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 21.656050955414013,
+          "w": 5.5625,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "engine-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 21.747042766151043,
+          "w": 5.5625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "forms-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 21.656050955414013,
+          "w": 5.5625,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "hr-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 21.747042766151043,
+          "w": 5.5625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "machine-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 21.656050955414013,
+          "w": 5.5625,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "mission-objectives",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 21.747042766151043,
+          "w": 5.375,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uapprove",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 52.77525022747953,
+          "w": 5.3125,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udashview",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 52.77525022747953,
+          "w": 5.3125,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udo",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 52.77525022747953,
+          "w": 5.375,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uengine",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 52.77525022747953,
+          "w": 5.4375,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uforms",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 52.77525022747953,
+          "w": 5.3125,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "urecords",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 39.1875,
+          "y": 3.912647861692448,
+          "w": 5.75,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "urecords",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 34.5,
+          "y": 17.288444040036396,
+          "w": 11.0625,
+          "h": 3.6396724294813465
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "urecords",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 52.50227479526842,
+          "w": 5.875,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "utraining",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 52.77525022747953,
+          "w": 5.3125,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uusers",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 21.747042766151043,
+          "w": 5.5625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "work-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 21.656050955414013,
+          "w": 5.5625,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 76.795,
+          "y": 50.957,
+          "w": 14.2,
+          "h": 2.021
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udo",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uapprove",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uforms",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "urecords",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 34.295,
+          "y": 2.601,
+          "w": 5.724,
+          "h": 2.378
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "urecords",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.246,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uengine",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "utraining",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 45.183,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "mission-objectives",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "work-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "engine-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "hr-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "machine-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "forms-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 46.521,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "delegation-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 40.724,
+          "w": 4.008,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uusers",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 36.264,
+          "w": 4.008,
+          "h": 1.858
+        }
+      }
+    ],
+    "m_298e1a802d8cbc13": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 12,
+        "kind": "literal"
+      }
+    ],
+    "m_1cfb732c4281a303": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 12,
+        "kind": "literal"
+      }
+    ],
+    "m_31b7ba902224a899": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 13,
+        "kind": "literal"
+      },
+      {
+        "file": "components/product-preview-data.ts",
+        "line": 70,
+        "kind": "literal"
+      },
+      {
+        "file": "components/scene-data.ts",
+        "line": 75,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "delegation-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 16.287534121929028,
+          "w": 4.6875,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "engine-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 16.19654231119199,
+          "w": 4.625,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "forms-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 16.19654231119199,
+          "w": 4.625,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "hr-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 16.10555050045496,
+          "w": 4.75,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "machine-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 16.19654231119199,
+          "w": 4.625,
+          "h": 2.72975432211101
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "mission-objectives",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 16.287534121929028,
+          "w": 4.625,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uapprove",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 47.13375796178344,
+          "w": 4.5625,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udashview",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 47.224749772520475,
+          "w": 4.5,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udo",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 47.224749772520475,
+          "w": 4.5,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uengine",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 47.13375796178344,
+          "w": 4.5625,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uforms",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 39.1875,
+          "y": 3.821656050955414,
+          "w": 4.875,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uforms",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 34.4375,
+          "y": 17.015468607825294,
+          "w": 9.375,
+          "h": 4.276615104640583
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uforms",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 47.13375796178344,
+          "w": 4.8125,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "urecords",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 47.224749772520475,
+          "w": 4.5,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "utraining",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 47.224749772520475,
+          "w": 4.5,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uusers",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 16.10555050045496,
+          "w": 4.75,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "work-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 16.10555050045496,
+          "w": 4.75,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 34.329,
+          "y": 56.401,
+          "w": 14.199,
+          "h": 2.021
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udo",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uapprove",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uforms",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 34.295,
+          "y": 2.601,
+          "w": 4.636,
+          "h": 2.378
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uforms",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.457,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "urecords",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uengine",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "utraining",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 40.724,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "mission-objectives",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "work-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "engine-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "hr-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "machine-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "forms-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 42.062,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "delegation-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 36.264,
+          "w": 3.249,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uusers",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 31.805,
+          "w": 3.249,
+          "h": 1.858
+        }
+      }
+    ],
+    "m_bfdc78bbdd8e3997": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 13,
+        "kind": "literal"
+      }
+    ],
+    "m_e971b7215f5b9c3c": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 13,
+        "kind": "literal"
+      }
+    ],
+    "m_dd1f5b743ea84e39": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 14,
+        "kind": "literal"
+      },
+      {
+        "file": "components/product-preview-data.ts",
+        "line": 50,
+        "kind": "literal"
+      },
+      {
+        "file": "components/scene-data.ts",
+        "line": 91,
+        "kind": "literal"
+      },
+      {
+        "file": "components/scene-data.ts",
+        "line": 358,
+        "kind": "literal"
+      },
+      {
+        "file": "components/scene-data.ts",
+        "line": 436,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uapprove",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 34.4375,
+          "y": 17.015468607825294,
+          "w": 12.125,
+          "h": 4.9135577797998184
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uapprove",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 35.21383075523203,
+          "w": 6.125,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udashview",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 35.21383075523203,
+          "w": 5.75,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udo",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 35.122838944494994,
+          "w": 5.8125,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uengine",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 35.21383075523203,
+          "w": 5.75,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uforms",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 35.21383075523203,
+          "w": 5.75,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "urecords",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 35.21383075523203,
+          "w": 5.75,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "utraining",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 35.21383075523203,
+          "w": 5.75,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 76.795,
+          "y": 41.314,
+          "w": 14.2,
+          "h": 2.021
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udo",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uapprove",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 33.874,
+          "y": 2.601,
+          "w": 6.116,
+          "h": 2.378
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uapprove",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.521,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uforms",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "urecords",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uengine",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "utraining",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 31.173,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "mission-objectives",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "work-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "engine-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "hr-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "machine-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "forms-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 32.511,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "delegation-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 26.714,
+          "w": 4.23,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uusers",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 22.255,
+          "w": 4.23,
+          "h": 1.858
+        }
+      }
+    ],
+    "m_dfa1060efd77c9f2": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 14,
+        "kind": "literal"
+      }
+    ],
+    "m_9d7a8476a0167a4a": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 14,
+        "kind": "literal"
+      },
+      {
+        "file": "views/Home.tsx",
+        "line": 15,
+        "kind": "jsx"
+      }
+    ],
+    "m_5f78edbd9038883b": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 15,
+        "kind": "literal"
+      }
+    ],
+    "m_4d8c1bb214c4a3e6": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 15,
+        "kind": "literal"
+      }
+    ],
+    "m_60ea11af2cae4bb4": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 24,
+        "kind": "jsx"
+      }
+    ],
+    "m_bce232502c498c43": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 25,
+        "kind": "jsx"
+      }
+    ],
+    "m_7d34b26b6427bdae": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 28,
+        "kind": "jsx"
+      }
+    ],
+    "m_2d548f31dfd557ad": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 32,
+        "kind": "jsx"
+      }
+    ],
+    "m_6f52f425453aa3c9": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 33,
+        "kind": "jsx"
+      }
+    ],
+    "m_7a978b605e4e186e": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 34,
+        "kind": "jsx"
+      }
+    ],
+    "m_d59921d83a6eba97": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 44,
+        "kind": "jsx"
+      }
+    ],
+    "m_8c8d734786818909": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 53,
+        "kind": "jsx"
+      }
+    ],
+    "m_70e435b936266168": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 62,
+        "kind": "jsx"
+      }
+    ],
+    "m_7a57416d74a94cfc": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 64,
+        "kind": "jsx"
+      }
+    ],
+    "m_5bbd0dee3e3eaaa1": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 64,
+        "kind": "jsx"
+      }
+    ],
+    "m_e5a1a519a1a74c75": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 64,
+        "kind": "jsx"
+      }
+    ],
+    "m_c6838ed989fd7d93": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 65,
+        "kind": "jsx"
+      }
+    ],
+    "m_c9f388a0b41a0bda": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 65,
+        "kind": "jsx"
+      }
+    ],
+    "m_52aebf9ca2e34f2a": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 65,
+        "kind": "jsx"
+      }
+    ],
+    "m_bf4ddd2b64d21649": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 66,
+        "kind": "jsx"
+      }
+    ],
+    "m_ba50b672bff5b994": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 66,
+        "kind": "jsx"
+      }
+    ],
+    "m_c42bab28e1aa2195": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 66,
+        "kind": "jsx"
+      }
+    ],
+    "m_85452b271332d73a": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 76,
+        "kind": "jsx"
+      }
+    ],
+    "m_65f73443f3a18be0": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 76,
+        "kind": "jsx"
+      }
+    ],
+    "m_48361ec72490876c": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 78,
+        "kind": "jsx"
+      }
+    ],
+    "m_66a18f4d2672008d": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 79,
+        "kind": "jsx"
       }
     ],
     "m_656ac14f6bb30e0b": [
@@ -2540,308 +4550,6 @@
         "kind": "literal"
       }
     ],
-    "m_dd1f5b743ea84e39": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 50,
-        "kind": "literal"
-      },
-      {
-        "file": "components/scene-data.ts",
-        "line": 91,
-        "kind": "literal"
-      },
-      {
-        "file": "components/scene-data.ts",
-        "line": 358,
-        "kind": "literal"
-      },
-      {
-        "file": "components/scene-data.ts",
-        "line": 436,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/translate.ts",
-        "line": 8,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uapprove",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 34.4375,
-          "y": 17.015468607825294,
-          "w": 12.125,
-          "h": 4.9135577797998184
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uapprove",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 35.21383075523203,
-          "w": 6.125,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udashview",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 35.21383075523203,
-          "w": 5.75,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udo",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 35.122838944494994,
-          "w": 5.8125,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uengine",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 35.21383075523203,
-          "w": 5.75,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uforms",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 35.21383075523203,
-          "w": 5.75,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "urecords",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 35.21383075523203,
-          "w": 5.75,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "utraining",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 35.21383075523203,
-          "w": 5.75,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 76.795,
-          "y": 41.314,
-          "w": 14.2,
-          "h": 2.021
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udo",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uapprove",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 33.874,
-          "y": 2.601,
-          "w": 6.116,
-          "h": 2.378
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uapprove",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uforms",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "urecords",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uengine",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "utraining",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 31.173,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "mission-objectives",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "work-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "engine-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "hr-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "machine-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "forms-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 32.511,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 26.714,
-          "w": 4.23,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uusers",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 22.255,
-          "w": 4.23,
-          "h": 1.858
-        }
-      }
-    ],
     "m_08282d27da52e0bb": [
       {
         "file": "components/product-preview-data.ts",
@@ -2904,793 +4612,11 @@
         "kind": "literal"
       }
     ],
-    "m_31b7ba902224a899": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 70,
-        "kind": "literal"
-      },
-      {
-        "file": "components/scene-data.ts",
-        "line": 75,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/translate.ts",
-        "line": 8,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "delegation-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 16.287534121929028,
-          "w": 4.6875,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "engine-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 16.19654231119199,
-          "w": 4.625,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "forms-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 16.19654231119199,
-          "w": 4.625,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "hr-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 16.10555050045496,
-          "w": 4.75,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "machine-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 16.19654231119199,
-          "w": 4.625,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "mission-objectives",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 16.287534121929028,
-          "w": 4.625,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uapprove",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 47.13375796178344,
-          "w": 4.5625,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udashview",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 47.224749772520475,
-          "w": 4.5,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udo",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 47.224749772520475,
-          "w": 4.5,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uengine",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 47.13375796178344,
-          "w": 4.5625,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uforms",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 39.1875,
-          "y": 3.821656050955414,
-          "w": 4.875,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uforms",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 34.4375,
-          "y": 17.015468607825294,
-          "w": 9.375,
-          "h": 4.276615104640583
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uforms",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 47.13375796178344,
-          "w": 4.8125,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "urecords",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 47.224749772520475,
-          "w": 4.5,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "utraining",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 47.224749772520475,
-          "w": 4.5,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uusers",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 16.10555050045496,
-          "w": 4.75,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "work-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 16.10555050045496,
-          "w": 4.75,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 34.329,
-          "y": 56.401,
-          "w": 14.199,
-          "h": 2.021
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udo",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uapprove",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uforms",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 34.295,
-          "y": 2.601,
-          "w": 4.636,
-          "h": 2.378
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uforms",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.457,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "urecords",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uengine",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "utraining",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 40.724,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "mission-objectives",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "work-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "engine-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "hr-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "machine-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "forms-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 42.062,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 36.264,
-          "w": 3.249,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uusers",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 31.805,
-          "w": 3.249,
-          "h": 1.858
-        }
-      }
-    ],
     "m_ebfe084ff4facb4b": [
       {
         "file": "components/product-preview-data.ts",
         "line": 72,
         "kind": "literal"
-      }
-    ],
-    "m_6d0352aed1e0b4f4": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 76,
-        "kind": "literal"
-      },
-      {
-        "file": "components/scene-data.ts",
-        "line": 454,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/translate.ts",
-        "line": 8,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "delegation-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 21.656050955414013,
-          "w": 5.5625,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "engine-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 21.747042766151043,
-          "w": 5.5625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "forms-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 21.656050955414013,
-          "w": 5.5625,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "hr-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 21.747042766151043,
-          "w": 5.5625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "machine-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 21.656050955414013,
-          "w": 5.5625,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "mission-objectives",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 21.747042766151043,
-          "w": 5.375,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uapprove",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 52.77525022747953,
-          "w": 5.3125,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udashview",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 52.77525022747953,
-          "w": 5.3125,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udo",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 52.77525022747953,
-          "w": 5.375,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uengine",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 52.77525022747953,
-          "w": 5.4375,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uforms",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 52.77525022747953,
-          "w": 5.3125,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "urecords",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 39.1875,
-          "y": 3.912647861692448,
-          "w": 5.75,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "urecords",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 34.5,
-          "y": 17.288444040036396,
-          "w": 11.0625,
-          "h": 3.6396724294813465
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "urecords",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 52.50227479526842,
-          "w": 5.875,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "utraining",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 52.77525022747953,
-          "w": 5.3125,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uusers",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 21.747042766151043,
-          "w": 5.5625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "work-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 21.656050955414013,
-          "w": 5.5625,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 76.795,
-          "y": 50.957,
-          "w": 14.2,
-          "h": 2.021
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udo",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uapprove",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uforms",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "urecords",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 34.295,
-          "y": 2.601,
-          "w": 5.724,
-          "h": 2.378
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "urecords",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.246,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uengine",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "utraining",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 45.183,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "mission-objectives",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "work-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "engine-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "hr-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "machine-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "forms-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 46.521,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 40.724,
-          "w": 4.008,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uusers",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 36.264,
-          "w": 4.008,
-          "h": 1.858
-        }
       }
     ],
     "m_8b7db2b80251dbb4": [
@@ -3713,7 +4639,7 @@
       },
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       },
       {
@@ -3804,7 +4730,7 @@
       },
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       },
       {
@@ -8384,7 +9310,7 @@
       },
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
@@ -9311,7 +10237,7 @@
         "kind": "literal"
       }
     ],
-    "m_f85ffd08275f7d9d": [
+    "m_81ac457f6f2c1650": [
       {
         "file": "components/story-data.ts",
         "line": 3,
@@ -9694,7 +10620,7 @@
         "kind": "interpolated"
       }
     ],
-    "m_fb581de1e4c84d53": [
+    "m_c508518efd30573f": [
       {
         "file": "components/StoryPlayer.tsx",
         "line": 69,
@@ -10459,7 +11385,7 @@
         "kind": "jsx"
       }
     ],
-    "m_d7211459705d0e23": [
+    "m_a0300717ba55d3c9": [
       {
         "file": "views/BookADemo.tsx",
         "line": 14,
@@ -10508,7 +11434,7 @@
         "kind": "literal"
       }
     ],
-    "m_17104dae90ea566f": [
+    "m_a10a53854bca1823": [
       {
         "file": "views/BookADemo.tsx",
         "line": 18,
@@ -10522,14 +11448,14 @@
         "kind": "literal"
       }
     ],
-    "m_017a004a77b843b4": [
+    "m_69db1583c0e26968": [
       {
         "file": "views/BookADemo.tsx",
         "line": 19,
         "kind": "literal"
       }
     ],
-    "m_005d0f4eeb499abc": [
+    "m_a1e31ce5d4120783": [
       {
         "file": "views/BookADemo.tsx",
         "line": 19,
@@ -10537,13 +11463,6 @@
       }
     ],
     "m_4fb6a8bf9508c227": [
-      {
-        "file": "views/BookADemo.tsx",
-        "line": 21,
-        "kind": "jsx"
-      }
-    ],
-    "m_4654a8b856c3d84a": [
       {
         "file": "views/BookADemo.tsx",
         "line": 21,
@@ -10565,6 +11484,20 @@
       }
     ],
     "m_5898868a7aa77e77": [
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 23,
+        "kind": "jsx"
+      }
+    ],
+    "m_69c29fa37599edb1": [
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 23,
+        "kind": "jsx"
+      }
+    ],
+    "m_9b4fcae3703dd368": [
       {
         "file": "views/BookADemo.tsx",
         "line": 23,
@@ -10607,7 +11540,7 @@
       },
       {
         "file": "i18n/metadata.ts",
-        "line": 5,
+        "line": 14,
         "kind": "literal"
       }
     ],
@@ -10660,423 +11593,409 @@
         "kind": "jsx"
       }
     ],
-    "m_235027af5c440aca": [
+    "m_9d86159047779dc9": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_e8d95344453cd74f": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_93c59f1918d177c6": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_e1ee66c4bdf33f84": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_72b3470b3391adb3": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
-    "m_eb13da2bb54c7b42": [
+    "m_81b325c6a81b2059": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_5a8517a250b772c0": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_ee567e59a762fdf8": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_98792ffeed0f158d": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_5424fb93e6a618ca": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_bc5698804b4d712f": [
       {
         "file": "views/Home.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_1a0014aee61fe97d": [
       {
         "file": "views/Home.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_6c42aedc1c5994b8": [
       {
         "file": "views/Home.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_e1a21e74712e4e98": [
       {
         "file": "views/Home.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_bb22ab6a2b587d5a": [
       {
         "file": "views/Home.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_54ac16d143a4e42f": [
       {
         "file": "views/Home.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "literal"
       }
     ],
     "m_2ce9ef29a8909e85": [
       {
         "file": "views/Home.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "literal"
       }
     ],
     "m_41d6b1743e549b9f": [
       {
         "file": "views/Home.tsx",
-        "line": 10,
-        "kind": "jsx"
-      }
-    ],
-    "m_35da71a01acae8cb": [
-      {
-        "file": "views/Home.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_736ad36f33ca5ee7": [
       {
         "file": "views/Home.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_839adb9129fd958b": [
       {
         "file": "views/Home.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_7f7beb24c2625b12": [
       {
         "file": "views/Home.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_aca6c34c2cb84b63": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_87309bcf80500668": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_84fccb7151850eef": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_58f820bb7a287413": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_71082fdfe98c1edf": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_d77c25ee6fca04bf": [
       {
         "file": "views/Home.tsx",
-        "line": 12,
+        "line": 14,
         "kind": "jsx"
       }
     ],
     "m_021225d15ab87de9": [
       {
         "file": "views/Home.tsx",
-        "line": 12,
+        "line": 14,
         "kind": "jsx"
       }
     ],
     "m_6ae787e13164c51c": [
       {
         "file": "views/Home.tsx",
-        "line": 12,
+        "line": 14,
         "kind": "jsx"
       }
     ],
     "m_8625d2ab0213ad9b": [
       {
         "file": "views/Home.tsx",
-        "line": 12,
+        "line": 14,
         "kind": "jsx"
       }
     ],
     "m_3d438ff2da5a842a": [
       {
         "file": "views/Home.tsx",
-        "line": 12,
+        "line": 14,
         "kind": "jsx"
       }
     ],
     "m_489e9e46fa4f8dd5": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_3933efb4627d4787": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_2e0f13390f91ef35": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
-        "kind": "jsx"
-      }
-    ],
-    "m_53f661f4874a0f8d": [
-      {
-        "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_8e51e4d333711cbc": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_17eb301aad6bfd78": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_6bcbcd9e82784fbe": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_42f63a631ca2e89f": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_ba97dafbf068f2f5": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_553aa8d28b2c26fe": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_715ba49853d7591e": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_9dbf7c497268e8cf": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_6f9048dd18d63f21": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_83632deb19d87165": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_6a32edaa9e63657f": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_52ffa2d63e57dc83": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_d7d77c59e5734265": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_43eced9cc3fef289": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_045320359988ce3a": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_84f999cafc7b910f": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_27792a6a9f5b3a5f": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 15,
         "kind": "jsx"
       }
     ],
     "m_a966f8de9d9dd3cd": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "jsx"
       }
     ],
     "m_21179ea6281aec72": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "jsx"
       }
     ],
     "m_2ef6cccab0371fe8": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "jsx"
       }
     ],
     "m_b41d7ac635056205": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "jsx"
       }
     ],
     "m_c4fe464a77a9d10a": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "jsx"
       }
     ],
     "m_2fd14ebe28d8be51": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "jsx"
       }
     ],
     "m_8de6e8d6c611c87d": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       },
       {
@@ -11094,294 +12013,364 @@
     "m_90d33c7d75956921": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_9d4f20e490a6fe68": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_c6c129b7c051a3bd": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_658b5bcf91fd26a9": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_edee7825078e880f": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_0f331a1dbf876ad6": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_811911e24bf603be": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_50f666425a7dfb1e": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_b70463103eefaa65": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_c1f43b8fad7537eb": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_097d05ba50e9dbd2": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_0b6bf81efb266d2a": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_1de421de793f98cd": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_7f806256df653bfd": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_e013d99a98ac54d0": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_cf6b7d779de2bbc6": [
       {
         "file": "views/Home.tsx",
-        "line": 14,
+        "line": 16,
         "kind": "literal"
-      }
-    ],
-    "m_a765c45d72e7f0f7": [
-      {
-        "file": "views/Home.tsx",
-        "line": 14,
-        "kind": "jsx"
       }
     ],
     "m_50f70da2db0cd6a1": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "jsx"
       }
     ],
     "m_2d9252a6b00649ed": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "jsx"
       }
     ],
     "m_190ecff64515f70c": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "literal"
       }
     ],
     "m_f38bb5996dcad6b0": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "literal"
       }
     ],
     "m_811adcd46bb39840": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "literal"
       }
     ],
     "m_ba04ee9f3eda2cb8": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "literal"
       }
     ],
     "m_1773c7583e744efd": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "literal"
       }
     ],
     "m_5373d272ba481330": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "literal"
       }
     ],
     "m_ef2899bfe4733eae": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 18,
         "kind": "literal"
       }
     ],
     "m_eb3a13d4c14e1fc7": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 18,
+        "kind": "literal"
+      }
+    ],
+    "m_44fba5804ad44187": [
+      {
+        "file": "views/Home.tsx",
+        "line": 18,
+        "kind": "literal"
+      }
+    ],
+    "m_6778b5274f888051": [
+      {
+        "file": "views/Home.tsx",
+        "line": 18,
+        "kind": "literal"
+      }
+    ],
+    "m_5f11be2919493744": [
+      {
+        "file": "views/Home.tsx",
+        "line": 18,
+        "kind": "literal"
+      }
+    ],
+    "m_f0323972df573a68": [
+      {
+        "file": "views/Home.tsx",
+        "line": 18,
+        "kind": "literal"
+      }
+    ],
+    "m_5feeeeb5d1dfd82a": [
+      {
+        "file": "views/Home.tsx",
+        "line": 18,
+        "kind": "literal"
+      }
+    ],
+    "m_b94880c6c8b8ee99": [
+      {
+        "file": "views/Home.tsx",
+        "line": 18,
         "kind": "literal"
       }
     ],
     "m_cfcc298cc3bc21a5": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 19,
         "kind": "jsx"
       }
     ],
-    "m_7737afb12aa70992": [
+    "m_80bb18a34dfb3e8c": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
-        "kind": "literal"
-      }
-    ],
-    "m_39b86e0926ef173c": [
-      {
-        "file": "views/Home.tsx",
-        "line": 16,
-        "kind": "literal"
+        "line": 19,
+        "kind": "jsx"
       }
     ],
     "m_cb8b28f735037717": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 19,
         "kind": "jsx"
       }
     ],
     "m_ca2a48c2e1832155": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 19,
         "kind": "jsx"
       }
     ],
     "m_a8df6d937c29b2c0": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_b043c272d386dbaa": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "interpolated"
       }
     ],
     "m_01394f8f105bc905": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_0ba85a0026d5e58e": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_894d5e77e91de3fe": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_efede56cac3220f0": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_2d976d07fe674cb7": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "literal"
       }
     ],
     "m_81ab275217579919": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
     "m_0a187a75c740a1a0": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "jsx"
       }
     ],
-    "m_05a4ddee9b6902a3": [
+    "m_807df229794f05f9": [
       {
-        "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "file": "views/Privacy.tsx",
+        "line": 12,
+        "kind": "jsx"
+      }
+    ],
+    "m_20d951fe30a8fd10": [
+      {
+        "file": "views/Privacy.tsx",
+        "line": 13,
+        "kind": "jsx"
+      }
+    ],
+    "m_4a208be7a1e13a6e": [
+      {
+        "file": "views/Privacy.tsx",
+        "line": 14,
+        "kind": "jsx"
+      }
+    ],
+    "m_fecdc1f70c03ff2b": [
+      {
+        "file": "views/Privacy.tsx",
+        "line": 15,
+        "kind": "jsx"
+      }
+    ],
+    "m_3646ddb64e3836e5": [
+      {
+        "file": "views/Privacy.tsx",
+        "line": 16,
+        "kind": "jsx"
+      }
+    ],
+    "m_2b5c3d26721ae9c3": [
+      {
+        "file": "views/Privacy.tsx",
+        "line": 17,
+        "kind": "jsx"
+      }
+    ],
+    "m_1d87f02be125a405": [
+      {
+        "file": "views/Privacy.tsx",
+        "line": 18,
         "kind": "jsx"
       }
     ],
@@ -11428,52 +12417,73 @@
         "kind": "literal"
       }
     ],
-    "m_37db056e20ab430d": [
+    "m_c55b4256b37d5d64": [
       {
         "file": "i18n/metadata.ts",
-        "line": 5,
+        "line": 7,
         "kind": "literal"
       }
     ],
-    "m_981df12b6af0cb6d": [
+    "m_c60dff45c48a5f61": [
       {
         "file": "i18n/metadata.ts",
-        "line": 5,
+        "line": 8,
         "kind": "literal"
       }
     ],
-    "m_8a72fed48eb0e10a": [
+    "m_1df4593cf0bd8774": [
       {
         "file": "i18n/metadata.ts",
-        "line": 5,
+        "line": 10,
         "kind": "literal"
       }
     ],
-    "m_2c001e5d18904ab9": [
+    "m_1ac34adf7388fd2e": [
       {
         "file": "i18n/metadata.ts",
-        "line": 5,
+        "line": 12,
+        "kind": "literal"
+      }
+    ],
+    "m_5013432203659d93": [
+      {
+        "file": "i18n/metadata.ts",
+        "line": 12,
+        "kind": "literal"
+      }
+    ],
+    "m_afed34b534c085c1": [
+      {
+        "file": "i18n/metadata.ts",
+        "line": 13,
         "kind": "literal"
       }
     ],
     "m_31ee7c1024c6a2f3": [
       {
         "file": "i18n/metadata.ts",
-        "line": 5,
+        "line": 13,
         "kind": "literal"
       }
     ],
-    "m_b4d5ede4598395da": [
+    "m_8a72fed48eb0e10a": [
       {
         "file": "i18n/metadata.ts",
-        "line": 5,
+        "line": 14,
         "kind": "literal"
       }
     ],
-    "m_b50617fccc181190": [
+    "m_ad46378d810681b0": [
       {
         "file": "i18n/metadata.ts",
-        "line": 5,
+        "line": 15,
+        "kind": "literal"
+      }
+    ],
+    "m_62db12c43759a86c": [
+      {
+        "file": "i18n/metadata.ts",
+        "line": 15,
         "kind": "literal"
       }
     ],
@@ -11837,365 +12847,6 @@
         "file": "i18n/translate.ts",
         "line": 8,
         "kind": "literal"
-      }
-    ],
-    "m_14963a6ad9813a40": [
-      {
-        "file": "i18n/translate.ts",
-        "line": 8,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "delegation-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 27.479526842584168,
-          "w": 4.875,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "engine-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 27.388535031847134,
-          "w": 4.9375,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "forms-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 27.388535031847134,
-          "w": 4.9375,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "hr-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 27.388535031847134,
-          "w": 4.9375,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "machine-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 27.479526842584168,
-          "w": 4.875,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "mission-objectives",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 27.479526842584168,
-          "w": 4.875,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uapprove",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 57.961783439490446,
-          "w": 4.9375,
-          "h": 2.9117379435850776
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udashview",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 57.961783439490446,
-          "w": 4.9375,
-          "h": 2.9117379435850776
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udo",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 58.052775250227484,
-          "w": 5,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uengine",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 58.052775250227484,
-          "w": 5.3125,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uforms",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 58.052775250227484,
-          "w": 5,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "urecords",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 57.961783439490446,
-          "w": 5,
-          "h": 2.9117379435850776
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "utraining",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 57.961783439490446,
-          "w": 5,
-          "h": 2.9117379435850776
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uusers",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 27.388535031847134,
-          "w": 4.9375,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "work-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 27.388535031847134,
-          "w": 4.9375,
-          "h": 2.72975432211101
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 34.329,
-          "y": 48.003,
-          "w": 14.199,
-          "h": 2.021
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udo",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uapprove",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uforms",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "urecords",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uengine",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 34.295,
-          "y": 2.601,
-          "w": 4.967,
-          "h": 2.378
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uengine",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.742,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "utraining",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 54.102,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "mission-objectives",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "work-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "engine-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "hr-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "machine-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "forms-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 55.439,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 49.642,
-          "w": 3.521,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uusers",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 45.183,
-          "w": 3.521,
-          "h": 1.858
-        }
       }
     ],
     "m_c8f48a68649d1cae": [

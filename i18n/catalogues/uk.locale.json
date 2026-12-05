@@ -1889,10 +1889,6 @@
       "source": "Prefer email?",
       "text": "Віддаєте перевагу електронній пошті?"
     },
-    "m_4654a8b856c3d84a": {
-      "source": "info@ubossai.com",
-      "text": "info@ubossai.com"
-    },
     "m_d7b726f9014133a7": {
       "source": "PERSONAL DEMO",
       "text": "ПЕРСОНАЛЬНА ДЕМО"
@@ -4976,6 +4972,398 @@
     "m_5cfac222c669e808": {
       "source": "Delegation shows who covers tasks and approvals, and when.",
       "text": "Делегування показує, хто покриває завдання та затвердження та коли."
+    },
+    "m_13296469a040b167": {
+      "source": "Interest: {value}",
+      "text": "Інтерес: {value}"
+    },
+    "m_32ee720859533956": {
+      "source": "Current ERP: {value}",
+      "text": "Поточний ERP: {value}"
+    },
+    "m_397efe48ed06d8fa": {
+      "source": "I’m interested in",
+      "text": "Мене цікавить"
+    },
+    "m_1c0a3f390f2db076": {
+      "source": "A demo",
+      "text": "Демо"
+    },
+    "m_8052e64cb5e802a9": {
+      "source": "A 30-day pilot",
+      "text": "30-денний пілот"
+    },
+    "m_555c0c7cbf086c05": {
+      "source": "A partnership",
+      "text": "Партнерство"
+    },
+    "m_c511e4521b37dc56": {
+      "source": "Current ERP",
+      "text": "Актуальний ERP"
+    },
+    "m_e016fa2dbd8d4ca7": {
+      "source": "Select if applicable",
+      "text": "Виберіть, якщо це можливо"
+    },
+    "m_4b0a8cbe6776e921": {
+      "source": "Other ERP",
+      "text": "Інші ERP"
+    },
+    "m_f5a98902c4484a35": {
+      "source": "No ERP",
+      "text": "Немає ERP"
+    },
+    "m_ba445cff3898a3f2": {
+      "source": "Privacy policy",
+      "text": "Політика конфіденційності"
+    },
+    "m_76c86c4c32432be3": {
+      "source": "Modules",
+      "text": "Модулі"
+    },
+    "m_5dab502bfba3c3df": {
+      "source": "Partners",
+      "text": "Партнери"
+    },
+    "m_39eb16d16ce1f032": {
+      "source": "sales@ubossai.com",
+      "text": "sales@ubossai.com"
+    },
+    "m_67fb07c493a6533f": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™.",
+      "text": "UCXO.ai™ є продуктом UBOSS AI™."
+    },
+    "m_f41c78c518a17bf0": {
+      "source": "UCXO.ai™ home",
+      "text": "UCXO.ai™ додому"
+    },
+    "m_1f97f8366d381e4d": {
+      "source": "by UBOSS AI™",
+      "text": "від UBOSS AI™"
+    },
+    "m_86e3ce8aa1465eb1": {
+      "source": "Start a 30-day pilot",
+      "text": "Розпочніть 30-денний пілот"
+    },
+    "m_689a870091140ecf": {
+      "source": "Read the case study",
+      "text": "Прочитайте кейс"
+    },
+    "m_55a2c81987d15318": {
+      "source": "Business Mission Management",
+      "text": "Управління діловою місією"
+    },
+    "m_4464f9e5aa1e0ac2": {
+      "source": "Set business objectives and connect them to owners, plans, and outcomes.",
+      "text": "Встановіть бізнес-цілі та пов’яжіть їх із власниками, планами та результатами."
+    },
+    "m_504f883a1692a0d4": {
+      "source": "Workflow Execution",
+      "text": "Виконання робочого процесу"
+    },
+    "m_d424e4e08c7ba8c3": {
+      "source": "Run approved workflows and track progress, exceptions, and handoffs.",
+      "text": "Виконуйте затверджені робочі процеси та відстежуйте прогрес, винятки та передачі."
+    },
+    "m_481743066eda7cd2": {
+      "source": "Work Notifications",
+      "text": "Повідомлення про роботу"
+    },
+    "m_1ec319689fa9d55d": {
+      "source": "Send reminders, escalations, and conversations to the people responsible for the work.",
+      "text": "Надсилайте нагадування, ескалації та бесіди людям, відповідальним за роботу."
+    },
+    "m_a3206c30cb7d9027": {
+      "source": "Smart Task Management",
+      "text": "Розумне керування завданнями"
+    },
+    "m_2e1043dfea41a3d0": {
+      "source": "Give people a clear place to receive, complete, and track assigned tasks.",
+      "text": "Надайте людям чітке місце для отримання, виконання та відстеження призначених завдань."
+    },
+    "m_298e1a802d8cbc13": {
+      "source": "Digital Records",
+      "text": "Цифрові записи"
+    },
+    "m_1cfb732c4281a303": {
+      "source": "Keep completed forms, decisions, and workflow evidence together.",
+      "text": "Зберігайте разом заповнені форми, рішення та докази робочого процесу."
+    },
+    "m_bfdc78bbdd8e3997": {
+      "source": "Digital Forms",
+      "text": "Цифрові форми"
+    },
+    "m_e971b7215f5b9c3c": {
+      "source": "Capture structured information and use it to start or advance a workflow.",
+      "text": "Збирайте структуровану інформацію та використовуйте її для запуску або просування робочого процесу."
+    },
+    "m_dfa1060efd77c9f2": {
+      "source": "Approval Workflow Automation",
+      "text": "Автоматизація робочого процесу затвердження"
+    },
+    "m_9d7a8476a0167a4a": {
+      "source": "Automate hierarchy-based approvals for faster, transparent, and accountable decisions.",
+      "text": "Автоматизуйте затвердження на основі ієрархії для швидшого, прозорого та підзвітного прийняття рішень."
+    },
+    "m_5f78edbd9038883b": {
+      "source": "Business Visibility",
+      "text": "Ділова видимість"
+    },
+    "m_4d8c1bb214c4a3e6": {
+      "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
+      "text": "Переглядайте пріоритети, завдання, схвалення та перебіг робочого процесу в одній робочій області."
+    },
+    "m_60ea11af2cae4bb4": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
+      "text": "UCXO.ai™ — цілісна платформа Agentic AI"
+    },
+    "m_bce232502c498c43": {
+      "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
+      "text": "Одна інтелектуальна платформа. Розумніші робочі процеси. Краща ефективність бізнесу."
+    },
+    "m_7d34b26b6427bdae": {
+      "source": "Watch the workflow explainer",
+      "text": "Подивіться пояснення робочого процесу"
+    },
+    "m_2d548f31dfd557ad": {
+      "source": "Enhanced Visibility",
+      "text": "Покращена видимість"
+    },
+    "m_6f52f425453aa3c9": {
+      "source": "Intelligent Control",
+      "text": "Інтелектуальне керування"
+    },
+    "m_7a978b605e4e186e": {
+      "source": "Seamless Process Automation",
+      "text": "Безперебійна автоматизація процесів"
+    },
+    "m_d59921d83a6eba97": {
+      "source": "The 8 modules of UCXO.ai™",
+      "text": "8 модулів UCXO.ai™"
+    },
+    "m_8c8d734786818909": {
+      "source": "Plus UTraining, Work Planner, Engine Planner and the Masters for setup.",
+      "text": "Плюс UTraining, Work Planner, Engine Planner та Masters для налаштування."
+    },
+    "m_70e435b936266168": {
+      "source": "Workflows by industry",
+      "text": "Робочі процеси за галузями"
+    },
+    "m_7a57416d74a94cfc": {
+      "source": "Pharma and medical devices",
+      "text": "Фармацевтичні та медичні прилади"
+    },
+    "m_5bbd0dee3e3eaaa1": {
+      "source": "SOP revision and training",
+      "text": "Перегляд СОП та навчання"
+    },
+    "m_e5a1a519a1a74c75": {
+      "source": "Route revised procedures for approval, then assign training and keep the completion evidence.",
+      "text": "Направте переглянуті процедури на затвердження, потім призначте навчання та зберігайте докази завершення."
+    },
+    "m_c6838ed989fd7d93": {
+      "source": "Manufacturing",
+      "text": "Виробництво"
+    },
+    "m_c9f388a0b41a0bda": {
+      "source": "Production planning",
+      "text": "Планування виробництва"
+    },
+    "m_52aebf9ca2e34f2a": {
+      "source": "Connect readiness checks, work assignments, and production handoffs.",
+      "text": "Підключіть перевірки готовності, робочі призначення та передачі виробництва."
+    },
+    "m_bf4ddd2b64d21649": {
+      "source": "Purchasing and quality",
+      "text": "Закупівля і якість"
+    },
+    "m_ba50b672bff5b994": {
+      "source": "Purchase and quality approvals",
+      "text": "Дозвіл на закупівлю та якість"
+    },
+    "m_c42bab28e1aa2195": {
+      "source": "Send requests to the right approver with the records they need to decide.",
+      "text": "Надсилайте запити потрібному затверджувачу із записами, які їм потрібні для прийняття рішення."
+    },
+    "m_85452b271332d73a": {
+      "source": "ERP users and implementation partners",
+      "text": "Користувачі ERP та партнери по впровадженню"
+    },
+    "m_65f73443f3a18be0": {
+      "source": "Works alongside SAP and Oracle",
+      "text": "Працює разом із SAP та Oracle"
+    },
+    "m_48361ec72490876c": {
+      "source": "Keep SAP or Oracle for your system of record. Use UCXO.ai™ to coordinate the forms, tasks, approvals, and handoffs around it. We can discuss the integration points your workflow needs.",
+      "text": "Збережіть SAP або Oracle для вашої системи записів. Використовуйте UCXO.ai™, щоб координувати форми, завдання, схвалення та передачі навколо нього. Ми можемо обговорити точки інтеграції, які потрібні вашому робочому процесу."
+    },
+    "m_66a18f4d2672008d": {
+      "source": "Become a partner",
+      "text": "Стати партнером"
+    },
+    "m_81ac457f6f2c1650": {
+      "source": "UObjective (Mission & Objectives) connects committed work and resources through Work Planner and Engine Planner.",
+      "text": "UObjective (Місія та цілі) поєднує віддану роботу та ресурси через Планувальник робіт і Engine Planner."
+    },
+    "m_c508518efd30573f": {
+      "source": "How UCXO.ai™ works",
+      "text": "Як працює UCXO.ai™"
+    },
+    "m_a0300717ba55d3c9": {
+      "source": "See UCXO.ai™ with a workflow from your business.",
+      "text": "Перегляньте UCXO.ai™ з робочим процесом вашого бізнесу."
+    },
+    "m_69c29fa37599edb1": {
+      "source": "Schedule with Pranav Singh",
+      "text": "Розклад з Pranav Singh"
+    },
+    "m_9b4fcae3703dd368": {
+      "source": "Contact us for a time during UK, European, or US business hours.",
+      "text": "Зв’яжіться з нами на деякий час у робочі години Великобританії, Європи чи США."
+    },
+    "m_9d86159047779dc9": {
+      "source": "UObjective — Business Mission Management",
+      "text": "UObjective — Управління діловою місією"
+    },
+    "m_81b325c6a81b2059": {
+      "source": "UDo — Smart Task Management",
+      "text": "UDo — Розумне керування завданнями"
+    },
+    "m_80bb18a34dfb3e8c": {
+      "source": "See UCXO.ai™ in action.",
+      "text": "Дивіться UCXO.ai™ в дії."
+    },
+    "m_807df229794f05f9": {
+      "source": "This notice describes how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "У цьому повідомленні описано, як веб-сайт UCXO.ai™ обробляє демонстраційні запити та налаштування мови."
+    },
+    "m_20d951fe30a8fd10": {
+      "source": "Demo enquiries",
+      "text": "Демо запити"
+    },
+    "m_4a208be7a1e13a6e": {
+      "source": "The demo form prepares a message in your email app. If you send it, UBOSS AI™ receives the contact, company, and workflow details you choose to share. We use those details to reply, arrange a demo, and discuss the next steps you request.",
+      "text": "Демо-форма готує повідомлення у вашій програмі електронної пошти. Якщо ви надішлете його, UBOSS AI™ отримає контактну інформацію, компанію та деталі робочого процесу, якими ви вирішите поділитися. Ми використовуємо ці дані, щоб відповісти, організувати демонстрацію та обговорити наступні кроки, які ви запитуєте."
+    },
+    "m_fecdc1f70c03ff2b": {
+      "source": "Language preferences",
+      "text": "Мовні переваги"
+    },
+    "m_3646ddb64e3836e5": {
+      "source": "The site saves your language choice in your browser. If you change languages while filling in the form, the site temporarily keeps the draft in that browser tab.",
+      "text": "Сайт зберігає ваш вибір мови у вашому браузері. Якщо ви змінюєте мову під час заповнення форми, сайт тимчасово зберігає чернетку на цій вкладці браузера."
+    },
+    "m_2b5c3d26721ae9c3": {
+      "source": "Contact",
+      "text": "контакт"
+    },
+    "m_1d87f02be125a405": {
+      "source": "For questions about your enquiry or to request a correction or deletion, email",
+      "text": "Якщо у вас виникли запитання щодо вашого запиту або щоб подати запит на виправлення чи видалення, надішліть електронний лист"
+    },
+    "m_c55b4256b37d5d64": {
+      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
+      "text": "UCXO.AI — Холістична Agentic AI платформа для бізнесу"
+    },
+    "m_c60dff45c48a5f61": {
+      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI — агентська платформа ШІ для бізнесу. Керуйте СОП та документами, автоматизуйте робочі процеси затвердження та підключайте цифрові форми та записи."
+    },
+    "m_1df4593cf0bd8774": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
+      "text": "UCXO.ai™ — цілісна платформа Agentic AI від UBOSS AI™"
+    },
+    "m_1ac34adf7388fd2e": {
+      "source": "Book a demo — UCXO.ai™",
+      "text": "Замовити демо — UCXO.ai™"
+    },
+    "m_5013432203659d93": {
+      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
+      "text": "Замовте демонстрацію UCXO.ai™ або 30-денну пілотну програму та перенесіть робочий процес із свого бізнесу."
+    },
+    "m_afed34b534c085c1": {
+      "source": "How it works — UCXO.ai™",
+      "text": "Як це працює — UCXO.ai™"
+    },
+    "m_ad46378d810681b0": {
+      "source": "Privacy policy — UCXO.ai™",
+      "text": "Політика конфіденційності — UCXO.ai™"
+    },
+    "m_62db12c43759a86c": {
+      "source": "Learn how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "Дізнайтеся, як веб-сайт UCXO.ai™ обробляє демонстраційні запити та налаштування мови."
+    },
+    "m_44fba5804ad44187": {
+      "source": "Who is UCXO.ai™ for?",
+      "text": "Для кого UCXO.ai™?"
+    },
+    "m_6778b5274f888051": {
+      "source": "For business owners, operations leaders, and teams coordinating procedures, approvals, and records across departments.",
+      "text": "Для власників бізнесу, керівників операцій і команд, які координують процедури, погодження та записи між відділами."
+    },
+    "m_5f11be2919493744": {
+      "source": "Does it work with SAP or Oracle?",
+      "text": "Це працює з SAP чи Oracle?"
+    },
+    "m_f0323972df573a68": {
+      "source": "UCXO.ai™ works alongside an ERP. Discuss your existing systems and integration needs during the demo.",
+      "text": "UCXO.ai™ працює разом з ERP. Обговоріть існуючі системи та потреби в інтеграції під час демонстрації."
+    },
+    "m_5feeeeb5d1dfd82a": {
+      "source": "How do I start?",
+      "text": "Як почати?"
+    },
+    "m_b94880c6c8b8ee99": {
+      "source": "Book a demo or ask about a 30-day pilot.",
+      "text": "Замовте демонстрацію або запитайте про 30-денний пілот."
+    },
+    "m_a10a53854bca1823": {
+      "source": "See the product in action",
+      "text": "Перегляньте продукт у дії"
+    },
+    "m_69db1583c0e26968": {
+      "source": "Discuss a pilot",
+      "text": "Обговорити пілот"
+    },
+    "m_a1e31ce5d4120783": {
+      "source": "Choose one workflow to try with your team.",
+      "text": "Виберіть один робочий процес, щоб спробувати його разом зі своєю командою."
+    },
+    "m_118fc93037ad876c": {
+      "source": "SOPs, approvals, and training",
+      "text": "SOP, схвалення та навчання"
+    },
+    "m_dd84425b72da12c6": {
+      "source": "LinkedIn",
+      "text": "LinkedIn"
+    },
+    "m_bad57ef7837c8e6b": {
+      "source": "Instagram",
+      "text": "Instagram"
+    },
+    "m_fb7accfff8c6f8ea": {
+      "source": "YouTube",
+      "text": "YouTube"
+    },
+    "m_6a40edf1fc87a29f": {
+      "source": "WhatsApp",
+      "text": "WhatsApp"
+    },
+    "m_5a06b98b21528d30": {
+      "source": "SAP",
+      "text": "SAP"
+    },
+    "m_dc7620ebfc35d54e": {
+      "source": "Oracle",
+      "text": "Oracle"
+    },
+    "m_0539b197f030b70c": {
+      "source": "Pranav Singh",
+      "text": "Pranav Singh"
+    },
+    "m_ba79363a52e5343a": {
+      "source": "SPM Medicare",
+      "text": "SPM Medicare"
     }
   }
 }

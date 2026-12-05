@@ -6,7 +6,7 @@ import type {FormEvent} from 'react';
 import {ArrowRight} from 'lucide-react';
 import {buildDemoEmail} from './demo-email';
 
-export default function DemoForm(){const localize=useLocalize();const {t}=useTranslation();useEffect(()=>{try{const saved=JSON.parse(sessionStorage.getItem('ucxo-demo-draft')??'null');if(saved){const form=document.querySelector<HTMLFormElement>('.demo-form');for(const[key,value]of Object.entries(saved)){const input=form?.elements.namedItem(key);if(input instanceof HTMLInputElement||input instanceof HTMLTextAreaElement||input instanceof HTMLSelectElement)input.value=String(value);}sessionStorage.removeItem('ucxo-demo-draft');}}catch{}},[]);
+export default function DemoForm(){const localize=useLocalize();const {t}=useTranslation();useEffect(()=>{try{const interest=new URLSearchParams(window.location.search).get('interest');const interestField=document.querySelector<HTMLSelectElement>('.demo-form [name=interest]');if(interestField&&(interest==='pilot'||interest==='partner'))interestField.value=interest;const saved=JSON.parse(sessionStorage.getItem('ucxo-demo-draft')??'null');if(saved){const form=document.querySelector<HTMLFormElement>('.demo-form');for(const[key,value]of Object.entries(saved)){const input=form?.elements.namedItem(key);if(input instanceof HTMLInputElement||input instanceof HTMLTextAreaElement||input instanceof HTMLSelectElement)input.value=String(value);}sessionStorage.removeItem('ucxo-demo-draft');}}catch{}},[]);
  function submit(event:FormEvent<HTMLFormElement>){
   event.preventDefault();
   const data=new FormData(event.currentTarget);if(data.get('_honey'))return;
@@ -21,9 +21,10 @@ export default function DemoForm(){const localize=useLocalize();const {t}=useTra
    <label>Work email <span>*</span><input type="email" name="email" autoComplete="email" placeholder="alex@company.com" required maxLength={254}/></label>
    <div className="demo-fields"><label>Company <span>*</span><input name="company" autoComplete="organization" placeholder="Company name" required maxLength={160}/></label><label>Job title <span>*</span><input name="job_title" autoComplete="organization-title" placeholder="Your role" required maxLength={120}/></label></div>
    <div className="demo-fields"><label>Company size <span>*</span><select name="company_size" required defaultValue=""><option value="" disabled>Select team size</option>{['1–50','51–200','201–500','501–1,000','1,001–5,000','5,001–10,000','10,000+'].map(size=><option key={size}>{size}</option>)}</select></label><label>Country <span>*</span><input name="country" autoComplete="country-name" placeholder="Your country" required maxLength={100}/></label></div>
+   <div className="demo-fields"><label>I’m interested in<select name="interest" defaultValue="demo"><option value="demo">A demo</option><option value="pilot">A 30-day pilot</option><option value="partner">A partnership</option></select></label><label>Current ERP<select name="erp" defaultValue=""><option value="">Select if applicable</option><option value="SAP">SAP</option><option value="Oracle">Oracle</option><option value="Other ERP">Other ERP</option><option value="No ERP">No ERP</option></select></label></div>
    <label>What would you like to achieve? <small>Optional</small><textarea name="goals" rows={3} maxLength={3000} placeholder="A workflow to improve, a goal to reach, or a challenge to solve…"/></label>
    <label className="demo-honey" aria-hidden="true">Leave this empty<input name="_honey" tabIndex={-1} autoComplete="off"/></label>
-   <p className="demo-data-note">We’ll use your details to respond to your demo request. Please avoid including confidential information.</p>
+   <p className="demo-data-note">We’ll use your details to respond to your demo request. Please avoid including confidential information. <a href="/privacy/">Privacy policy</a></p>
    <button type="submit" className="demo-submit">Request my demo<ArrowRight size={18}/></button>   <p className="demo-form-footnote">Opens your email app with your details prefilled.</p>
   </fieldset>
  </form>);

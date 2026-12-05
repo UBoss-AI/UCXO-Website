@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { useTranslation } from '@/i18n/LocaleProvider';
+import { normalizeModuleNames } from '@/i18n/translate';
 import glossary from '@/i18n/glossary.json';
 import captures from './current-tour-artwork.json';
 import { productScreenSource } from './product-screen-source';
@@ -60,7 +61,7 @@ export default function CurrentProductScreen({
       <div className="current-screen-labels" aria-hidden="true" hidden={showingStaging}>
         {captures[screen].map((row, index) => {
           const fixed = glossary[row.text as keyof typeof glossary] === row.text;
-          const text = fixed ? row.text : t(row.text);
+          const text = fixed ? normalizeModuleNames(row.text) : t(row.text);
           const ratio = locale === 'en' ? 1 : Math.min(1, (row.w + 0.2) / Math.max(1, text.length * row.size * 0.53));
 
           return (

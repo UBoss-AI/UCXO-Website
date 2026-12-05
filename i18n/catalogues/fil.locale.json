@@ -1885,10 +1885,6 @@
       "source": "Prefer email?",
       "text": "Mas gusto ang email?"
     },
-    "m_4654a8b856c3d84a": {
-      "source": "info@ubossai.com",
-      "text": "info@ubossai.com"
-    },
     "m_d7b726f9014133a7": {
       "source": "PERSONAL DEMO",
       "text": "PERSONAL NA DEMO"
@@ -4976,6 +4972,398 @@
     "m_5cfac222c669e808": {
       "source": "Delegation shows who covers tasks and approvals, and when.",
       "text": "Ipinapakita ng delegasyon kung sino ang sumasaklaw sa mga gawain at pag-apruba, at kung kailan."
+    },
+    "m_13296469a040b167": {
+      "source": "Interest: {value}",
+      "text": "Interes: {value}"
+    },
+    "m_32ee720859533956": {
+      "source": "Current ERP: {value}",
+      "text": "Kasalukuyang ERP: {value}"
+    },
+    "m_397efe48ed06d8fa": {
+      "source": "I’m interested in",
+      "text": "Interesado ako sa"
+    },
+    "m_1c0a3f390f2db076": {
+      "source": "A demo",
+      "text": "Isang demo"
+    },
+    "m_8052e64cb5e802a9": {
+      "source": "A 30-day pilot",
+      "text": "Isang 30-araw na piloto"
+    },
+    "m_555c0c7cbf086c05": {
+      "source": "A partnership",
+      "text": "Isang partnership"
+    },
+    "m_c511e4521b37dc56": {
+      "source": "Current ERP",
+      "text": "Kasalukuyang ERP"
+    },
+    "m_e016fa2dbd8d4ca7": {
+      "source": "Select if applicable",
+      "text": "Piliin kung naaangkop"
+    },
+    "m_4b0a8cbe6776e921": {
+      "source": "Other ERP",
+      "text": "Iba pang ERP"
+    },
+    "m_f5a98902c4484a35": {
+      "source": "No ERP",
+      "text": "Walang ERP"
+    },
+    "m_ba445cff3898a3f2": {
+      "source": "Privacy policy",
+      "text": "Patakaran sa privacy"
+    },
+    "m_76c86c4c32432be3": {
+      "source": "Modules",
+      "text": "Mga module"
+    },
+    "m_5dab502bfba3c3df": {
+      "source": "Partners",
+      "text": "Mga kasosyo"
+    },
+    "m_39eb16d16ce1f032": {
+      "source": "sales@ubossai.com",
+      "text": "sales@ubossai.com"
+    },
+    "m_67fb07c493a6533f": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™.",
+      "text": "Ang UCXO.ai™ ay isang produkto ng UBOSS AI™."
+    },
+    "m_f41c78c518a17bf0": {
+      "source": "UCXO.ai™ home",
+      "text": "UCXO.ai™ bahay"
+    },
+    "m_1f97f8366d381e4d": {
+      "source": "by UBOSS AI™",
+      "text": "ni UBOSS AI™"
+    },
+    "m_86e3ce8aa1465eb1": {
+      "source": "Start a 30-day pilot",
+      "text": "Magsimula ng 30-araw na piloto"
+    },
+    "m_689a870091140ecf": {
+      "source": "Read the case study",
+      "text": "Basahin ang case study"
+    },
+    "m_55a2c81987d15318": {
+      "source": "Business Mission Management",
+      "text": "Pamamahala ng Misyon sa Negosyo"
+    },
+    "m_4464f9e5aa1e0ac2": {
+      "source": "Set business objectives and connect them to owners, plans, and outcomes.",
+      "text": "Magtakda ng mga layunin sa negosyo at ikonekta ang mga ito sa mga may-ari, mga plano, at mga resulta."
+    },
+    "m_504f883a1692a0d4": {
+      "source": "Workflow Execution",
+      "text": "Pagpapatupad ng Daloy ng Trabaho"
+    },
+    "m_d424e4e08c7ba8c3": {
+      "source": "Run approved workflows and track progress, exceptions, and handoffs.",
+      "text": "Magpatakbo ng mga naaprubahang daloy ng trabaho at subaybayan ang pag-unlad, mga pagbubukod, at mga handoff."
+    },
+    "m_481743066eda7cd2": {
+      "source": "Work Notifications",
+      "text": "Mga Abiso sa Trabaho"
+    },
+    "m_1ec319689fa9d55d": {
+      "source": "Send reminders, escalations, and conversations to the people responsible for the work.",
+      "text": "Magpadala ng mga paalala, pagdami, at pag-uusap sa mga taong responsable para sa gawain."
+    },
+    "m_a3206c30cb7d9027": {
+      "source": "Smart Task Management",
+      "text": "Smart Task Management"
+    },
+    "m_2e1043dfea41a3d0": {
+      "source": "Give people a clear place to receive, complete, and track assigned tasks.",
+      "text": "Bigyan ang mga tao ng malinaw na lugar para tumanggap, kumpletuhin, at subaybayan ang mga nakatalagang gawain."
+    },
+    "m_298e1a802d8cbc13": {
+      "source": "Digital Records",
+      "text": "Mga Digital na Tala"
+    },
+    "m_1cfb732c4281a303": {
+      "source": "Keep completed forms, decisions, and workflow evidence together.",
+      "text": "Panatilihing magkasama ang mga nakumpletong form, desisyon, at ebidensya sa daloy ng trabaho."
+    },
+    "m_bfdc78bbdd8e3997": {
+      "source": "Digital Forms",
+      "text": "Mga Digital na Form"
+    },
+    "m_e971b7215f5b9c3c": {
+      "source": "Capture structured information and use it to start or advance a workflow.",
+      "text": "Kumuha ng nakabalangkas na impormasyon at gamitin ito upang simulan o isulong ang isang daloy ng trabaho."
+    },
+    "m_dfa1060efd77c9f2": {
+      "source": "Approval Workflow Automation",
+      "text": "Pag-apruba ng Workflow Automation"
+    },
+    "m_9d7a8476a0167a4a": {
+      "source": "Automate hierarchy-based approvals for faster, transparent, and accountable decisions.",
+      "text": "I-automate ang mga pag-apruba na nakabatay sa hierarchy para sa mas mabilis, transparent, at may pananagutan na mga desisyon."
+    },
+    "m_5f78edbd9038883b": {
+      "source": "Business Visibility",
+      "text": "Visibility ng Negosyo"
+    },
+    "m_4d8c1bb214c4a3e6": {
+      "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
+      "text": "Tingnan ang mga priyoridad, gawain, pag-apruba, at pag-unlad ng daloy ng trabaho sa isang workspace."
+    },
+    "m_60ea11af2cae4bb4": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
+      "text": "UCXO.ai™ — Isang Holistic Agentic AI Platform"
+    },
+    "m_bce232502c498c43": {
+      "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
+      "text": "Isang Matalinong Platform. Mas Matalinong Daloy ng Trabaho. Mas mahusay na Pagganap ng Negosyo."
+    },
+    "m_7d34b26b6427bdae": {
+      "source": "Watch the workflow explainer",
+      "text": "Panoorin ang workflow explainer"
+    },
+    "m_2d548f31dfd557ad": {
+      "source": "Enhanced Visibility",
+      "text": "Pinahusay na Visibility"
+    },
+    "m_6f52f425453aa3c9": {
+      "source": "Intelligent Control",
+      "text": "Matalinong Kontrol"
+    },
+    "m_7a978b605e4e186e": {
+      "source": "Seamless Process Automation",
+      "text": "Walang Seamless Process Automation"
+    },
+    "m_d59921d83a6eba97": {
+      "source": "The 8 modules of UCXO.ai™",
+      "text": "Ang 8 modules ng UCXO.ai™"
+    },
+    "m_8c8d734786818909": {
+      "source": "Plus UTraining, Work Planner, Engine Planner and the Masters for setup.",
+      "text": "Dagdag pa ang UTraining, Work Planner, Engine Planner at ang Masters para sa pag-setup."
+    },
+    "m_70e435b936266168": {
+      "source": "Workflows by industry",
+      "text": "Mga daloy ng trabaho ayon sa industriya"
+    },
+    "m_7a57416d74a94cfc": {
+      "source": "Pharma and medical devices",
+      "text": "Pharma at mga medikal na kagamitan"
+    },
+    "m_5bbd0dee3e3eaaa1": {
+      "source": "SOP revision and training",
+      "text": "Pagrerebisa at pagsasanay sa SOP"
+    },
+    "m_e5a1a519a1a74c75": {
+      "source": "Route revised procedures for approval, then assign training and keep the completion evidence.",
+      "text": "Iruta ang mga binagong pamamaraan para sa pag-apruba, pagkatapos ay magtalaga ng pagsasanay at panatilihin ang katibayan ng pagkumpleto."
+    },
+    "m_c6838ed989fd7d93": {
+      "source": "Manufacturing",
+      "text": "Paggawa"
+    },
+    "m_c9f388a0b41a0bda": {
+      "source": "Production planning",
+      "text": "Pagpaplano ng produksyon"
+    },
+    "m_52aebf9ca2e34f2a": {
+      "source": "Connect readiness checks, work assignments, and production handoffs.",
+      "text": "Ikonekta ang mga pagsusuri sa kahandaan, mga takdang-aralin sa trabaho, at mga handoff ng produksyon."
+    },
+    "m_bf4ddd2b64d21649": {
+      "source": "Purchasing and quality",
+      "text": "Pagbili at kalidad"
+    },
+    "m_ba50b672bff5b994": {
+      "source": "Purchase and quality approvals",
+      "text": "Mga pag-apruba sa pagbili at kalidad"
+    },
+    "m_c42bab28e1aa2195": {
+      "source": "Send requests to the right approver with the records they need to decide.",
+      "text": "Magpadala ng mga kahilingan sa tamang taga-apruba kasama ang mga rekord na kailangan nilang magpasya."
+    },
+    "m_85452b271332d73a": {
+      "source": "ERP users and implementation partners",
+      "text": "Mga user ng ERP at mga kasosyo sa pagpapatupad"
+    },
+    "m_65f73443f3a18be0": {
+      "source": "Works alongside SAP and Oracle",
+      "text": "Gumagana sa tabi ng SAP at Oracle"
+    },
+    "m_48361ec72490876c": {
+      "source": "Keep SAP or Oracle for your system of record. Use UCXO.ai™ to coordinate the forms, tasks, approvals, and handoffs around it. We can discuss the integration points your workflow needs.",
+      "text": "Panatilihin ang SAP o Oracle para sa iyong system of record. Gamitin ang UCXO.ai™ upang i-coordinate ang mga form, gawain, pag-apruba, at handoff sa paligid nito. Maaari naming talakayin ang mga punto ng pagsasama na kailangan ng iyong daloy ng trabaho."
+    },
+    "m_66a18f4d2672008d": {
+      "source": "Become a partner",
+      "text": "Maging partner"
+    },
+    "m_81ac457f6f2c1650": {
+      "source": "UObjective (Mission & Objectives) connects committed work and resources through Work Planner and Engine Planner.",
+      "text": "Ang UObjective (Mission & Objectives) ay nag-uugnay sa nakatuong trabaho at mga mapagkukunan sa pamamagitan ng Work Planner at Engine Planner."
+    },
+    "m_c508518efd30573f": {
+      "source": "How UCXO.ai™ works",
+      "text": "Paano gumagana ang UCXO.ai™"
+    },
+    "m_a0300717ba55d3c9": {
+      "source": "See UCXO.ai™ with a workflow from your business.",
+      "text": "Tingnan ang UCXO.ai™ na may workflow mula sa iyong negosyo."
+    },
+    "m_69c29fa37599edb1": {
+      "source": "Schedule with Pranav Singh",
+      "text": "Iskedyul sa Pranav Singh"
+    },
+    "m_9b4fcae3703dd368": {
+      "source": "Contact us for a time during UK, European, or US business hours.",
+      "text": "Makipag-ugnayan sa amin nang ilang oras sa oras ng negosyo sa UK, European, o US."
+    },
+    "m_9d86159047779dc9": {
+      "source": "UObjective — Business Mission Management",
+      "text": "UObjective — Pamamahala ng Misyon sa Negosyo"
+    },
+    "m_81b325c6a81b2059": {
+      "source": "UDo — Smart Task Management",
+      "text": "UDo — Smart Task Management"
+    },
+    "m_80bb18a34dfb3e8c": {
+      "source": "See UCXO.ai™ in action.",
+      "text": "Tingnan ang UCXO.ai™ sa pagkilos."
+    },
+    "m_807df229794f05f9": {
+      "source": "This notice describes how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "Inilalarawan ng abisong ito kung paano pinangangasiwaan ng UCXO.ai™ website ang mga demo na katanungan at mga kagustuhan sa wika."
+    },
+    "m_20d951fe30a8fd10": {
+      "source": "Demo enquiries",
+      "text": "Mga pagtatanong sa demo"
+    },
+    "m_4a208be7a1e13a6e": {
+      "source": "The demo form prepares a message in your email app. If you send it, UBOSS AI™ receives the contact, company, and workflow details you choose to share. We use those details to reply, arrange a demo, and discuss the next steps you request.",
+      "text": "Ang demo form ay naghahanda ng mensahe sa iyong email app. Kung ipapadala mo ito, matatanggap ng UBOSS AI™ ang mga detalye ng contact, kumpanya, at daloy ng trabaho na pinili mong ibahagi. Ginagamit namin ang mga detalyeng iyon para tumugon, mag-ayos ng demo, at talakayin ang mga susunod na hakbang na hinihiling mo."
+    },
+    "m_fecdc1f70c03ff2b": {
+      "source": "Language preferences",
+      "text": "Mga kagustuhan sa wika"
+    },
+    "m_3646ddb64e3836e5": {
+      "source": "The site saves your language choice in your browser. If you change languages while filling in the form, the site temporarily keeps the draft in that browser tab.",
+      "text": "Ang site ay nagse-save ng iyong piniling wika sa iyong browser. Kung magpapalit ka ng mga wika habang pinupunan ang form, pansamantalang pinapanatili ng site ang draft sa tab ng browser na iyon."
+    },
+    "m_2b5c3d26721ae9c3": {
+      "source": "Contact",
+      "text": "Makipag-ugnayan"
+    },
+    "m_1d87f02be125a405": {
+      "source": "For questions about your enquiry or to request a correction or deletion, email",
+      "text": "Para sa mga tanong tungkol sa iyong pagtatanong o para humiling ng pagwawasto o pagtanggal, mag-email"
+    },
+    "m_c55b4256b37d5d64": {
+      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
+      "text": "UCXO.AI — Holistic Agentic AI Platform para sa Negosyo"
+    },
+    "m_c60dff45c48a5f61": {
+      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "Ang UCXO.AI ay isang ahenteng AI platform para sa negosyo. Pamahalaan ang mga SOP at dokumento, i-automate ang mga daloy ng trabaho sa pag-apruba, at ikonekta ang mga digital na form at talaan."
+    },
+    "m_1df4593cf0bd8774": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
+      "text": "UCXO.ai™ — Isang Holistic Agentic AI Platform ni UBOSS AI™"
+    },
+    "m_1ac34adf7388fd2e": {
+      "source": "Book a demo — UCXO.ai™",
+      "text": "Mag-book ng demo — UCXO.ai™"
+    },
+    "m_5013432203659d93": {
+      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
+      "text": "Humiling ng UCXO.ai™ demo o 30-araw na piloto at magdala ng workflow mula sa iyong negosyo."
+    },
+    "m_afed34b534c085c1": {
+      "source": "How it works — UCXO.ai™",
+      "text": "Paano ito gumagana — UCXO.ai™"
+    },
+    "m_ad46378d810681b0": {
+      "source": "Privacy policy — UCXO.ai™",
+      "text": "Patakaran sa privacy — UCXO.ai™"
+    },
+    "m_62db12c43759a86c": {
+      "source": "Learn how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "Alamin kung paano pinangangasiwaan ng UCXO.ai™ website ang mga demo inquiries at mga kagustuhan sa wika."
+    },
+    "m_44fba5804ad44187": {
+      "source": "Who is UCXO.ai™ for?",
+      "text": "Para kanino ang UCXO.ai™?"
+    },
+    "m_6778b5274f888051": {
+      "source": "For business owners, operations leaders, and teams coordinating procedures, approvals, and records across departments.",
+      "text": "Para sa mga may-ari ng negosyo, mga pinuno ng pagpapatakbo, at mga pangkat na nag-uugnay sa mga pamamaraan, pag-apruba, at mga talaan sa mga departamento."
+    },
+    "m_5f11be2919493744": {
+      "source": "Does it work with SAP or Oracle?",
+      "text": "Gumagana ba ito sa SAP o Oracle?"
+    },
+    "m_f0323972df573a68": {
+      "source": "UCXO.ai™ works alongside an ERP. Discuss your existing systems and integration needs during the demo.",
+      "text": "Gumagana ang UCXO.ai™ kasama ng isang ERP. Talakayin ang iyong mga umiiral nang system at mga pangangailangan sa pagsasama sa panahon ng demo."
+    },
+    "m_5feeeeb5d1dfd82a": {
+      "source": "How do I start?",
+      "text": "Paano ako magsisimula?"
+    },
+    "m_b94880c6c8b8ee99": {
+      "source": "Book a demo or ask about a 30-day pilot.",
+      "text": "Mag-book ng demo o magtanong tungkol sa isang 30-araw na piloto."
+    },
+    "m_a10a53854bca1823": {
+      "source": "See the product in action",
+      "text": "Tingnan ang produkto sa pagkilos"
+    },
+    "m_69db1583c0e26968": {
+      "source": "Discuss a pilot",
+      "text": "Talakayin ang isang piloto"
+    },
+    "m_a1e31ce5d4120783": {
+      "source": "Choose one workflow to try with your team.",
+      "text": "Pumili ng isang workflow na susubukan sa iyong team."
+    },
+    "m_118fc93037ad876c": {
+      "source": "SOPs, approvals, and training",
+      "text": "Mga SOP, pag-apruba, at pagsasanay"
+    },
+    "m_dd84425b72da12c6": {
+      "source": "LinkedIn",
+      "text": "LinkedIn"
+    },
+    "m_bad57ef7837c8e6b": {
+      "source": "Instagram",
+      "text": "Instagram"
+    },
+    "m_fb7accfff8c6f8ea": {
+      "source": "YouTube",
+      "text": "YouTube"
+    },
+    "m_6a40edf1fc87a29f": {
+      "source": "WhatsApp",
+      "text": "WhatsApp"
+    },
+    "m_5a06b98b21528d30": {
+      "source": "SAP",
+      "text": "SAP"
+    },
+    "m_dc7620ebfc35d54e": {
+      "source": "Oracle",
+      "text": "Oracle"
+    },
+    "m_0539b197f030b70c": {
+      "source": "Pranav Singh",
+      "text": "Pranav Singh"
+    },
+    "m_ba79363a52e5343a": {
+      "source": "SPM Medicare",
+      "text": "SPM Medicare"
     }
   }
 }

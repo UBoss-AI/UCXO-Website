@@ -1,5 +1,5 @@
 {
-  "sourceMessages": 1244,
+  "sourceMessages": 1341,
   "locales": [
     {
       "locale": "es",
@@ -679,6 +679,10 @@
         {
           "key": "m_dd167905de0defca",
           "source": "Version"
+        },
+        {
+          "key": "m_76c86c4c32432be3",
+          "source": "Modules"
         }
       ],
       "extra": []
@@ -1265,6 +1269,14 @@
         {
           "key": "m_4cd80c9059976f44",
           "source": "U&Me."
+        },
+        {
+          "key": "m_76c86c4c32432be3",
+          "source": "Modules"
+        },
+        {
+          "key": "m_5dab502bfba3c3df",
+          "source": "Partners"
         }
       ],
       "extra": []
@@ -1977,6 +1989,10 @@
         {
           "key": "m_eed568e730f9c1cd",
           "source": "UMasters."
+        },
+        {
+          "key": "m_2b5c3d26721ae9c3",
+          "source": "Contact"
         }
       ],
       "extra": []
@@ -2759,6 +2775,10 @@
         {
           "key": "m_eed568e730f9c1cd",
           "source": "UMasters."
+        },
+        {
+          "key": "m_1df4593cf0bd8774",
+          "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™"
         }
       ],
       "extra": []
@@ -3097,6 +3117,22 @@
         {
           "key": "m_dd167905de0defca",
           "source": "Version"
+        },
+        {
+          "key": "m_5dab502bfba3c3df",
+          "source": "Partners"
+        },
+        {
+          "key": "m_a3206c30cb7d9027",
+          "source": "Smart Task Management"
+        },
+        {
+          "key": "m_9d86159047779dc9",
+          "source": "UObjective — Business Mission Management"
+        },
+        {
+          "key": "m_81b325c6a81b2059",
+          "source": "UDo — Smart Task Management"
         }
       ],
       "extra": []
@@ -3415,6 +3451,18 @@
         {
           "key": "m_eed568e730f9c1cd",
           "source": "UMasters."
+        },
+        {
+          "key": "m_55a2c81987d15318",
+          "source": "Business Mission Management"
+        },
+        {
+          "key": "m_9d86159047779dc9",
+          "source": "UObjective — Business Mission Management"
+        },
+        {
+          "key": "m_81b325c6a81b2059",
+          "source": "UDo — Smart Task Management"
         }
       ],
       "extra": []
@@ -3705,6 +3753,22 @@
         {
           "key": "m_eed568e730f9c1cd",
           "source": "UMasters."
+        },
+        {
+          "key": "m_55a2c81987d15318",
+          "source": "Business Mission Management"
+        },
+        {
+          "key": "m_a3206c30cb7d9027",
+          "source": "Smart Task Management"
+        },
+        {
+          "key": "m_9d86159047779dc9",
+          "source": "UObjective — Business Mission Management"
+        },
+        {
+          "key": "m_81b325c6a81b2059",
+          "source": "UDo — Smart Task Management"
         }
       ],
       "extra": []
@@ -3959,6 +4023,10 @@
         {
           "key": "m_bfdd510698ef3ccb",
           "source": "Record"
+        },
+        {
+          "key": "m_9d86159047779dc9",
+          "source": "UObjective — Business Mission Management"
         }
       ],
       "extra": []
@@ -5681,6 +5749,14 @@
         {
           "key": "m_eed568e730f9c1cd",
           "source": "UMasters."
+        },
+        {
+          "key": "m_a3206c30cb7d9027",
+          "source": "Smart Task Management"
+        },
+        {
+          "key": "m_81b325c6a81b2059",
+          "source": "UDo — Smart Task Management"
         }
       ],
       "extra": []
@@ -6663,6 +6739,10 @@
         {
           "key": "m_eed568e730f9c1cd",
           "source": "UMasters."
+        },
+        {
+          "key": "m_a3206c30cb7d9027",
+          "source": "Smart Task Management"
         }
       ],
       "extra": []
@@ -6829,6 +6909,10 @@
         {
           "key": "m_9f45e0b69dc2d1d6",
           "source": "Shift handover"
+        },
+        {
+          "key": "m_1c0a3f390f2db076",
+          "source": "A demo"
         }
       ],
       "extra": []
@@ -6935,7 +7019,7 @@
     {
       "locale": "fr",
       "status": "draft",
-      "unreviewedIdentical": 51
+      "unreviewedIdentical": 52
     },
     {
       "locale": "pt",
@@ -6950,7 +7034,7 @@
     {
       "locale": "nl",
       "status": "draft",
-      "unreviewedIdentical": 50
+      "unreviewedIdentical": 52
     },
     {
       "locale": "pl",
@@ -6970,7 +7054,7 @@
     {
       "locale": "ro",
       "status": "draft",
-      "unreviewedIdentical": 71
+      "unreviewedIdentical": 72
     },
     {
       "locale": "cs",
@@ -6985,27 +7069,27 @@
     {
       "locale": "el",
       "status": "draft",
-      "unreviewedIdentical": 58
+      "unreviewedIdentical": 59
     },
     {
       "locale": "sv",
       "status": "draft",
-      "unreviewedIdentical": 82
+      "unreviewedIdentical": 86
     },
     {
       "locale": "da",
       "status": "draft",
-      "unreviewedIdentical": 77
+      "unreviewedIdentical": 80
     },
     {
       "locale": "nb",
       "status": "draft",
-      "unreviewedIdentical": 70
+      "unreviewedIdentical": 74
     },
     {
       "locale": "fi",
       "status": "draft",
-      "unreviewedIdentical": 61
+      "unreviewedIdentical": 62
     },
     {
       "locale": "zh-Hans",
@@ -7050,7 +7134,7 @@
     {
       "locale": "fil",
       "status": "draft",
-      "unreviewedIdentical": 134
+      "unreviewedIdentical": 136
     },
     {
       "locale": "ar",
@@ -7075,12 +7159,12 @@
     {
       "locale": "sw",
       "status": "draft",
-      "unreviewedIdentical": 61
+      "unreviewedIdentical": 62
     },
     {
       "locale": "ha",
       "status": "draft",
-      "unreviewedIdentical": 39
+      "unreviewedIdentical": 40
     },
     {
       "locale": "am",

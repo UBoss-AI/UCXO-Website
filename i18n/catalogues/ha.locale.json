@@ -3417,10 +3417,6 @@
       "source": "YOUR OBJECTIVE",
       "text": "MANUFOFIN KA"
     },
-    "m_4654a8b856c3d84a": {
-      "source": "info@ubossai.com",
-      "text": "info@ubossai.com"
-    },
     "m_25ae328c986980a7": {
       "source": "The story makes it clear.",
       "text": "Labarin ya bayyana a sarari."
@@ -4976,6 +4972,398 @@
     "m_5cfac222c669e808": {
       "source": "Delegation shows who covers tasks and approvals, and when.",
       "text": "Wakilin yana nuna wanda ke rufe ayyuka da yarda, da lokacin."
+    },
+    "m_13296469a040b167": {
+      "source": "Interest: {value}",
+      "text": "Sha'awa: {value}"
+    },
+    "m_32ee720859533956": {
+      "source": "Current ERP: {value}",
+      "text": "ERP na yanzu: {value}"
+    },
+    "m_397efe48ed06d8fa": {
+      "source": "I’m interested in",
+      "text": "Ina sha'awar"
+    },
+    "m_555c0c7cbf086c05": {
+      "source": "A partnership",
+      "text": "Haɗin gwiwa"
+    },
+    "m_4b0a8cbe6776e921": {
+      "source": "Other ERP",
+      "text": "Sauran ERP"
+    },
+    "m_f5a98902c4484a35": {
+      "source": "No ERP",
+      "text": "Babu ERP"
+    },
+    "m_ba445cff3898a3f2": {
+      "source": "Privacy policy",
+      "text": "Manufar keɓantawa"
+    },
+    "m_76c86c4c32432be3": {
+      "source": "Modules",
+      "text": ".\nModuloli"
+    },
+    "m_5dab502bfba3c3df": {
+      "source": "Partners",
+      "text": ".\nAbokan hulɗa"
+    },
+    "m_689a870091140ecf": {
+      "source": "Read the case study",
+      "text": ".\nKaranta nazarin shari'ar"
+    },
+    "m_55a2c81987d15318": {
+      "source": "Business Mission Management",
+      "text": "Gudanar da Ofishin Jakadancin Kasuwanci"
+    },
+    "m_4464f9e5aa1e0ac2": {
+      "source": "Set business objectives and connect them to owners, plans, and outcomes.",
+      "text": ".\nSaita manufofin kasuwanci kuma haɗa su zuwa masu mallaka, tsare-tsare, da sakamako."
+    },
+    "m_504f883a1692a0d4": {
+      "source": "Workflow Execution",
+      "text": ".\nKisa Aiki"
+    },
+    "m_d424e4e08c7ba8c3": {
+      "source": "Run approved workflows and track progress, exceptions, and handoffs.",
+      "text": "Gudanar da ingantaccen aiki na aiki da bin ci gaba, keɓantacce, da abin hannu."
+    },
+    "m_481743066eda7cd2": {
+      "source": "Work Notifications",
+      "text": ".\nSanarwa Aiki"
+    },
+    "m_1ec319689fa9d55d": {
+      "source": "Send reminders, escalations, and conversations to the people responsible for the work.",
+      "text": ".\nAika tunatarwa, haɓakawa, da tattaunawa ga mutanen da ke da alhakin aikin."
+    },
+    "m_a3206c30cb7d9027": {
+      "source": "Smart Task Management",
+      "text": ".\nGudanar da Ayyuka Mai Wayo"
+    },
+    "m_2e1043dfea41a3d0": {
+      "source": "Give people a clear place to receive, complete, and track assigned tasks.",
+      "text": "Ba wa mutane fili wuri don karɓa, kammalawa, da bin diddigin ayyukan da aka ba su."
+    },
+    "m_298e1a802d8cbc13": {
+      "source": "Digital Records",
+      "text": "Rikodin Dijital"
+    },
+    "m_1cfb732c4281a303": {
+      "source": "Keep completed forms, decisions, and workflow evidence together.",
+      "text": "Ci gaba da cika fom, yanke shawara, da shaidar kwararar aiki tare."
+    },
+    "m_bfdc78bbdd8e3997": {
+      "source": "Digital Forms",
+      "text": "Siffofin Dijital"
+    },
+    "m_9d7a8476a0167a4a": {
+      "source": "Automate hierarchy-based approvals for faster, transparent, and accountable decisions.",
+      "text": "Aiwatar da tushen yarda da matsayi ta atomatik don yanke shawara mai sauri, bayyananne, da ribar lissafi."
+    },
+    "m_60ea11af2cae4bb4": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
+      "text": "UCXO.ai™ - Babban Tsarin AI na Gaskiya"
+    },
+    "m_bce232502c498c43": {
+      "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
+      "text": "Platform Mai Hankali ɗaya. Gudun Aiki Mafi Waya. Kyakkyawan Ayyukan Kasuwanci."
+    },
+    "m_7d34b26b6427bdae": {
+      "source": "Watch the workflow explainer",
+      "text": "Kalli bayanin tafiyar aiki"
+    },
+    "m_2d548f31dfd557ad": {
+      "source": "Enhanced Visibility",
+      "text": ".\nIngantattun Ganuwa"
+    },
+    "m_6f52f425453aa3c9": {
+      "source": "Intelligent Control",
+      "text": ".\nGudanar da hankali"
+    },
+    "m_5bbd0dee3e3eaaa1": {
+      "source": "SOP revision and training",
+      "text": ".\nSOP bita da horo"
+    },
+    "m_e5a1a519a1a74c75": {
+      "source": "Route revised procedures for approval, then assign training and keep the completion evidence.",
+      "text": "Hanyar hanyoyin da aka bita don amincewa, sannan ba da horo da kiyaye shaidar kammalawa."
+    },
+    "m_c6838ed989fd7d93": {
+      "source": "Manufacturing",
+      "text": ".\nManufacturing"
+    },
+    "m_c9f388a0b41a0bda": {
+      "source": "Production planning",
+      "text": ".\nShirye-shiryen samarwa"
+    },
+    "m_52aebf9ca2e34f2a": {
+      "source": "Connect readiness checks, work assignments, and production handoffs.",
+      "text": "Haɗa duban shirye-shiryen, ayyukan aiki, da abubuwan samarwa."
+    },
+    "m_bf4ddd2b64d21649": {
+      "source": "Purchasing and quality",
+      "text": ".\nSaye da inganci"
+    },
+    "m_ba50b672bff5b994": {
+      "source": "Purchase and quality approvals",
+      "text": ".\nSaye da ingancin yarda"
+    },
+    "m_c42bab28e1aa2195": {
+      "source": "Send requests to the right approver with the records they need to decide.",
+      "text": ".\nAika buƙatun zuwa ga mai ba da izini na dama tare da bayanan da suke buƙatar yanke shawara."
+    },
+    "m_85452b271332d73a": {
+      "source": "ERP users and implementation partners",
+      "text": "Masu amfani da ERP da abokan aiwatarwa"
+    },
+    "m_65f73443f3a18be0": {
+      "source": "Works alongside SAP and Oracle",
+      "text": "Yana aiki tare da SAP da Oracle"
+    },
+    "m_48361ec72490876c": {
+      "source": "Keep SAP or Oracle for your system of record. Use UCXO.ai™ to coordinate the forms, tasks, approvals, and handoffs around it. We can discuss the integration points your workflow needs.",
+      "text": "Rike SAP ko Oracle don tsarin rikodin ku. Yi amfani da UCXO.ai™ don daidaita fom, ɗawainiya, yarda, da abubuwan hannu da ke kewaye da shi. Za mu iya tattauna abubuwan haɗin kai bukatun ku na tafiyar aiki."
+    },
+    "m_66a18f4d2672008d": {
+      "source": "Become a partner",
+      "text": "Zama abokin tarayya"
+    },
+    "m_a0300717ba55d3c9": {
+      "source": "See UCXO.ai™ with a workflow from your business.",
+      "text": "Duba UCXO.ai™ tare da tafiyar aiki daga kasuwancin ku."
+    },
+    "m_9d86159047779dc9": {
+      "source": "UObjective — Business Mission Management",
+      "text": "UObjective - Gudanar da Ofishin Jakadancin Kasuwanci"
+    },
+    "m_81b325c6a81b2059": {
+      "source": "UDo — Smart Task Management",
+      "text": "UDo - Gudanar da Aiki Mai Wayo"
+    },
+    "m_80bb18a34dfb3e8c": {
+      "source": "See UCXO.ai™ in action.",
+      "text": "Duba UCXO.ai™ cikin aiki."
+    },
+    "m_807df229794f05f9": {
+      "source": "This notice describes how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": ".\nWannan sanarwar tana bayyana yadda gidan yanar gizon UCXO.ai™ ke tafiyar da tambayoyin demo da zaɓin harshe."
+    },
+    "m_20d951fe30a8fd10": {
+      "source": "Demo enquiries",
+      "text": ".\nBinciken Demo"
+    },
+    "m_c55b4256b37d5d64": {
+      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
+      "text": ".\nUCXO.AI - Cikakken Agent AI Platform don Kasuwanci"
+    },
+    "m_c60dff45c48a5f61": {
+      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI dandamali ne na AI mai aiki don kasuwanci. Sarrafa SOPs da takardu, sarrafa ayyukan yarda da aiki, da haɗa nau'ikan dijital da bayanai."
+    },
+    "m_1df4593cf0bd8774": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
+      "text": ".\nUCXO.ai™ - Babban Dandali na AI ta UBOSS AI™"
+    },
+    "m_1ac34adf7388fd2e": {
+      "source": "Book a demo — UCXO.ai™",
+      "text": ".\nLittafin demo - UCXO.ai™"
+    },
+    "m_5013432203659d93": {
+      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
+      "text": "Nemi UCXO.ai™ demo ko matukin jirgi na kwanaki 30 kuma kawo aikin aiki daga kasuwancin ku."
+    },
+    "m_afed34b534c085c1": {
+      "source": "How it works — UCXO.ai™",
+      "text": ".\nYadda yake aiki - UCXO.ai™"
+    },
+    "m_ad46378d810681b0": {
+      "source": "Privacy policy — UCXO.ai™",
+      "text": ".\nManufar Keɓantawa - UCXO.ai™"
+    },
+    "m_62db12c43759a86c": {
+      "source": "Learn how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": ".\nKoyi yadda gidan yanar gizon UCXO.ai™ ke tafiyar da tambayoyin demo da zaɓin harshe."
+    },
+    "m_44fba5804ad44187": {
+      "source": "Who is UCXO.ai™ for?",
+      "text": "Wanene UCXO.ai™?"
+    },
+    "m_6778b5274f888051": {
+      "source": "For business owners, operations leaders, and teams coordinating procedures, approvals, and records across departments.",
+      "text": "Don masu kasuwanci, jagororin ayyuka, da ƙungiyoyi masu daidaita matakai, yarda, da bayanai a cikin sassan sassan."
+    },
+    "m_5f11be2919493744": {
+      "source": "Does it work with SAP or Oracle?",
+      "text": "Yana aiki tare da SAP ko Oracle?"
+    },
+    "m_f0323972df573a68": {
+      "source": "UCXO.ai™ works alongside an ERP. Discuss your existing systems and integration needs during the demo.",
+      "text": "UCXO.ai™ yana aiki tare da ERP. Tattauna tsarin ku na yanzu da buƙatun haɗin kai yayin demo."
+    },
+    "m_a10a53854bca1823": {
+      "source": "See the product in action",
+      "text": "Duba samfurin yana aiki"
+    },
+    "m_118fc93037ad876c": {
+      "source": "SOPs, approvals, and training",
+      "text": "SOPs, yarda, da horo"
+    },
+    "m_dd84425b72da12c6": {
+      "source": "LinkedIn",
+      "text": "LinkedIn"
+    },
+    "m_bad57ef7837c8e6b": {
+      "source": "Instagram",
+      "text": "Instagram"
+    },
+    "m_fb7accfff8c6f8ea": {
+      "source": "YouTube",
+      "text": ".\nYouTube"
+    },
+    "m_6a40edf1fc87a29f": {
+      "source": "WhatsApp",
+      "text": ".\nWhatsApp"
+    },
+    "m_1c0a3f390f2db076": {
+      "source": "A demo",
+      "text": "A demo"
+    },
+    "m_8052e64cb5e802a9": {
+      "source": "A 30-day pilot",
+      "text": "Matukin jirgi na kwanaki 30"
+    },
+    "m_c511e4521b37dc56": {
+      "source": "Current ERP",
+      "text": "ERP na yanzu"
+    },
+    "m_e016fa2dbd8d4ca7": {
+      "source": "Select if applicable",
+      "text": "Zaɓi idan ya dace"
+    },
+    "m_39eb16d16ce1f032": {
+      "source": "sales@ubossai.com",
+      "text": "sales@ubossai.com"
+    },
+    "m_67fb07c493a6533f": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™.",
+      "text": "UCXO.AI™ samfurin UBOSS AI™ ne."
+    },
+    "m_f41c78c518a17bf0": {
+      "source": "UCXO.ai™ home",
+      "text": "UCXO.AI™ gida"
+    },
+    "m_1f97f8366d381e4d": {
+      "source": "by UBOSS AI™",
+      "text": "ta UBOSS AI™"
+    },
+    "m_86e3ce8aa1465eb1": {
+      "source": "Start a 30-day pilot",
+      "text": "Fara matukin jirgi na kwanaki 30"
+    },
+    "m_e971b7215f5b9c3c": {
+      "source": "Capture structured information and use it to start or advance a workflow.",
+      "text": "Ɗauki bayanan da aka tsara kuma yi amfani da shi don farawa ko haɓaka aikin aiki."
+    },
+    "m_dfa1060efd77c9f2": {
+      "source": "Approval Workflow Automation",
+      "text": "Amincewa da Gudun Aiki Automation"
+    },
+    "m_5f78edbd9038883b": {
+      "source": "Business Visibility",
+      "text": "Bayyanar Kasuwanci"
+    },
+    "m_4d8c1bb214c4a3e6": {
+      "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
+      "text": "Dubi fifiko, ayyuka, yarda, da ci gaban tafiyar aiki a cikin filin aiki ɗaya."
+    },
+    "m_7a978b605e4e186e": {
+      "source": "Seamless Process Automation",
+      "text": "Tsari Automation mara kyau"
+    },
+    "m_d59921d83a6eba97": {
+      "source": "The 8 modules of UCXO.ai™",
+      "text": "Moduloli 8 na UCXO.AI™"
+    },
+    "m_8c8d734786818909": {
+      "source": "Plus UTraining, Work Planner, Engine Planner and the Masters for setup.",
+      "text": "Ƙari da UTraining, Mai tsara Aiki, Engine Planner da Masters don saiti."
+    },
+    "m_70e435b936266168": {
+      "source": "Workflows by industry",
+      "text": "Gudun aiki ta masana'antu"
+    },
+    "m_7a57416d74a94cfc": {
+      "source": "Pharma and medical devices",
+      "text": "Pharma da na'urorin likitanci"
+    },
+    "m_81ac457f6f2c1650": {
+      "source": "UObjective (Mission & Objectives) connects committed work and resources through Work Planner and Engine Planner.",
+      "text": "UObjective (Mission & Objectives) yana haɗa ayyukan sadaukarwa da albarkatu ta hanyar Mai tsara Aiki da Engine Planner."
+    },
+    "m_c508518efd30573f": {
+      "source": "How UCXO.ai™ works",
+      "text": "Yadda UCXO.AI™ ke aiki"
+    },
+    "m_69c29fa37599edb1": {
+      "source": "Schedule with Pranav Singh",
+      "text": "Jadawalin tare da Pranav Singh"
+    },
+    "m_9b4fcae3703dd368": {
+      "source": "Contact us for a time during UK, European, or US business hours.",
+      "text": "Tuntuɓe mu na ɗan lokaci yayin lokutan kasuwanci na Burtaniya, Turai, ko Amurka."
+    },
+    "m_4a208be7a1e13a6e": {
+      "source": "The demo form prepares a message in your email app. If you send it, UBOSS AI™ receives the contact, company, and workflow details you choose to share. We use those details to reply, arrange a demo, and discuss the next steps you request.",
+      "text": "Fom ɗin demo yana shirya saƙo a cikin app ɗin imel ɗin ku. Idan ka aika, UBOSS AI™ yana karɓar lamba, kamfani, da cikakkun bayanan tafiyar aiki da ka zaɓa don rabawa. Muna amfani da waɗannan bayanan don ba da amsa, shirya demo, da kuma tattauna matakai na gaba da kuke nema."
+    },
+    "m_fecdc1f70c03ff2b": {
+      "source": "Language preferences",
+      "text": "Abubuwan zaɓin harshe"
+    },
+    "m_3646ddb64e3836e5": {
+      "source": "The site saves your language choice in your browser. If you change languages while filling in the form, the site temporarily keeps the draft in that browser tab.",
+      "text": "Shafin yana adana zaɓin yaren ku a cikin burauzar ku. Idan kun canza harsuna yayin da kuke cike fom, rukunin yanar gizon yana adana daftarin ɗan lokaci a cikin wannan shafin mai lilo."
+    },
+    "m_2b5c3d26721ae9c3": {
+      "source": "Contact",
+      "text": "Tuntuɓar"
+    },
+    "m_1d87f02be125a405": {
+      "source": "For questions about your enquiry or to request a correction or deletion, email",
+      "text": "Don tambayoyi game da bincikenku ko neman gyara ko gogewa, imel"
+    },
+    "m_5feeeeb5d1dfd82a": {
+      "source": "How do I start?",
+      "text": "Ta yaya zan fara?"
+    },
+    "m_b94880c6c8b8ee99": {
+      "source": "Book a demo or ask about a 30-day pilot.",
+      "text": "Yi littafin demo ko tambaya game da matukin jirgi na kwanaki 30."
+    },
+    "m_69db1583c0e26968": {
+      "source": "Discuss a pilot",
+      "text": "Tattauna matukin jirgi"
+    },
+    "m_a1e31ce5d4120783": {
+      "source": "Choose one workflow to try with your team.",
+      "text": "Zaɓi tsarin aiki ɗaya don gwadawa tare da ƙungiyar ku."
+    },
+    "m_5a06b98b21528d30": {
+      "source": "SAP",
+      "text": "SAP"
+    },
+    "m_dc7620ebfc35d54e": {
+      "source": "Oracle",
+      "text": "Oracle"
+    },
+    "m_0539b197f030b70c": {
+      "source": "Pranav Singh",
+      "text": "Pranav Singh ji"
+    },
+    "m_ba79363a52e5343a": {
+      "source": "SPM Medicare",
+      "text": "SPM Medicare"
     }
   }
 }

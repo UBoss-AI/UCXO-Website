@@ -1885,10 +1885,6 @@
       "source": "Prefer email?",
       "text": "更喜欢电子邮件？"
     },
-    "m_4654a8b856c3d84a": {
-      "source": "info@ubossai.com",
-      "text": "info@ubossai.com"
-    },
     "m_d7b726f9014133a7": {
       "source": "PERSONAL DEMO",
       "text": "个人演示"
@@ -4976,6 +4972,398 @@
     "m_5cfac222c669e808": {
       "source": "Delegation shows who covers tasks and approvals, and when.",
       "text": "委派显示谁负责任务和审批以及何时负责。"
+    },
+    "m_13296469a040b167": {
+      "source": "Interest: {value}",
+      "text": "兴趣：{value}"
+    },
+    "m_32ee720859533956": {
+      "source": "Current ERP: {value}",
+      "text": "当前 ERP：{value}"
+    },
+    "m_397efe48ed06d8fa": {
+      "source": "I’m interested in",
+      "text": "我感兴趣"
+    },
+    "m_1c0a3f390f2db076": {
+      "source": "A demo",
+      "text": "演示"
+    },
+    "m_8052e64cb5e802a9": {
+      "source": "A 30-day pilot",
+      "text": "为期 30 天的试点"
+    },
+    "m_555c0c7cbf086c05": {
+      "source": "A partnership",
+      "text": "合作伙伴关系"
+    },
+    "m_c511e4521b37dc56": {
+      "source": "Current ERP",
+      "text": "当前的ERP"
+    },
+    "m_e016fa2dbd8d4ca7": {
+      "source": "Select if applicable",
+      "text": "如果适用则选择"
+    },
+    "m_4b0a8cbe6776e921": {
+      "source": "Other ERP",
+      "text": "其他企业资源计划"
+    },
+    "m_f5a98902c4484a35": {
+      "source": "No ERP",
+      "text": "没有ERP"
+    },
+    "m_ba445cff3898a3f2": {
+      "source": "Privacy policy",
+      "text": "隐私政策"
+    },
+    "m_76c86c4c32432be3": {
+      "source": "Modules",
+      "text": "模块"
+    },
+    "m_5dab502bfba3c3df": {
+      "source": "Partners",
+      "text": "合作伙伴"
+    },
+    "m_39eb16d16ce1f032": {
+      "source": "sales@ubossai.com",
+      "text": "sales@ubossai.com"
+    },
+    "m_67fb07c493a6533f": {
+      "source": "UCXO.ai™ is a product of UBOSS AI™.",
+      "text": "UCXO.ai™是UBOSS AI™的产品。"
+    },
+    "m_f41c78c518a17bf0": {
+      "source": "UCXO.ai™ home",
+      "text": "UCXO.ai™首页"
+    },
+    "m_1f97f8366d381e4d": {
+      "source": "by UBOSS AI™",
+      "text": "作者：UBOSS AI™"
+    },
+    "m_86e3ce8aa1465eb1": {
+      "source": "Start a 30-day pilot",
+      "text": "开始为期 30 天的试点"
+    },
+    "m_689a870091140ecf": {
+      "source": "Read the case study",
+      "text": "阅读案例研究"
+    },
+    "m_55a2c81987d15318": {
+      "source": "Business Mission Management",
+      "text": "业务任务管理"
+    },
+    "m_4464f9e5aa1e0ac2": {
+      "source": "Set business objectives and connect them to owners, plans, and outcomes.",
+      "text": "设定业务目标并将其与所有者、计划和结果联系起来。"
+    },
+    "m_504f883a1692a0d4": {
+      "source": "Workflow Execution",
+      "text": "工作流程执行"
+    },
+    "m_d424e4e08c7ba8c3": {
+      "source": "Run approved workflows and track progress, exceptions, and handoffs.",
+      "text": "运行批准的工作流程并跟踪进度、异常和交接。"
+    },
+    "m_481743066eda7cd2": {
+      "source": "Work Notifications",
+      "text": "工作通知"
+    },
+    "m_1ec319689fa9d55d": {
+      "source": "Send reminders, escalations, and conversations to the people responsible for the work.",
+      "text": "向负责工作的人员发送提醒、升级和对话。"
+    },
+    "m_a3206c30cb7d9027": {
+      "source": "Smart Task Management",
+      "text": "智能任务管理"
+    },
+    "m_2e1043dfea41a3d0": {
+      "source": "Give people a clear place to receive, complete, and track assigned tasks.",
+      "text": "为人们提供一个清晰的地方来接收、完成和跟踪分配的任务。"
+    },
+    "m_298e1a802d8cbc13": {
+      "source": "Digital Records",
+      "text": "数字唱片"
+    },
+    "m_1cfb732c4281a303": {
+      "source": "Keep completed forms, decisions, and workflow evidence together.",
+      "text": "将已完成的表格、决策和工作流程证据保存在一起。"
+    },
+    "m_bfdc78bbdd8e3997": {
+      "source": "Digital Forms",
+      "text": "数字表格"
+    },
+    "m_e971b7215f5b9c3c": {
+      "source": "Capture structured information and use it to start or advance a workflow.",
+      "text": "捕获结构化信息并使用它来启动或推进工作流程。"
+    },
+    "m_dfa1060efd77c9f2": {
+      "source": "Approval Workflow Automation",
+      "text": "审批工作流程自动化"
+    },
+    "m_9d7a8476a0167a4a": {
+      "source": "Automate hierarchy-based approvals for faster, transparent, and accountable decisions.",
+      "text": "自动执行基于层次结构的审批，以实现更快、透明且负责任的决策。"
+    },
+    "m_5f78edbd9038883b": {
+      "source": "Business Visibility",
+      "text": "商业可见度"
+    },
+    "m_4d8c1bb214c4a3e6": {
+      "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
+      "text": "在一个工作区中查看优先级、任务、批准和工作流程进度。"
+    },
+    "m_60ea11af2cae4bb4": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
+      "text": "UCXO.ai™ — 整体代理人工智能平台"
+    },
+    "m_bce232502c498c43": {
+      "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
+      "text": "一个智能平台。更智能的工作流程。更好的业务绩效。"
+    },
+    "m_7d34b26b6427bdae": {
+      "source": "Watch the workflow explainer",
+      "text": "观看工作流程解释器"
+    },
+    "m_2d548f31dfd557ad": {
+      "source": "Enhanced Visibility",
+      "text": "增强可见性"
+    },
+    "m_6f52f425453aa3c9": {
+      "source": "Intelligent Control",
+      "text": "智能控制"
+    },
+    "m_7a978b605e4e186e": {
+      "source": "Seamless Process Automation",
+      "text": "无缝流程自动化"
+    },
+    "m_d59921d83a6eba97": {
+      "source": "The 8 modules of UCXO.ai™",
+      "text": "UCXO.ai™的8个模块"
+    },
+    "m_8c8d734786818909": {
+      "source": "Plus UTraining, Work Planner, Engine Planner and the Masters for setup.",
+      "text": "加上UTraining、工作规划师、Engine Planner 和设置大师。"
+    },
+    "m_70e435b936266168": {
+      "source": "Workflows by industry",
+      "text": "按行业划分的工作流程"
+    },
+    "m_7a57416d74a94cfc": {
+      "source": "Pharma and medical devices",
+      "text": "制药和医疗器械"
+    },
+    "m_5bbd0dee3e3eaaa1": {
+      "source": "SOP revision and training",
+      "text": "SOP修订及培训"
+    },
+    "m_e5a1a519a1a74c75": {
+      "source": "Route revised procedures for approval, then assign training and keep the completion evidence.",
+      "text": "制定修订后的程序以获得批准，然后分配培训并保留完成证据。"
+    },
+    "m_c6838ed989fd7d93": {
+      "source": "Manufacturing",
+      "text": "制造"
+    },
+    "m_c9f388a0b41a0bda": {
+      "source": "Production planning",
+      "text": "生产计划"
+    },
+    "m_52aebf9ca2e34f2a": {
+      "source": "Connect readiness checks, work assignments, and production handoffs.",
+      "text": "连接准备情况检查、工作分配和生产交接。"
+    },
+    "m_bf4ddd2b64d21649": {
+      "source": "Purchasing and quality",
+      "text": "采购及质量"
+    },
+    "m_ba50b672bff5b994": {
+      "source": "Purchase and quality approvals",
+      "text": "采购和质量批准"
+    },
+    "m_c42bab28e1aa2195": {
+      "source": "Send requests to the right approver with the records they need to decide.",
+      "text": "将请求连同他们需要做出决定的记录发送给正确的审批者。"
+    },
+    "m_85452b271332d73a": {
+      "source": "ERP users and implementation partners",
+      "text": "ERP用户和实施合作伙伴"
+    },
+    "m_65f73443f3a18be0": {
+      "source": "Works alongside SAP and Oracle",
+      "text": "与SAP和Oracle一起使用"
+    },
+    "m_48361ec72490876c": {
+      "source": "Keep SAP or Oracle for your system of record. Use UCXO.ai™ to coordinate the forms, tasks, approvals, and handoffs around it. We can discuss the integration points your workflow needs.",
+      "text": "保留SAP或Oracle作为您的记录系统。使用UCXO.ai™来协调围绕它的表单、任务、批准和移交。我们可以讨论您的工作流程所需的集成点。"
+    },
+    "m_66a18f4d2672008d": {
+      "source": "Become a partner",
+      "text": "成为合作伙伴"
+    },
+    "m_81ac457f6f2c1650": {
+      "source": "UObjective (Mission & Objectives) connects committed work and resources through Work Planner and Engine Planner.",
+      "text": "UObjective（使命和目标）通过工作计划器和Engine Planner连接承诺的工作和资源。"
+    },
+    "m_c508518efd30573f": {
+      "source": "How UCXO.ai™ works",
+      "text": "UCXO.ai™如何运作"
+    },
+    "m_a0300717ba55d3c9": {
+      "source": "See UCXO.ai™ with a workflow from your business.",
+      "text": "请参阅UCXO.ai™以及您企业的工作流程。"
+    },
+    "m_69c29fa37599edb1": {
+      "source": "Schedule with Pranav Singh",
+      "text": "与Pranav Singh预约"
+    },
+    "m_9b4fcae3703dd368": {
+      "source": "Contact us for a time during UK, European, or US business hours.",
+      "text": "请在英国、欧洲或美国工作时间内联系我们。"
+    },
+    "m_9d86159047779dc9": {
+      "source": "UObjective — Business Mission Management",
+      "text": "UObjective — 业务任务管理"
+    },
+    "m_81b325c6a81b2059": {
+      "source": "UDo — Smart Task Management",
+      "text": "UDo — 智能任务管理"
+    },
+    "m_80bb18a34dfb3e8c": {
+      "source": "See UCXO.ai™ in action.",
+      "text": "请参阅实际操作中的UCXO.ai™。"
+    },
+    "m_807df229794f05f9": {
+      "source": "This notice describes how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "本通知描述了UCXO.ai™网站如何处理演示查询和语言偏好。"
+    },
+    "m_20d951fe30a8fd10": {
+      "source": "Demo enquiries",
+      "text": "演示查询"
+    },
+    "m_4a208be7a1e13a6e": {
+      "source": "The demo form prepares a message in your email app. If you send it, UBOSS AI™ receives the contact, company, and workflow details you choose to share. We use those details to reply, arrange a demo, and discuss the next steps you request.",
+      "text": "演示表单在您的电子邮件应用程序中准备一条消息。如果您发送，UBOSS AI™ 会收到您选择共享的联系人、公司和工作流程详细信息。我们使用这些详细信息来回复、安排演示并讨论您请求的后续步骤。"
+    },
+    "m_fecdc1f70c03ff2b": {
+      "source": "Language preferences",
+      "text": "语言偏好"
+    },
+    "m_3646ddb64e3836e5": {
+      "source": "The site saves your language choice in your browser. If you change languages while filling in the form, the site temporarily keeps the draft in that browser tab.",
+      "text": "该网站将您的语言选择保存在您的浏览器中。如果您在填写表单时更改语言，网站会暂时将草稿保留在该浏览器选项卡中。"
+    },
+    "m_2b5c3d26721ae9c3": {
+      "source": "Contact",
+      "text": "联系方式"
+    },
+    "m_1d87f02be125a405": {
+      "source": "For questions about your enquiry or to request a correction or deletion, email",
+      "text": "如果对您的询问有疑问或要求更正或删除，请发送电子邮件"
+    },
+    "m_c55b4256b37d5d64": {
+      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
+      "text": "UCXO.AI — 面向商业的整体代理人工智能平台"
+    },
+    "m_c60dff45c48a5f61": {
+      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI是一个面向商业的代理人工智能平台。管理 SOP 和文档、自动化审批工作流程并连接数字表格和记录。"
+    },
+    "m_1df4593cf0bd8774": {
+      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
+      "text": "UCXO.ai™ — UBOSS AI™ 的整体代理人工智能平台"
+    },
+    "m_1ac34adf7388fd2e": {
+      "source": "Book a demo — UCXO.ai™",
+      "text": "预订演示 — UCXO.ai™"
+    },
+    "m_5013432203659d93": {
+      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
+      "text": "请求 UCXO.ai™ 演示或 30 天的试点，并带来您企业的工作流程。"
+    },
+    "m_afed34b534c085c1": {
+      "source": "How it works — UCXO.ai™",
+      "text": "它是如何工作的 — UCXO.ai™"
+    },
+    "m_ad46378d810681b0": {
+      "source": "Privacy policy — UCXO.ai™",
+      "text": "隐私政策 — UCXO.ai™"
+    },
+    "m_62db12c43759a86c": {
+      "source": "Learn how the UCXO.ai™ website handles demo enquiries and language preferences.",
+      "text": "了解UCXO.ai™网站如何处理演示查询和语言偏好。"
+    },
+    "m_44fba5804ad44187": {
+      "source": "Who is UCXO.ai™ for?",
+      "text": "UCXO.ai™适合谁？"
+    },
+    "m_6778b5274f888051": {
+      "source": "For business owners, operations leaders, and teams coordinating procedures, approvals, and records across departments.",
+      "text": "适合企业主、运营领导者和跨部门协调程序、审批和记录的团队。"
+    },
+    "m_5f11be2919493744": {
+      "source": "Does it work with SAP or Oracle?",
+      "text": "它可以与SAP或Oracle一起使用吗？"
+    },
+    "m_f0323972df573a68": {
+      "source": "UCXO.ai™ works alongside an ERP. Discuss your existing systems and integration needs during the demo.",
+      "text": "UCXO.ai™ 与 ERP 一起工作。在演示期间讨论您现有的系统和集成需求。"
+    },
+    "m_5feeeeb5d1dfd82a": {
+      "source": "How do I start?",
+      "text": "我该如何开始？"
+    },
+    "m_b94880c6c8b8ee99": {
+      "source": "Book a demo or ask about a 30-day pilot.",
+      "text": "预订演示或询问 30 天的试点。"
+    },
+    "m_a10a53854bca1823": {
+      "source": "See the product in action",
+      "text": "查看产品的实际应用"
+    },
+    "m_69db1583c0e26968": {
+      "source": "Discuss a pilot",
+      "text": "讨论试点"
+    },
+    "m_a1e31ce5d4120783": {
+      "source": "Choose one workflow to try with your team.",
+      "text": "选择一种工作流程与您的团队一起尝试。"
+    },
+    "m_118fc93037ad876c": {
+      "source": "SOPs, approvals, and training",
+      "text": "SOP、批准和培训"
+    },
+    "m_dd84425b72da12c6": {
+      "source": "LinkedIn",
+      "text": "领英"
+    },
+    "m_bad57ef7837c8e6b": {
+      "source": "Instagram",
+      "text": "Instagram"
+    },
+    "m_fb7accfff8c6f8ea": {
+      "source": "YouTube",
+      "text": "YouTube"
+    },
+    "m_6a40edf1fc87a29f": {
+      "source": "WhatsApp",
+      "text": "WhatsApp"
+    },
+    "m_5a06b98b21528d30": {
+      "source": "SAP",
+      "text": "SAP"
+    },
+    "m_dc7620ebfc35d54e": {
+      "source": "Oracle",
+      "text": "Oracle"
+    },
+    "m_0539b197f030b70c": {
+      "source": "Pranav Singh",
+      "text": "Pranav Singh"
+    },
+    "m_ba79363a52e5343a": {
+      "source": "SPM Medicare",
+      "text": "SPM Medicare"
     }
   }
 }
