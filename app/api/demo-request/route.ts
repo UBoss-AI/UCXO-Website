@@ -68,14 +68,18 @@ function limited(ip: string) {
 let pool: mysql.Pool | undefined;
 let tableReady: Promise<unknown> | undefined;
 function database() {
-  const { UCXO_DB_HOST, UCXO_DB_PORT, UCXO_DB_USER, UCXO_DB_PASSWORD, UCXO_DB_NAME } = process.env;
-  if (!UCXO_DB_USER || !UCXO_DB_NAME) return undefined;
+  // UCXO_DB_* overrides the DB_* variables Hostinger writes when it sets up a website database.
+  const env = process.env;
+  const user = env.UCXO_DB_USER || env.DB_USER, name = env.UCXO_DB_NAME || env.DB_NAME;
+  if (!user || !name) return undefined;
+  // On Hostinger the app reaches MySQL on the same server; the srvNNNN.hstgr.io host is for remote access only.
+  const host = env.UCXO_DB_HOST || (env.DB_HOST && /^[d.:]+$/.test(env.DB_HOST) ? env.DB_HOST : '127.0.0.1');
   pool ??= mysql.createPool({
-    host: UCXO_DB_HOST || '127.0.0.1',
-    port: Number(UCXO_DB_PORT) || 3306,
-    user: UCXO_DB_USER,
-    password: UCXO_DB_PASSWORD,
-    database: UCXO_DB_NAME,
+    host,
+    port: Number(env.UCXO_DB_PORT || env.DB_PORT) || 3306,
+    user,
+    password: env.UCXO_DB_PASSWORD || env.DB_PASSWORD,
+    database: name,
     connectionLimit: 3,
     charset: 'utf8mb4',
   });
@@ -175,7 +179,8 @@ export async function POST(request: Request) {
     try { await database()?.pool.execute('UPDATE demo_requests SET emailed = 1 WHERE id = ?', [id]); }
     catch (error) { console.error('[demo-request] could not mark request as emailed', error); }
   }
-  // The request counts as received if sales got the email or it is stored for follow-up.
-  if (!saved && !emailed) return Response.json({ ok: false, error: 'unavailable' }, { status: 503 });
+  // Sales only learns of a request by email, so without one the browser falls back to an email draft
+  // (the request stays saved when the database worked).
+  if (!emailed) return Response.json({ ok: false, error: 'unavailable', saved }, { status: 503 });
   return Response.json({ ok: true });
 }
