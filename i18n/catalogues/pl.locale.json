@@ -5364,6 +5364,34 @@
     "m_ba79363a52e5343a": {
       "source": "SPM Medicare",
       "text": "SPM Medicare"
+    },
+    "m_1d906b4546e61572": {
+      "source": "Preferred date: {value}",
+      "text": "Preferowana data: {value}"
+    },
+    "m_a6155bcb252a1775": {
+      "source": "Preferred time: {value}",
+      "text": "Preferowany czas: {value}"
+    },
+    "m_cad6ff965f0e1083": {
+      "source": "Time zone: {value}",
+      "text": "Strefa czasowa: {value}"
+    },
+    "m_39337f9a57f85b78": {
+      "source": "Preferred demo date and time",
+      "text": "Preferowana data i godzina demonstracji"
+    },
+    "m_269e84e52496d3ba": {
+      "source": "If you have a preferred date and time, add them here. We’ll confirm availability by email.",
+      "text": "Jeśli masz preferowaną datę i godzinę, dodaj je tutaj. Dostępność potwierdzimy e-mailem."
+    },
+    "m_3bde12e876412299": {
+      "source": "Preferred date",
+      "text": "Preferowana data"
+    },
+    "m_13ae4c193d339940": {
+      "source": "Preferred time",
+      "text": "Preferowany czas"
     }
   }
 }

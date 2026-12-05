@@ -5364,6 +5364,34 @@
     "m_ba79363a52e5343a": {
       "source": "SPM Medicare",
       "text": "SPM Medicare"
+    },
+    "m_1d906b4546e61572": {
+      "source": "Preferred date: {value}",
+      "text": "선호하는 날짜: {value}"
+    },
+    "m_a6155bcb252a1775": {
+      "source": "Preferred time: {value}",
+      "text": "선호하는 시간: {value}"
+    },
+    "m_cad6ff965f0e1083": {
+      "source": "Time zone: {value}",
+      "text": "시간대: {value}"
+    },
+    "m_39337f9a57f85b78": {
+      "source": "Preferred demo date and time",
+      "text": "선호하는 데모 날짜 및 시간"
+    },
+    "m_269e84e52496d3ba": {
+      "source": "If you have a preferred date and time, add them here. We’ll confirm availability by email.",
+      "text": "원하는 날짜와 시간이 있으면 여기에 추가하세요. 이메일로 이용 가능 여부를 확인해 드리겠습니다."
+    },
+    "m_3bde12e876412299": {
+      "source": "Preferred date",
+      "text": "선호하는 날짜"
+    },
+    "m_13ae4c193d339940": {
+      "source": "Preferred time",
+      "text": "선호하는 시간"
     }
   }
 }

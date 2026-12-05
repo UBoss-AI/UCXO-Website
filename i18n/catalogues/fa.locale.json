@@ -5364,6 +5364,34 @@
     "m_f0323972df573a68": {
       "source": "UCXO.ai™ works alongside an ERP. Discuss your existing systems and integration needs during the demo.",
       "text": "UCXO.AI™ در کنار یک ERP کار می کند. در مورد سیستم‌های موجود و نیازهای یکپارچه‌سازی خود در طول دمو بحث کنید."
+    },
+    "m_1d906b4546e61572": {
+      "source": "Preferred date: {value}",
+      "text": "تاریخ ترجیحی: {value}"
+    },
+    "m_a6155bcb252a1775": {
+      "source": "Preferred time: {value}",
+      "text": "زمان ترجیحی: {value}"
+    },
+    "m_cad6ff965f0e1083": {
+      "source": "Time zone: {value}",
+      "text": "منطقه زمانی: {value}"
+    },
+    "m_39337f9a57f85b78": {
+      "source": "Preferred demo date and time",
+      "text": "تاریخ و زمان نمایشی ترجیحی"
+    },
+    "m_269e84e52496d3ba": {
+      "source": "If you have a preferred date and time, add them here. We’ll confirm availability by email.",
+      "text": "اگر تاریخ و زمان ترجیحی دارید، آنها را اینجا اضافه کنید. ما در دسترس بودن را از طریق ایمیل تأیید می کنیم."
+    },
+    "m_3bde12e876412299": {
+      "source": "Preferred date",
+      "text": "تاریخ ترجیحی"
+    },
+    "m_13ae4c193d339940": {
+      "source": "Preferred time",
+      "text": "زمان ترجیحی"
     }
   }
 }

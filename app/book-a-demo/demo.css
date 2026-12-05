@@ -5,8 +5,12 @@
 @media(max-width:380px){.demo-form-panel{padding:22px 17px}.demo-fields{grid-template-columns:1fr;gap:0}.demo-form-panel>h2{font-size:23px}.demo-intro h1{font-size:39px}.demo-email{font-size:9px}.demo-form-top{letter-spacing:.8px}}
 @media(prefers-reduced-motion:reduce){.demo-form input,.demo-form textarea,.demo-form select,.demo-submit{transition:none}.demo-success{animation:none}.demo-submit:hover{transform:none}.demo-spinner{animation-duration:2s}}
 
-.demo-scheduling{margin-top:1.6rem;padding-top:1.25rem;border-top:1px solid var(--line,#392848)}
-.demo-scheduling h3{font-size:1rem;margin:0 0 .4rem}
-.demo-scheduling p{margin:0 0 .65rem;color:#c4b5d0}
-.demo-scheduling div{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
-.demo-scheduling a,.demo-data-note a{text-decoration:underline;text-underline-offset:.2em}
+.demo-data-note a{text-decoration:underline;text-underline-offset:.2em}
+.demo-form .demo-availability{border:1px solid #654880;border-radius:10px;margin-block:1rem 1.25rem;padding:0 .9rem .8rem;background:#1b1027}
+.demo-availability legend{display:inline-flex;align-items:center;gap:.5rem;padding-inline:.3rem;color:#eee0fa;font-size:.875rem;font-weight:600}
+.demo-availability legend svg{color:#c89aff}
+.demo-availability p{font-size:.75rem;line-height:1.5;margin-block:.4rem .8rem;color:#c7b9d1}
+.demo-availability .demo-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+.demo-availability .demo-fields input{min-width:0}
+.demo-availability .demo-time-zone{margin:0}
+@media(max-width:440px){.demo-availability .demo-fields{grid-template-columns:minmax(0,1fr);gap:0}.demo-availability .demo-fields input{font-size:16px}}

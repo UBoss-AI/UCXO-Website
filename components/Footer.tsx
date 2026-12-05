@@ -4,6 +4,7 @@ import { useLocalize } from '@/i18n/LocaleProvider';
 import { ArrowUpRight, Instagram, Linkedin, MessageCircle, Youtube } from 'lucide-react';
 import { Brand } from './Header';
 import { publicHttpsUrl } from './public-links';
+import './footer.css';
 
 const channels = [
   {label:'LinkedIn',url:process.env.NEXT_PUBLIC_UCXO_LINKEDIN,icon:Linkedin},
@@ -12,7 +13,7 @@ const channels = [
   {label:'WhatsApp',url:process.env.NEXT_PUBLIC_UCXO_WHATSAPP,icon:MessageCircle},
 ];
 
-export default function Footer() {
+export default function Footer({showGeneralEmail=false}: {showGeneralEmail?: boolean}) {
   const localize = useLocalize();
   return localize(
     <footer className="footer section-wrap">
@@ -26,8 +27,10 @@ export default function Footer() {
         <a href="#top" className="back-top">Back to top <ArrowUpRight size={16}/></a>
       </div>
       <div className="footer-contact">
-        <span>Pranav Singh</span><a href="tel:+917303089502">+91 730 308 9502</a>
+        <strong>Pranav Singh</strong>
+        <a href="tel:+917303089502"><bdi>+91 730 308 9502</bdi></a>
         <a href="mailto:sales@ubossai.com">sales@ubossai.com</a>
+        {showGeneralEmail&&<a href="mailto:info@ubossai.com">info@ubossai.com</a>}
         {channels.map(({label,url,icon:Icon})=>{
           const href=publicHttpsUrl(url);
           return href&&<a key={label} href={href} aria-label={label}><Icon size={17}/></a>;

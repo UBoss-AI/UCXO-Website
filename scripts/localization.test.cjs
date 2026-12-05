@@ -56,3 +56,11 @@ test('all localized homepage tours include the intro, announcements and all guid
     assert.ok(Math.abs(track.duration-time)<.001,locale);
   }
 });
+
+test('the demo email includes preferred date, time and visitor time zone when supplied',()=>{
+ const details={first_name:'Alex',last_name:'Morgan',company:'Example',preferred_date:'2027-01-12',preferred_time:'14:30',time_zone:'Asia/Kolkata'};
+ const {body,href}=buildDemoEmail(details);
+ assert.equal(new URL(href).pathname,'sales@ubossai.com');
+ assert.match(body,/Preferred date: 2027-01-12\r\nPreferred time: 14:30\r\nTime zone: Asia\/Kolkata/);
+ assert.doesNotMatch(buildDemoEmail({...details,preferred_date:''}).body,/Preferred date|Preferred time|Time zone/);
+});

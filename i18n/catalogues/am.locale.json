@@ -5364,6 +5364,34 @@
     "m_44fba5804ad44187": {
       "source": "Who is UCXO.ai™ for?",
       "text": "UCXO.AI™ ለማን ነው?"
+    },
+    "m_1d906b4546e61572": {
+      "source": "Preferred date: {value}",
+      "text": "ተመራጭ ቀን፡ {value}"
+    },
+    "m_a6155bcb252a1775": {
+      "source": "Preferred time: {value}",
+      "text": "ተመራጭ ጊዜ፡ {value}"
+    },
+    "m_cad6ff965f0e1083": {
+      "source": "Time zone: {value}",
+      "text": "የሰዓት ሰቅ: {value}"
+    },
+    "m_39337f9a57f85b78": {
+      "source": "Preferred demo date and time",
+      "text": "ተመራጭ ማሳያ ቀን እና ሰዓት"
+    },
+    "m_269e84e52496d3ba": {
+      "source": "If you have a preferred date and time, add them here. We’ll confirm availability by email.",
+      "text": "ተመራጭ ቀን እና ሰዓት ካሎት እዚህ ያክሏቸው። ተገኝነትን በኢሜይል እናረጋግጣለን።"
+    },
+    "m_3bde12e876412299": {
+      "source": "Preferred date",
+      "text": "ተመራጭ ቀን"
+    },
+    "m_13ae4c193d339940": {
+      "source": "Preferred time",
+      "text": "ተመራጭ ጊዜ"
     }
   }
 }

@@ -5364,6 +5364,34 @@
     "m_807df229794f05f9": {
       "source": "This notice describes how the UCXO.ai™ website handles demo enquiries and language preferences.",
       "text": "In diesem Hinweis wird beschrieben, wie die UCXO.AI™-Website mit Demo-Anfragen und Spracheinstellungen umgeht."
+    },
+    "m_1d906b4546e61572": {
+      "source": "Preferred date: {value}",
+      "text": "Wunschtermin: {value}"
+    },
+    "m_a6155bcb252a1775": {
+      "source": "Preferred time: {value}",
+      "text": "Gewünschte Zeit: {value}"
+    },
+    "m_cad6ff965f0e1083": {
+      "source": "Time zone: {value}",
+      "text": "Zeitzone: {value}"
+    },
+    "m_39337f9a57f85b78": {
+      "source": "Preferred demo date and time",
+      "text": "Bevorzugtes Datum und Uhrzeit der Demo"
+    },
+    "m_269e84e52496d3ba": {
+      "source": "If you have a preferred date and time, add them here. We’ll confirm availability by email.",
+      "text": "Wenn Sie ein bevorzugtes Datum und eine bevorzugte Uhrzeit haben, fügen Sie diese hier hinzu. Wir bestätigen die Verfügbarkeit per E-Mail."
+    },
+    "m_3bde12e876412299": {
+      "source": "Preferred date",
+      "text": "Wunschtermin"
+    },
+    "m_13ae4c193d339940": {
+      "source": "Preferred time",
+      "text": "Bevorzugter Zeitpunkt"
     }
   }
 }

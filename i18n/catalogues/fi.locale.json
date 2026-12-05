@@ -5364,6 +5364,34 @@
     "m_ba79363a52e5343a": {
       "source": "SPM Medicare",
       "text": "SPM Medicare"
+    },
+    "m_1d906b4546e61572": {
+      "source": "Preferred date: {value}",
+      "text": "Haluttu päivämäärä: {value}"
+    },
+    "m_a6155bcb252a1775": {
+      "source": "Preferred time: {value}",
+      "text": "Haluttu aika: {value}"
+    },
+    "m_cad6ff965f0e1083": {
+      "source": "Time zone: {value}",
+      "text": "Aikavyöhyke: {value}"
+    },
+    "m_39337f9a57f85b78": {
+      "source": "Preferred demo date and time",
+      "text": "Ensisijainen esittelypäivä ja -aika"
+    },
+    "m_269e84e52496d3ba": {
+      "source": "If you have a preferred date and time, add them here. We’ll confirm availability by email.",
+      "text": "Jos sinulla on haluamasi päivämäärä ja aika, lisää ne tähän. Vahvistamme saatavuuden sähköpostitse."
+    },
+    "m_3bde12e876412299": {
+      "source": "Preferred date",
+      "text": "Suositeltu päivämäärä"
+    },
+    "m_13ae4c193d339940": {
+      "source": "Preferred time",
+      "text": "Suositeltu aika"
     }
   }
 }

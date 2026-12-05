@@ -5364,6 +5364,34 @@
     "m_ba79363a52e5343a": {
       "source": "SPM Medicare",
       "text": "SPM Medicare"
+    },
+    "m_1d906b4546e61572": {
+      "source": "Preferred date: {value}",
+      "text": "Gustong petsa: {value}"
+    },
+    "m_a6155bcb252a1775": {
+      "source": "Preferred time: {value}",
+      "text": "Gustong oras: {value}"
+    },
+    "m_cad6ff965f0e1083": {
+      "source": "Time zone: {value}",
+      "text": "Time zone: {value}"
+    },
+    "m_39337f9a57f85b78": {
+      "source": "Preferred demo date and time",
+      "text": "Mas gustong petsa at oras ng demo"
+    },
+    "m_269e84e52496d3ba": {
+      "source": "If you have a preferred date and time, add them here. We’ll confirm availability by email.",
+      "text": "If you have a preferred date and time, add them here. Kukumpirmahin namin ang availability sa pamamagitan ng email."
+    },
+    "m_3bde12e876412299": {
+      "source": "Preferred date",
+      "text": "Ginustong petsa"
+    },
+    "m_13ae4c193d339940": {
+      "source": "Preferred time",
+      "text": "Ginustong oras"
     }
   }
 }

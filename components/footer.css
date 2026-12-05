@@ -1,0 +1,15 @@
+.footer-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem 1.25rem;
+  padding-block: 1.25rem;
+  color: #dbcbe8;
+  font-size: .875rem;
+}
+.footer-contact strong { color: #f5edf9; font-weight: 600; }
+.footer-contact a { overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: .2em; }
+.footer-contact a:hover { color: #fff; }
+@media(max-width: 520px){
+  .footer-contact { align-items: flex-start; flex-direction: column; }
+}

@@ -1339,5 +1339,12 @@
   "m_5a06b98b21528d30": "SAP",
   "m_dc7620ebfc35d54e": "Oracle",
   "m_0539b197f030b70c": "Pranav Singh",
-  "m_ba79363a52e5343a": "SPM Medicare"
+  "m_ba79363a52e5343a": "SPM Medicare",
+  "m_1d906b4546e61572": "Preferred date: {value}",
+  "m_a6155bcb252a1775": "Preferred time: {value}",
+  "m_cad6ff965f0e1083": "Time zone: {value}",
+  "m_39337f9a57f85b78": "Preferred demo date and time",
+  "m_269e84e52496d3ba": "If you have a preferred date and time, add them here. We’ll confirm availability by email.",
+  "m_3bde12e876412299": "Preferred date",
+  "m_13ae4c193d339940": "Preferred time"
 }
