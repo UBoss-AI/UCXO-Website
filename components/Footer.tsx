@@ -45,7 +45,7 @@ export default function Footer({showGeneralEmail=false}: {showGeneralEmail?: boo
         <span>© {new Date().getFullYear()} <a href="https://www.ubossai.com/">UBOSS AI™</a></span>
         <span>UCXO.ai™ is a product of UBOSS AI™ · Intelligence Engineered</span>
         <span>Human-led. AI-powered. Accountable by design.</span>
-        {legalName&&<span data-i18n-text-ready>{t('UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks of {value}.').replace('{value}',()=>legalName)}</span>}
+        {legalName?<span data-i18n-text-ready>{t('UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks of {value}.').replace('{value}',()=>legalName)}</span>:<span>UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks.</span>}
       </div>
     </footer>
   );
