@@ -360,3 +360,19 @@ body .closing h2 { margin: 10px 0 14px; }
 body .site-footer { padding-top: 48px; }
 body .sf-bottom { margin-top: 36px; }
 html body .how-section .journey-content { margin-top: 24px; padding-top: 0; }
+
+/* Partners: framed panel */
+body .partner-strip { padding-top: 24px; padding-bottom: 24px; }
+body .partner-row {
+  max-width: 760px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 56px);
+  border: 1px solid rgba(214, 194, 255, .22); border-radius: 18px;
+  background: var(--card-bg);
+  box-shadow: 0 0 0 1px rgba(139, 61, 255, .06), 0 20px 60px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .05);
+  gap: clamp(32px, 8vw, 120px);
+}
+body .partner-row li { padding: 4px 0; }
+body .partner-row li + li { border-inline-start: 1px solid rgba(214, 194, 255, .14); padding-inline-start: clamp(32px, 8vw, 120px); }
+body .partner-row p { font-size: 15px; }
+@media (max-width: 560px) {
+  body .partner-row li + li { border-inline-start: 0; padding-inline-start: 0; }
+}

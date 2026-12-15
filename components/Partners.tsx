@@ -5,7 +5,7 @@ import './partners.css';
 import {publicHttpsUrl} from './public-links';
 
 const partners=[
- {name:'SPM Medicare',context:'SOPs, approvals, and training',caseStudy:process.env.NEXT_PUBLIC_UCXO_SPM_CASE_STUDY,image:'/partners/spm.jpeg',width:558,height:549,key:'spm'},
+ {name:'SPM Medicare',context:'',caseStudy:process.env.NEXT_PUBLIC_UCXO_SPM_CASE_STUDY,image:'/partners/spm.jpeg',width:558,height:549,key:'spm'},
  {name:'Tianum Lifecare',context:'',caseStudy:process.env.NEXT_PUBLIC_UCXO_TIANUM_CASE_STUDY,image:'/partners/tianum-lifecare.jpeg',width:358,height:327,key:'tianum'},
 ] as const;
 
@@ -22,7 +22,7 @@ export default function Partners(){const localize=useLocalize();
     const href=publicHttpsUrl(partner.caseStudy);
     return <li key={partner.key}>
      <img src={partner.image} width={partner.width} height={partner.height} alt="" loading="lazy" draggable={false} style={{filter:`url(#${partner.key==='spm'?spm:tianum})`}}/>
-     <p><strong>{partner.name}</strong>{partner.context&&<span>{partner.context}</span>}{href&&<a href={href}>Read the case study</a>}</p>
+     <p><strong>{partner.name}</strong>{href&&<a href={href}>Read the case study</a>}</p>
     </li>;
   })}</ul>
  </section>);

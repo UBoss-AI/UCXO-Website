@@ -1,6 +1,6 @@
 {
   "sourceMessages": 1368,
-  "referencedMessages": 1216,
+  "referencedMessages": 1213,
   "references": {
     "m_39eb16d16ce1f032": [
       {
@@ -15,7 +15,7 @@
       },
       {
         "file": "components/Footer.tsx",
-        "line": 38,
+        "line": 55,
         "kind": "jsx"
       },
       {
@@ -439,7 +439,7 @@
       },
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "jsx"
       }
     ],
@@ -538,6 +538,11 @@
       {
         "file": "components/DemoForm.tsx",
         "line": 50,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Footer.tsx",
+        "line": 44,
         "kind": "jsx"
       },
       {
@@ -704,7 +709,7 @@
       },
       {
         "file": "components/Footer.tsx",
-        "line": 31,
+        "line": 49,
         "kind": "jsx"
       },
       {
@@ -755,10 +760,58 @@
         "kind": "literal"
       }
     ],
-    "m_c78ffe19571018fb": [
+    "m_bce232502c498c43": [
       {
         "file": "components/Footer.tsx",
         "line": 29,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 26,
+        "kind": "jsx"
+      }
+    ],
+    "m_f7875b70f5023a13": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 30,
+        "kind": "literal"
+      }
+    ],
+    "m_fb9ef894175c3274": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 36,
+        "kind": "jsx"
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "utraining",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 71.6875,
+          "y": 83.80345768880801,
+          "w": 4.4375,
+          "h": 2.1838034576888083
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "utraining",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 73.201,
+          "y": 44.203,
+          "w": 11.256,
+          "h": 1.635
+        }
+      }
+    ],
+    "m_c78ffe19571018fb": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 37,
         "kind": "jsx"
       },
       {
@@ -770,7 +823,7 @@
     "m_76c86c4c32432be3": [
       {
         "file": "components/Footer.tsx",
-        "line": 29,
+        "line": 38,
         "kind": "jsx"
       },
       {
@@ -782,7 +835,7 @@
     "m_9c870aa6e5e93270": [
       {
         "file": "components/Footer.tsx",
-        "line": 30,
+        "line": 39,
         "kind": "jsx"
       },
       {
@@ -794,7 +847,7 @@
     "m_ff27a991e8559d6a": [
       {
         "file": "components/Footer.tsx",
-        "line": 30,
+        "line": 40,
         "kind": "jsx"
       },
       {
@@ -806,7 +859,7 @@
     "m_141fe8858d27fb6f": [
       {
         "file": "components/Footer.tsx",
-        "line": 31,
+        "line": 41,
         "kind": "jsx"
       },
       {
@@ -818,7 +871,7 @@
     "m_5dab502bfba3c3df": [
       {
         "file": "components/Footer.tsx",
-        "line": 31,
+        "line": 45,
         "kind": "jsx"
       },
       {
@@ -827,17 +880,83 @@
         "kind": "literal"
       }
     ],
-    "m_b05d95c62372213f": [
+    "m_66a18f4d2672008d": [
       {
         "file": "components/Footer.tsx",
-        "line": 33,
+        "line": 46,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 83,
+        "kind": "jsx"
+      }
+    ],
+    "m_beae4de3a674ea95": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 47,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Header.tsx",
+        "line": 71,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 28,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/Home.tsx",
+        "line": 17,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/HowItWorks.tsx",
+        "line": 9,
+        "kind": "jsx"
+      }
+    ],
+    "m_bfd402b2f6f38125": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 48,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Header.tsx",
+        "line": 63,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Header.tsx",
+        "line": 72,
+        "kind": "jsx"
+      }
+    ],
+    "m_2b5c3d26721ae9c3": [
+      {
+        "file": "components/Footer.tsx",
+        "line": 52,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 24,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/Privacy.tsx",
+        "line": 20,
         "kind": "jsx"
       }
     ],
     "m_0539b197f030b70c": [
       {
         "file": "components/Footer.tsx",
-        "line": 36,
+        "line": 53,
         "kind": "jsx"
       },
       {
@@ -851,43 +970,36 @@
         "kind": "literal"
       }
     ],
-    "m_f7875b70f5023a13": [
-      {
-        "file": "components/Footer.tsx",
-        "line": 40,
-        "kind": "literal"
-      }
-    ],
     "m_778c3a8a0cba76ee": [
       {
         "file": "components/Footer.tsx",
-        "line": 45,
+        "line": 59,
         "kind": "jsx"
       },
       {
         "file": "components/Header.tsx",
-        "line": 47,
+        "line": 66,
         "kind": "jsx"
       }
     ],
     "m_831e8842ff93caac": [
       {
         "file": "components/Footer.tsx",
-        "line": 50,
+        "line": 64,
         "kind": "jsx"
       }
     ],
     "m_09ee8443e43019ef": [
       {
         "file": "components/Footer.tsx",
-        "line": 51,
+        "line": 65,
         "kind": "literal"
       }
     ],
     "m_3ba075504c2bbe3d": [
       {
         "file": "components/Footer.tsx",
-        "line": 51,
+        "line": 65,
         "kind": "jsx"
       }
     ],
@@ -908,62 +1020,28 @@
     "m_207ecf873e0d545e": [
       {
         "file": "components/Header.tsx",
-        "line": 42,
+        "line": 61,
         "kind": "literal"
       }
     ],
     "m_eb355944b92d1058": [
       {
         "file": "components/Header.tsx",
-        "line": 42,
+        "line": 61,
         "kind": "literal"
-      }
-    ],
-    "m_bfd402b2f6f38125": [
-      {
-        "file": "components/Header.tsx",
-        "line": 44,
-        "kind": "jsx"
-      },
-      {
-        "file": "components/Header.tsx",
-        "line": 53,
-        "kind": "jsx"
-      }
-    ],
-    "m_beae4de3a674ea95": [
-      {
-        "file": "components/Header.tsx",
-        "line": 52,
-        "kind": "jsx"
-      },
-      {
-        "file": "components/PitchSections.tsx",
-        "line": 28,
-        "kind": "jsx"
-      },
-      {
-        "file": "views/Home.tsx",
-        "line": 17,
-        "kind": "jsx"
-      },
-      {
-        "file": "views/HowItWorks.tsx",
-        "line": 10,
-        "kind": "jsx"
       }
     ],
     "m_6ccd5c7856042d36": [
       {
         "file": "components/Header.tsx",
-        "line": 54,
+        "line": 73,
         "kind": "literal"
       }
     ],
     "m_b40b3713b43dc702": [
       {
         "file": "components/Header.tsx",
-        "line": 54,
+        "line": 73,
         "kind": "literal"
       }
     ],
@@ -1659,7 +1737,7 @@
       },
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "jsx"
       },
       {
@@ -2124,13 +2202,6 @@
       {
         "file": "views/BookADemo.tsx",
         "line": 29,
-        "kind": "literal"
-      }
-    ],
-    "m_118fc93037ad876c": [
-      {
-        "file": "components/Partners.tsx",
-        "line": 8,
         "kind": "literal"
       }
     ],
@@ -3750,7 +3821,7 @@
       },
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "literal"
       }
     ],
@@ -3758,13 +3829,6 @@
       {
         "file": "components/PitchSections.tsx",
         "line": 25,
-        "kind": "jsx"
-      }
-    ],
-    "m_bce232502c498c43": [
-      {
-        "file": "components/PitchSections.tsx",
-        "line": 26,
         "kind": "jsx"
       }
     ],
@@ -3898,13 +3962,6 @@
       {
         "file": "components/PitchSections.tsx",
         "line": 82,
-        "kind": "jsx"
-      }
-    ],
-    "m_66a18f4d2672008d": [
-      {
-        "file": "components/PitchSections.tsx",
-        "line": 83,
         "kind": "jsx"
       }
     ],
@@ -8356,18 +8413,6 @@
         "kind": "literal"
       }
     ],
-    "m_721164f0dc7096a8": [
-      {
-        "file": "components/ProductTour.tsx",
-        "line": 68,
-        "kind": "jsx"
-      },
-      {
-        "file": "views/HowItWorks.tsx",
-        "line": 10,
-        "kind": "jsx"
-      }
-    ],
     "m_eecca6608ecaf0a4": [
       {
         "file": "components/ProductTour.tsx",
@@ -10519,18 +10564,6 @@
         "kind": "literal"
       }
     ],
-    "m_2b5c3d26721ae9c3": [
-      {
-        "file": "views/BookADemo.tsx",
-        "line": 24,
-        "kind": "jsx"
-      },
-      {
-        "file": "views/Privacy.tsx",
-        "line": 20,
-        "kind": "jsx"
-      }
-    ],
     "m_d7b726f9014133a7": [
       {
         "file": "views/BookADemo.tsx",
@@ -11110,56 +11143,56 @@
     "m_a8df6d937c29b2c0": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "jsx"
       }
     ],
     "m_b043c272d386dbaa": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "interpolated"
       }
     ],
     "m_01394f8f105bc905": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "jsx"
       }
     ],
     "m_0ba85a0026d5e58e": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "jsx"
       }
     ],
     "m_894d5e77e91de3fe": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "jsx"
       }
     ],
     "m_efede56cac3220f0": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "jsx"
       }
     ],
     "m_2d976d07fe674cb7": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_81ab275217579919": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 10,
+        "line": 9,
         "kind": "jsx"
       }
     ],
@@ -25098,30 +25131,6 @@
         }
       }
     ],
-    "m_fb9ef894175c3274": [
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "utraining",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 71.6875,
-          "y": 83.80345768880801,
-          "w": 4.4375,
-          "h": 2.1838034576888083
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "utraining",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 73.201,
-          "y": 44.203,
-          "w": 11.256,
-          "h": 1.635
-        }
-      }
-    ],
     "m_0a08267871e91448": [
       {
         "file": "i18n/artwork-text.json",
@@ -28789,5 +28798,12 @@
       }
     ]
   },
-  "candidates": []
+  "candidates": [
+    {
+      "text": "https://www.ubossai.com/",
+      "file": "components/Footer.tsx",
+      "line": 31,
+      "kind": "literal"
+    }
+  ]
 }
