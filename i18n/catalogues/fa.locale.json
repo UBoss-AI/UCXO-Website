@@ -4989,10 +4989,6 @@
       "source": "A demo",
       "text": "یک نسخه ی نمایشی"
     },
-    "m_8052e64cb5e802a9": {
-      "source": "A 30-day pilot",
-      "text": "یک خلبان 30 روزه"
-    },
     "m_555c0c7cbf086c05": {
       "source": "A partnership",
       "text": "یک مشارکت"
@@ -5040,10 +5036,6 @@
     "m_1f97f8366d381e4d": {
       "source": "by UBOSS AI™",
       "text": "توسط UBOSS AI™"
-    },
-    "m_86e3ce8aa1465eb1": {
-      "source": "Start a 30-day pilot",
-      "text": "یک پایلوت 30 روزه را شروع کنید"
     },
     "m_689a870091140ecf": {
       "source": "Read the case study",
@@ -5112,10 +5104,6 @@
     "m_4d8c1bb214c4a3e6": {
       "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
       "text": "اولویت ها، وظایف، تاییدیه ها و پیشرفت گردش کار را در یک فضای کاری مشاهده کنید."
-    },
-    "m_60ea11af2cae4bb4": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
-      "text": "UCXO.ai™ - یک پلتفرم هوش مصنوعی عامل کل نگر"
     },
     "m_bce232502c498c43": {
       "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
@@ -5261,25 +5249,9 @@
       "source": "For questions about your enquiry or to request a correction or deletion, email",
       "text": "برای سؤالات مربوط به درخواست خود یا درخواست اصلاح یا حذف، ایمیل بزنید"
     },
-    "m_c55b4256b37d5d64": {
-      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
-      "text": "UCXO.AI - پلتفرم هوش مصنوعی عامل کل نگر برای تجارت"
-    },
-    "m_c60dff45c48a5f61": {
-      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
-      "text": "UCXO.AI یک پلتفرم هوش مصنوعی عاملی برای تجارت است. SOPها و اسناد را مدیریت کنید، گردش کار تأیید را خودکار کنید و فرم‌ها و سوابق دیجیتال را به هم متصل کنید."
-    },
-    "m_1df4593cf0bd8774": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
-      "text": "UCXO.ai™ - یک پلتفرم هوش مصنوعی عامل جامع توسط UBOSS AI™"
-    },
     "m_1ac34adf7388fd2e": {
       "source": "Book a demo — UCXO.ai™",
       "text": "رزرو نسخه نمایشی — UCXO.ai™"
-    },
-    "m_5013432203659d93": {
-      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
-      "text": "یک نسخه آزمایشی UCXO.ai™ یا یک آزمایش 30 روزه درخواست کنید و جریان کاری را از کسب و کار خود بیاورید."
     },
     "m_afed34b534c085c1": {
       "source": "How it works — UCXO.ai™",
@@ -5309,21 +5281,9 @@
       "source": "How do I start?",
       "text": "چگونه شروع کنم؟"
     },
-    "m_b94880c6c8b8ee99": {
-      "source": "Book a demo or ask about a 30-day pilot.",
-      "text": "یک نسخه آزمایشی رزرو کنید یا در مورد یک خلبان 30 روزه بپرسید."
-    },
     "m_a10a53854bca1823": {
       "source": "See the product in action",
       "text": "محصول را در عمل ببینید"
-    },
-    "m_69db1583c0e26968": {
-      "source": "Discuss a pilot",
-      "text": "در مورد یک خلبان بحث کنید"
-    },
-    "m_a1e31ce5d4120783": {
-      "source": "Choose one workflow to try with your team.",
-      "text": "یک گردش کار را انتخاب کنید تا با تیم خود امتحان کنید."
     },
     "m_118fc93037ad876c": {
       "source": "SOPs, approvals, and training",
@@ -5456,6 +5416,34 @@
     "m_3ba075504c2bbe3d": {
       "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks.",
       "text": "UBOSS AI™، UCXO.ai™ و UAvatar AI™ علائم تجاری هستند."
+    },
+    "m_ed0ee8b313f6c4dd": {
+      "source": "Book a demo to see how UCXO fits your business.",
+      "text": "یک نسخه نمایشی رزرو کنید تا ببینید UCXO چگونه برای کسب و کار شما مناسب است."
+    },
+    "m_32a69a428f12f474": {
+      "source": "UCXO.ai website",
+      "text": "وب سایت UCXO.AI"
+    },
+    "m_dddb1cf004d6a203": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software",
+      "text": "UCXO.ai™ - یک نرم افزار مدیریت کسب و کار جامع"
+    },
+    "m_0e7f7a5734d64307": {
+      "source": "UCXO.ai — Holistic Business Management Software",
+      "text": "UCXO.AI - نرم افزار مدیریت کسب و کار جامع"
+    },
+    "m_a66960ae51c73992": {
+      "source": "UCXO.ai is business management software. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI نرم افزار مدیریت کسب و کار است. SOPها و اسناد را مدیریت کنید، گردش کار تأیید را خودکار کنید و فرم‌ها و سوابق دیجیتال را به هم متصل کنید."
+    },
+    "m_4e6102f65860ef10": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software by UBOSS AI™",
+      "text": "UCXO.ai™ — یک نرم افزار جامع مدیریت کسب و کار توسط UBOSS AI™"
+    },
+    "m_9dcbf2cb7868768f": {
+      "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
+      "text": "یک نسخه نمایشی UCXO.ai™ درخواست کنید و یک گردش کار از کسب و کار خود بیاورید."
     }
   }
 }

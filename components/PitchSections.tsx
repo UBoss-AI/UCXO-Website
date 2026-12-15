@@ -21,7 +21,7 @@ export function PitchHero() {
     <section className="pitch-hero section-wrap" id="top" aria-labelledby="pitch-title">
       <div className="pitch-hero-copy">
         <p className="eyebrow">Business execution, coordinated.</p>
-        <h1 id="pitch-title">UCXO.ai™ — A Holistic Agentic AI Platform</h1>
+        <h1 id="pitch-title">UCXO.ai™ — A Holistic Business Management Software</h1>
         <p className="pitch-one-liner">One Intelligent Platform. Smarter Workflows. Better Business Performance.</p>
         <div className="pitch-actions">
           <a className="button primary" href="/book-a-demo/">Book a Demo <ArrowRight size={17}/></a>

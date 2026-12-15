@@ -4989,10 +4989,6 @@
       "source": "A demo",
       "text": "Bir demo"
     },
-    "m_8052e64cb5e802a9": {
-      "source": "A 30-day pilot",
-      "text": "30 günlük pilot"
-    },
     "m_555c0c7cbf086c05": {
       "source": "A partnership",
       "text": "Bir ortaklık"
@@ -5040,10 +5036,6 @@
     "m_1f97f8366d381e4d": {
       "source": "by UBOSS AI™",
       "text": "yazan UBOSS AI™"
-    },
-    "m_86e3ce8aa1465eb1": {
-      "source": "Start a 30-day pilot",
-      "text": "30 günlük pilot uygulamaya başlayın"
     },
     "m_689a870091140ecf": {
       "source": "Read the case study",
@@ -5112,10 +5104,6 @@
     "m_4d8c1bb214c4a3e6": {
       "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
       "text": "Öncelikleri, görevleri, onayları ve iş akışı ilerlemesini tek bir çalışma alanında görün."
-    },
-    "m_60ea11af2cae4bb4": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
-      "text": "UCXO.ai™ — Bütünsel Bir Ajansal Yapay Zeka Platformu"
     },
     "m_bce232502c498c43": {
       "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
@@ -5261,25 +5249,9 @@
       "source": "For questions about your enquiry or to request a correction or deletion, email",
       "text": "Sorunuzla ilgili sorularınız veya düzeltme ya da silme talebiniz için e-posta"
     },
-    "m_c55b4256b37d5d64": {
-      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
-      "text": "UCXO.AI — İşletmeler için Bütünsel Ajansal Yapay Zeka Platformu"
-    },
-    "m_c60dff45c48a5f61": {
-      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
-      "text": "UCXO.AI iş amaçlı bir ajansal yapay zeka platformudur. SOP'ları ve belgeleri yönetin, onay iş akışlarını otomatikleştirin ve dijital formları ve kayıtları bağlayın."
-    },
-    "m_1df4593cf0bd8774": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
-      "text": "UCXO.ai™ — UBOSS AI™'den Bütünsel Aracılıklı Yapay Zeka Platformu"
-    },
     "m_1ac34adf7388fd2e": {
       "source": "Book a demo — UCXO.ai™",
       "text": "Demo rezervasyonu yapın — UCXO.ai™"
-    },
-    "m_5013432203659d93": {
-      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
-      "text": "Bir UCXO.ai™ demosu veya 30 günlük pilot uygulama talep edin ve işletmenize bir iş akışı getirin."
     },
     "m_afed34b534c085c1": {
       "source": "How it works — UCXO.ai™",
@@ -5313,21 +5285,9 @@
       "source": "How do I start?",
       "text": "Nasıl başlarım?"
     },
-    "m_b94880c6c8b8ee99": {
-      "source": "Book a demo or ask about a 30-day pilot.",
-      "text": "Bir demo rezervasyonu yaptırın veya 30 günlük bir pilot program hakkında bilgi isteyin."
-    },
     "m_a10a53854bca1823": {
       "source": "See the product in action",
       "text": "Ürünü çalışırken görün"
-    },
-    "m_69db1583c0e26968": {
-      "source": "Discuss a pilot",
-      "text": "Bir pilotu tartışın"
-    },
-    "m_a1e31ce5d4120783": {
-      "source": "Choose one workflow to try with your team.",
-      "text": "Ekibinizle denemek için bir iş akışı seçin."
     },
     "m_118fc93037ad876c": {
       "source": "SOPs, approvals, and training",
@@ -5456,6 +5416,34 @@
     "m_3ba075504c2bbe3d": {
       "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks.",
       "text": "UBOSS AI™, UCXO.ai™ ve UAvatar AI™ ticari markalardır."
+    },
+    "m_ed0ee8b313f6c4dd": {
+      "source": "Book a demo to see how UCXO fits your business.",
+      "text": "UCXO'in işinize nasıl uyduğunu görmek için bir demo rezervasyonu yapın."
+    },
+    "m_32a69a428f12f474": {
+      "source": "UCXO.ai website",
+      "text": "UCXO.AI web sitesi"
+    },
+    "m_dddb1cf004d6a203": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software",
+      "text": "UCXO.ai™ — Bütünsel Bir İşletme Yönetimi Yazılımı"
+    },
+    "m_0e7f7a5734d64307": {
+      "source": "UCXO.ai — Holistic Business Management Software",
+      "text": "UCXO.AI — Bütünsel İşletme Yönetimi Yazılımı"
+    },
+    "m_a66960ae51c73992": {
+      "source": "UCXO.ai is business management software. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI iş yönetimi yazılımıdır. SOP'ları ve belgeleri yönetin, onay iş akışlarını otomatikleştirin ve dijital formları ve kayıtları bağlayın."
+    },
+    "m_4e6102f65860ef10": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software by UBOSS AI™",
+      "text": "UCXO.ai™ — UBOSS AI™'den Bütünsel Bir İşletme Yönetimi Yazılımı"
+    },
+    "m_9dcbf2cb7868768f": {
+      "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
+      "text": "UCXO.ai™ demosu talep edin ve işletmenizden bir iş akışı getirin."
     }
   }
 }

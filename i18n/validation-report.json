@@ -1,5 +1,5 @@
 {
-  "sourceMessages": 1364,
+  "sourceMessages": 1361,
   "locales": [
     {
       "locale": "es",
@@ -2775,10 +2775,6 @@
         {
           "key": "m_eed568e730f9c1cd",
           "source": "UMasters."
-        },
-        {
-          "key": "m_1df4593cf0bd8774",
-          "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™"
         }
       ],
       "extra": []
@@ -7073,7 +7069,7 @@
     {
       "locale": "el",
       "status": "draft",
-      "unreviewedIdentical": 59
+      "unreviewedIdentical": 58
     },
     {
       "locale": "sv",

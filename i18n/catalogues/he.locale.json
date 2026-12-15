@@ -4989,10 +4989,6 @@
       "source": "A demo",
       "text": "הדגמה"
     },
-    "m_8052e64cb5e802a9": {
-      "source": "A 30-day pilot",
-      "text": "טייס של 30 יום"
-    },
     "m_555c0c7cbf086c05": {
       "source": "A partnership",
       "text": "שותפות"
@@ -5040,10 +5036,6 @@
     "m_1f97f8366d381e4d": {
       "source": "by UBOSS AI™",
       "text": "מאת UBOSS AI™"
-    },
-    "m_86e3ce8aa1465eb1": {
-      "source": "Start a 30-day pilot",
-      "text": "התחל פיילוט של 30 יום"
     },
     "m_689a870091140ecf": {
       "source": "Read the case study",
@@ -5112,10 +5104,6 @@
     "m_4d8c1bb214c4a3e6": {
       "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
       "text": "ראה סדרי עדיפויות, משימות, אישורים והתקדמות זרימת העבודה בסביבת עבודה אחת."
-    },
-    "m_60ea11af2cae4bb4": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
-      "text": "UCXO.ai™ - פלטפורמת AI סוכן הוליסטית"
     },
     "m_bce232502c498c43": {
       "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
@@ -5261,25 +5249,9 @@
       "source": "For questions about your enquiry or to request a correction or deletion, email",
       "text": "לשאלות על פנייתך או לבקשת תיקון או מחיקה, שלח דוא\"ל"
     },
-    "m_c55b4256b37d5d64": {
-      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
-      "text": "UCXO.AI - פלטפורמת בינה מלאכותית הוליסטית לעסקים"
-    },
-    "m_c60dff45c48a5f61": {
-      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
-      "text": "UCXO.AI היא פלטפורמת בינה מלאכותית לעסקים. נהל SOPs ומסמכים, הפוך את זרימות העבודה של אישור לאוטומטיות וחבר טפסים ורשומות דיגיטליות."
-    },
-    "m_1df4593cf0bd8774": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
-      "text": "UCXO.ai™ — פלטפורמת בינה מלאכותית הוליסטית מאת UBOSS AI™"
-    },
     "m_1ac34adf7388fd2e": {
       "source": "Book a demo — UCXO.ai™",
       "text": "הזמן הדגמה - UCXO.ai™"
-    },
-    "m_5013432203659d93": {
-      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
-      "text": "בקש הדגמה של UCXO.ai™ או פיילוט של 30 יום והבא זרימת עבודה מהעסק שלך."
     },
     "m_afed34b534c085c1": {
       "source": "How it works — UCXO.ai™",
@@ -5313,21 +5285,9 @@
       "source": "How do I start?",
       "text": "איך אני מתחיל?"
     },
-    "m_b94880c6c8b8ee99": {
-      "source": "Book a demo or ask about a 30-day pilot.",
-      "text": "הזמן הדגמה או שאל על פיילוט של 30 יום."
-    },
     "m_a10a53854bca1823": {
       "source": "See the product in action",
       "text": "ראה את המוצר בפעולה"
-    },
-    "m_69db1583c0e26968": {
-      "source": "Discuss a pilot",
-      "text": "דיון על טייס"
-    },
-    "m_a1e31ce5d4120783": {
-      "source": "Choose one workflow to try with your team.",
-      "text": "בחר זרימת עבודה אחת לנסות עם הצוות שלך."
     },
     "m_118fc93037ad876c": {
       "source": "SOPs, approvals, and training",
@@ -5456,6 +5416,34 @@
     "m_3ba075504c2bbe3d": {
       "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks.",
       "text": "UBOSS AI™,‏ UCXO.ai™ ו-UAvatar AI™ הם סימנים מסחריים."
+    },
+    "m_ed0ee8b313f6c4dd": {
+      "source": "Book a demo to see how UCXO fits your business.",
+      "text": "הזמן הדגמה כדי לראות איך UCXO מתאים לעסק שלך."
+    },
+    "m_32a69a428f12f474": {
+      "source": "UCXO.ai website",
+      "text": "אתר UCXO.AI"
+    },
+    "m_dddb1cf004d6a203": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software",
+      "text": "UCXO.ai™ - תוכנה הוליסטית לניהול עסקים"
+    },
+    "m_0e7f7a5734d64307": {
+      "source": "UCXO.ai — Holistic Business Management Software",
+      "text": "UCXO.AI - תוכנת ניהול עסקים הוליסטית"
+    },
+    "m_a66960ae51c73992": {
+      "source": "UCXO.ai is business management software. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI היא תוכנה לניהול עסקים. נהל SOPs ומסמכים, הפוך את זרימות העבודה של אישור לאוטומטיות וחבר טפסים ורשומות דיגיטליות."
+    },
+    "m_4e6102f65860ef10": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software by UBOSS AI™",
+      "text": "UCXO.ai™ — תוכנה הוליסטית לניהול עסקים מאת UBOSS AI™"
+    },
+    "m_9dcbf2cb7868768f": {
+      "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
+      "text": "בקש הדגמה של UCXO.ai™ והבא זרימת עבודה מהעסק שלך."
     }
   }
 }

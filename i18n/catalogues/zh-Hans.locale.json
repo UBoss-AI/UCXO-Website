@@ -4989,10 +4989,6 @@
       "source": "A demo",
       "text": "演示"
     },
-    "m_8052e64cb5e802a9": {
-      "source": "A 30-day pilot",
-      "text": "为期 30 天的试点"
-    },
     "m_555c0c7cbf086c05": {
       "source": "A partnership",
       "text": "合作伙伴关系"
@@ -5040,10 +5036,6 @@
     "m_1f97f8366d381e4d": {
       "source": "by UBOSS AI™",
       "text": "作者：UBOSS AI™"
-    },
-    "m_86e3ce8aa1465eb1": {
-      "source": "Start a 30-day pilot",
-      "text": "开始为期 30 天的试点"
     },
     "m_689a870091140ecf": {
       "source": "Read the case study",
@@ -5112,10 +5104,6 @@
     "m_4d8c1bb214c4a3e6": {
       "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
       "text": "在一个工作区中查看优先级、任务、批准和工作流程进度。"
-    },
-    "m_60ea11af2cae4bb4": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
-      "text": "UCXO.ai™ — 整体代理人工智能平台"
     },
     "m_bce232502c498c43": {
       "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
@@ -5261,25 +5249,9 @@
       "source": "For questions about your enquiry or to request a correction or deletion, email",
       "text": "如果对您的询问有疑问或要求更正或删除，请发送电子邮件"
     },
-    "m_c55b4256b37d5d64": {
-      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
-      "text": "UCXO.AI — 面向商业的整体代理人工智能平台"
-    },
-    "m_c60dff45c48a5f61": {
-      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
-      "text": "UCXO.AI是一个面向商业的代理人工智能平台。管理 SOP 和文档、自动化审批工作流程并连接数字表格和记录。"
-    },
-    "m_1df4593cf0bd8774": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
-      "text": "UCXO.ai™ — UBOSS AI™ 的整体代理人工智能平台"
-    },
     "m_1ac34adf7388fd2e": {
       "source": "Book a demo — UCXO.ai™",
       "text": "预订演示 — UCXO.ai™"
-    },
-    "m_5013432203659d93": {
-      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
-      "text": "请求 UCXO.ai™ 演示或 30 天的试点，并带来您企业的工作流程。"
     },
     "m_afed34b534c085c1": {
       "source": "How it works — UCXO.ai™",
@@ -5313,21 +5285,9 @@
       "source": "How do I start?",
       "text": "我该如何开始？"
     },
-    "m_b94880c6c8b8ee99": {
-      "source": "Book a demo or ask about a 30-day pilot.",
-      "text": "预订演示或询问 30 天的试点。"
-    },
     "m_a10a53854bca1823": {
       "source": "See the product in action",
       "text": "查看产品的实际应用"
-    },
-    "m_69db1583c0e26968": {
-      "source": "Discuss a pilot",
-      "text": "讨论试点"
-    },
-    "m_a1e31ce5d4120783": {
-      "source": "Choose one workflow to try with your team.",
-      "text": "选择一种工作流程与您的团队一起尝试。"
     },
     "m_118fc93037ad876c": {
       "source": "SOPs, approvals, and training",
@@ -5456,6 +5416,34 @@
     "m_3ba075504c2bbe3d": {
       "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks.",
       "text": "UBOSS AI™、UCXO.ai™ 和 UAvatar AI™ 均为商标。"
+    },
+    "m_ed0ee8b313f6c4dd": {
+      "source": "Book a demo to see how UCXO fits your business.",
+      "text": "预订演示，了解UCXO如何适合您的业务。"
+    },
+    "m_32a69a428f12f474": {
+      "source": "UCXO.ai website",
+      "text": "UCXO.AI网站"
+    },
+    "m_dddb1cf004d6a203": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software",
+      "text": "UCXO.ai™ — 全面的业务管理软件"
+    },
+    "m_0e7f7a5734d64307": {
+      "source": "UCXO.ai — Holistic Business Management Software",
+      "text": "UCXO.AI — 整体业务管理软件"
+    },
+    "m_a66960ae51c73992": {
+      "source": "UCXO.ai is business management software. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI是企业管理软件。管理 SOP 和文档、自动化审批工作流程并连接数字表格和记录。"
+    },
+    "m_4e6102f65860ef10": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software by UBOSS AI™",
+      "text": "UCXO.ai™ — UBOSS AI™ 的整体业务管理软件"
+    },
+    "m_9dcbf2cb7868768f": {
+      "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
+      "text": "请求UCXO.ai™演示并带来您企业的工作流程。"
     }
   }
 }

@@ -2,7 +2,7 @@ export function buildDemoEmail(details:Record<string,string>,t:(source:string)=>
  const name=[details.first_name,details.last_name].filter(Boolean).join(' ');
  const subject=t('UCXO demo request — {company}').replace('{company}',details.company);
  const field=(label:string,value:string)=>t(label).replace('{value}',value);
- const interests:Record<string,string>={demo:'A demo',pilot:'A 30-day pilot',partner:'A partnership'};
+ const interests:Record<string,string>={demo:'A demo',pilot:'A demo',partner:'A partnership'};
  const interest=Object.hasOwn(interests,details.interest)?interests[details.interest]:undefined;
  const erp=['SAP','Oracle','Other ERP','No ERP'].find(option=>option===details.erp);
  const preferences=[...(interest?[field('Interest: {value}',t(interest))]:[]),...(erp?[field('Current ERP: {value}',t(erp))]:[])];

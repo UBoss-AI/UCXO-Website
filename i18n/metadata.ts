@@ -4,12 +4,12 @@ import {locales,localeHref} from './registry';
 
 const origin='https://ucxo.ai';
 const home={
- title:'UCXO.ai — Holistic Agentic AI Platform for Business',
- description:'UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.',
+ title:'UCXO.ai — Holistic Business Management Software',
+ description:'UCXO.ai is business management software. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.',
 };
-const social={title:'UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™'};
+const social={title:'UCXO.ai™ — A Holistic Business Management Software by UBOSS AI™'};
 const pages:Record<string,{title:string;description:string}>={
- '/book-a-demo/':{title:'Book a demo — UCXO.ai™',description:'Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.'},
+ '/book-a-demo/':{title:'Book a demo — UCXO.ai™',description:'Request a UCXO.ai™ demo and bring a workflow from your business.'},
  '/how-it-works/':{title:'How it works — UCXO.ai™',description:'Follow one business objective from a proposed workflow to human approval and a reviewed outcome.'},
  '/carousel-preview/':{title:'Four homepage previews — UCXO',description:'Four proposed homepage cards. Real software screens, clear explanations, and a closer look at each part of UCXO.'},
  '/privacy/':{title:'Privacy policy — UCXO.ai™',description:'Learn how the UCXO.ai™ website handles demo enquiries and language preferences.'},

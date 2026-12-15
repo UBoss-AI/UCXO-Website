@@ -5061,10 +5061,6 @@
       "source": "Automate hierarchy-based approvals for faster, transparent, and accountable decisions.",
       "text": "Aiwatar da tushen yarda da matsayi ta atomatik don yanke shawara mai sauri, bayyananne, da ribar lissafi."
     },
-    "m_60ea11af2cae4bb4": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
-      "text": "UCXO.ai™ - Babban Tsarin AI na Gaskiya"
-    },
     "m_bce232502c498c43": {
       "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
       "text": "Platform Mai Hankali ɗaya. Gudun Aiki Mafi Waya. Kyakkyawan Ayyukan Kasuwanci."
@@ -5153,25 +5149,9 @@
       "source": "Demo enquiries",
       "text": ".\nBinciken Demo"
     },
-    "m_c55b4256b37d5d64": {
-      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
-      "text": ".\nUCXO.AI - Cikakken Agent AI Platform don Kasuwanci"
-    },
-    "m_c60dff45c48a5f61": {
-      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
-      "text": "UCXO.AI dandamali ne na AI mai aiki don kasuwanci. Sarrafa SOPs da takardu, sarrafa ayyukan yarda da aiki, da haɗa nau'ikan dijital da bayanai."
-    },
-    "m_1df4593cf0bd8774": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
-      "text": ".\nUCXO.ai™ - Babban Dandali na AI ta UBOSS AI™"
-    },
     "m_1ac34adf7388fd2e": {
       "source": "Book a demo — UCXO.ai™",
       "text": ".\nLittafin demo - UCXO.ai™"
-    },
-    "m_5013432203659d93": {
-      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
-      "text": "Nemi UCXO.ai™ demo ko matukin jirgi na kwanaki 30 kuma kawo aikin aiki daga kasuwancin ku."
     },
     "m_afed34b534c085c1": {
       "source": "How it works — UCXO.ai™",
@@ -5229,10 +5209,6 @@
       "source": "A demo",
       "text": "A demo"
     },
-    "m_8052e64cb5e802a9": {
-      "source": "A 30-day pilot",
-      "text": "Matukin jirgi na kwanaki 30"
-    },
     "m_c511e4521b37dc56": {
       "source": "Current ERP",
       "text": "ERP na yanzu"
@@ -5256,10 +5232,6 @@
     "m_1f97f8366d381e4d": {
       "source": "by UBOSS AI™",
       "text": "ta UBOSS AI™"
-    },
-    "m_86e3ce8aa1465eb1": {
-      "source": "Start a 30-day pilot",
-      "text": "Fara matukin jirgi na kwanaki 30"
     },
     "m_e971b7215f5b9c3c": {
       "source": "Capture structured information and use it to start or advance a workflow.",
@@ -5336,18 +5308,6 @@
     "m_5feeeeb5d1dfd82a": {
       "source": "How do I start?",
       "text": "Ta yaya zan fara?"
-    },
-    "m_b94880c6c8b8ee99": {
-      "source": "Book a demo or ask about a 30-day pilot.",
-      "text": "Yi littafin demo ko tambaya game da matukin jirgi na kwanaki 30."
-    },
-    "m_69db1583c0e26968": {
-      "source": "Discuss a pilot",
-      "text": "Tattauna matukin jirgi"
-    },
-    "m_a1e31ce5d4120783": {
-      "source": "Choose one workflow to try with your team.",
-      "text": "Zaɓi tsarin aiki ɗaya don gwadawa tare da ƙungiyar ku."
     },
     "m_5a06b98b21528d30": {
       "source": "SAP",
@@ -5456,6 +5416,34 @@
     "m_3ba075504c2bbe3d": {
       "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks.",
       "text": "UBOSS AI™, UCXO.ai™ da UAvatar AI™ alamun kasuwanci ne."
+    },
+    "m_ed0ee8b313f6c4dd": {
+      "source": "Book a demo to see how UCXO fits your business.",
+      "text": "Yi littafin demo don ganin yadda UCXO ya dace da kasuwancin ku."
+    },
+    "m_32a69a428f12f474": {
+      "source": "UCXO.ai website",
+      "text": "UCXO.AI Yanar Gizo"
+    },
+    "m_dddb1cf004d6a203": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software",
+      "text": "UCXO.ai™ - Software na Gudanar da Kasuwanci cikakke"
+    },
+    "m_4e6102f65860ef10": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software by UBOSS AI™",
+      "text": "UCXO.ai™ - Software na Gudanar da Kasuwanci cikakke ta UBOSS AI™"
+    },
+    "m_9dcbf2cb7868768f": {
+      "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
+      "text": "Nemi demo UCXO.ai™ kuma kawo tsarin aiki daga kasuwancin ku."
+    },
+    "m_0e7f7a5734d64307": {
+      "source": "UCXO.ai — Holistic Business Management Software",
+      "text": "UCXO.AI - Software Gudanar da Kasuwanci cikakke"
+    },
+    "m_a66960ae51c73992": {
+      "source": "UCXO.ai is business management software. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI software ce mai sarrafa kasuwanci. Sarrafa SOPs da takardu, sarrafa ayyukan yarda da aiki, da haɗa nau'ikan dijital da bayanai."
     }
   }
 }

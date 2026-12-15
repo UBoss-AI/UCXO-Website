@@ -4989,10 +4989,6 @@
       "source": "A demo",
       "text": "데모"
     },
-    "m_8052e64cb5e802a9": {
-      "source": "A 30-day pilot",
-      "text": "30일 파일럿"
-    },
     "m_555c0c7cbf086c05": {
       "source": "A partnership",
       "text": "파트너십"
@@ -5040,10 +5036,6 @@
     "m_1f97f8366d381e4d": {
       "source": "by UBOSS AI™",
       "text": "작성자: UBOSS AI™"
-    },
-    "m_86e3ce8aa1465eb1": {
-      "source": "Start a 30-day pilot",
-      "text": "30일 파일럿 시작"
     },
     "m_689a870091140ecf": {
       "source": "Read the case study",
@@ -5112,10 +5104,6 @@
     "m_4d8c1bb214c4a3e6": {
       "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
       "text": "하나의 작업 공간에서 우선 순위, 작업, 승인 및 워크플로 진행 상황을 확인하세요."
-    },
-    "m_60ea11af2cae4bb4": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
-      "text": "UCXO.ai™ — 전체적인 에이전트 AI 플랫폼"
     },
     "m_bce232502c498c43": {
       "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
@@ -5261,25 +5249,9 @@
       "source": "For questions about your enquiry or to request a correction or deletion, email",
       "text": "문의사항에 대한 문의사항이나 정정, 삭제 요청은 이메일로 연락주세요."
     },
-    "m_c55b4256b37d5d64": {
-      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
-      "text": "UCXO.AI — 비즈니스를 위한 총체적 에이전트 AI 플랫폼"
-    },
-    "m_c60dff45c48a5f61": {
-      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
-      "text": "UCXO.AI은 비즈니스를 위한 에이전트 AI 플랫폼입니다. SOP 및 문서를 관리하고, 승인 워크플로를 자동화하고, 디지털 양식과 기록을 연결하세요."
-    },
-    "m_1df4593cf0bd8774": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
-      "text": "UCXO.ai™ — UBOSS AI™의 총체적 에이전트 AI 플랫폼"
-    },
     "m_1ac34adf7388fd2e": {
       "source": "Book a demo — UCXO.ai™",
       "text": "데모 예약 — UCXO.ai™"
-    },
-    "m_5013432203659d93": {
-      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
-      "text": "UCXO.ai™ 데모 또는 30일 파일럿을 요청하고 비즈니스의 워크플로를 가져오세요."
     },
     "m_afed34b534c085c1": {
       "source": "How it works — UCXO.ai™",
@@ -5313,21 +5285,9 @@
       "source": "How do I start?",
       "text": "어떻게 시작하나요?"
     },
-    "m_b94880c6c8b8ee99": {
-      "source": "Book a demo or ask about a 30-day pilot.",
-      "text": "데모를 예약하거나 30일 파일럿에 대해 문의하세요."
-    },
     "m_a10a53854bca1823": {
       "source": "See the product in action",
       "text": "실제 제품 보기"
-    },
-    "m_69db1583c0e26968": {
-      "source": "Discuss a pilot",
-      "text": "파일럿 토론"
-    },
-    "m_a1e31ce5d4120783": {
-      "source": "Choose one workflow to try with your team.",
-      "text": "팀과 함께 시도해 볼 워크플로를 하나 선택하세요."
     },
     "m_118fc93037ad876c": {
       "source": "SOPs, approvals, and training",
@@ -5456,6 +5416,34 @@
     "m_3ba075504c2bbe3d": {
       "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks.",
       "text": "UBOSS AI™, UCXO.ai™ 및 UAvatar AI™는 상표입니다."
+    },
+    "m_ed0ee8b313f6c4dd": {
+      "source": "Book a demo to see how UCXO fits your business.",
+      "text": "UCXO이 귀하의 비즈니스에 어떻게 적합한지 알아보려면 데모를 예약하세요."
+    },
+    "m_32a69a428f12f474": {
+      "source": "UCXO.ai website",
+      "text": "UCXO.AI 웹사이트"
+    },
+    "m_dddb1cf004d6a203": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software",
+      "text": "UCXO.ai™ — 전체적인 비즈니스 관리 소프트웨어"
+    },
+    "m_0e7f7a5734d64307": {
+      "source": "UCXO.ai — Holistic Business Management Software",
+      "text": "UCXO.AI — 전체적인 비즈니스 관리 소프트웨어"
+    },
+    "m_a66960ae51c73992": {
+      "source": "UCXO.ai is business management software. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "UCXO.AI은 비즈니스 관리 소프트웨어입니다. SOP 및 문서를 관리하고, 승인 워크플로를 자동화하고, 디지털 양식과 기록을 연결하세요."
+    },
+    "m_4e6102f65860ef10": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software by UBOSS AI™",
+      "text": "UCXO.ai™ — UBOSS AI™의 전체적인 비즈니스 관리 소프트웨어"
+    },
+    "m_9dcbf2cb7868768f": {
+      "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
+      "text": "UCXO.ai™ 데모를 요청하고 귀하의 비즈니스에 워크플로우를 가져오세요."
     }
   }
 }

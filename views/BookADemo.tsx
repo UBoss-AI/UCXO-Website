@@ -19,7 +19,6 @@ export default function BookADemo(){const localize=useLocalize();return localize
    <div className="demo-expect"><h2>What to expect</h2>{[
     ['01','Start with your goals','Tell us where work gets stuck.'],
     ['02','See the product in action','Walk through the tools relevant to your team.'],
-    ['03','Discuss a pilot','Choose one workflow to try with your team.'],
    ].map(([number,title,copy])=><div className="demo-expect-row" key={number}><span>{number}</span><div><h3>{title}</h3><p>{copy}</p></div></div>)}</div>
   </section>
   <section className="demo-form-panel" aria-labelledby="demo-form-title"><div className="demo-form-top"><span className="demo-tag"><span/>PERSONAL DEMO</span></div><h2 id="demo-form-title">Your details</h2><p>Tell us a little about your team.</p><DemoForm/>

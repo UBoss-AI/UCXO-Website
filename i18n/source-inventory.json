@@ -1,6 +1,6 @@
 {
-  "sourceMessages": 1364,
-  "referencedMessages": 1300,
+  "sourceMessages": 1361,
+  "referencedMessages": 1297,
   "references": {
     "m_39eb16d16ce1f032": [
       {
@@ -122,48 +122,19 @@
         "kind": "jsx"
       }
     ],
-    "m_a469ab4ca4e55bf5": [
+    "m_32a69a428f12f474": [
       {
-        "file": "app/localized-404/route.ts",
-        "line": 4,
-        "kind": "literal"
-      },
-      {
-        "file": "app/localized-404/route.ts",
-        "line": 4,
-        "kind": "literal"
-      },
-      {
-        "file": "app/not-found.tsx",
-        "line": 5,
-        "kind": "literal"
-      }
-    ],
-    "m_53499f49a29cecc8": [
-      {
-        "file": "app/localized-404/route.ts",
-        "line": 4,
-        "kind": "literal"
-      },
-      {
-        "file": "app/not-found.tsx",
-        "line": 5,
-        "kind": "literal"
-      }
-    ],
-    "m_bbcc935e4263ac40": [
-      {
-        "file": "app/localized-404/route.ts",
-        "line": 4,
-        "kind": "literal"
-      },
-      {
-        "file": "app/not-found.tsx",
-        "line": 5,
+        "file": "app/api/demo-request/route.ts",
+        "line": 134,
         "kind": "literal"
       }
     ],
     "m_c6c1c9a9c8543f1e": [
+      {
+        "file": "app/layout.tsx",
+        "line": 1,
+        "kind": "literal"
+      },
       {
         "file": "app/robots.ts",
         "line": 1,
@@ -221,6 +192,47 @@
         }
       }
     ],
+    "m_a469ab4ca4e55bf5": [
+      {
+        "file": "app/localized-404/route.ts",
+        "line": 4,
+        "kind": "literal"
+      },
+      {
+        "file": "app/localized-404/route.ts",
+        "line": 4,
+        "kind": "literal"
+      },
+      {
+        "file": "app/not-found.tsx",
+        "line": 5,
+        "kind": "literal"
+      }
+    ],
+    "m_53499f49a29cecc8": [
+      {
+        "file": "app/localized-404/route.ts",
+        "line": 4,
+        "kind": "literal"
+      },
+      {
+        "file": "app/not-found.tsx",
+        "line": 5,
+        "kind": "literal"
+      }
+    ],
+    "m_bbcc935e4263ac40": [
+      {
+        "file": "app/localized-404/route.ts",
+        "line": 4,
+        "kind": "literal"
+      },
+      {
+        "file": "app/not-found.tsx",
+        "line": 5,
+        "kind": "literal"
+      }
+    ],
     "m_c374de6126b7dc3a": [
       {
         "file": "components/demo-email.ts",
@@ -234,13 +246,6 @@
         "line": 5,
         "kind": "literal"
       },
-      {
-        "file": "components/DemoForm.tsx",
-        "line": 52,
-        "kind": "jsx"
-      }
-    ],
-    "m_8052e64cb5e802a9": [
       {
         "file": "components/demo-email.ts",
         "line": 5,
@@ -911,34 +916,22 @@
         "kind": "literal"
       }
     ],
-    "m_86e3ce8aa1465eb1": [
-      {
-        "file": "components/Header.tsx",
-        "line": 38,
-        "kind": "jsx"
-      },
-      {
-        "file": "components/Header.tsx",
-        "line": 53,
-        "kind": "jsx"
-      }
-    ],
     "m_778c3a8a0cba76ee": [
       {
         "file": "components/Header.tsx",
-        "line": 41,
+        "line": 40,
         "kind": "jsx"
       },
       {
         "file": "components/Header.tsx",
-        "line": 48,
+        "line": 47,
         "kind": "jsx"
       }
     ],
     "m_beae4de3a674ea95": [
       {
         "file": "components/Header.tsx",
-        "line": 51,
+        "line": 50,
         "kind": "jsx"
       },
       {
@@ -965,21 +958,21 @@
     "m_bfd402b2f6f38125": [
       {
         "file": "components/Header.tsx",
-        "line": 52,
+        "line": 51,
         "kind": "jsx"
       }
     ],
     "m_6ccd5c7856042d36": [
       {
         "file": "components/Header.tsx",
-        "line": 54,
+        "line": 52,
         "kind": "literal"
       }
     ],
     "m_b40b3713b43dc702": [
       {
         "file": "components/Header.tsx",
-        "line": 54,
+        "line": 52,
         "kind": "literal"
       }
     ],
@@ -3787,7 +3780,7 @@
         "kind": "literal"
       }
     ],
-    "m_60ea11af2cae4bb4": [
+    "m_dddb1cf004d6a203": [
       {
         "file": "components/PitchSections.tsx",
         "line": 24,
@@ -11597,64 +11590,50 @@
         "kind": "literal"
       }
     ],
-    "m_69db1583c0e26968": [
-      {
-        "file": "views/BookADemo.tsx",
-        "line": 22,
-        "kind": "literal"
-      }
-    ],
-    "m_a1e31ce5d4120783": [
-      {
-        "file": "views/BookADemo.tsx",
-        "line": 22,
-        "kind": "literal"
-      }
-    ],
     "m_d7b726f9014133a7": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 25,
+        "line": 24,
         "kind": "jsx"
       }
     ],
     "m_c0bcd4c0f8e70784": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 25,
+        "line": 24,
         "kind": "jsx"
       }
     ],
     "m_5898868a7aa77e77": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 25,
+        "line": 24,
         "kind": "jsx"
       }
     ],
     "m_5fb6213591a0f0da": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 27,
+        "line": 26,
         "kind": "jsx"
       },
       {
         "file": "views/BookADemo.tsx",
-        "line": 29,
+        "line": 28,
         "kind": "literal"
       }
     ],
     "m_3a97986819a2e1a8": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 28,
+        "line": 27,
         "kind": "jsx"
       }
     ],
     "m_2e4dcb30de4a717c": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 30,
+        "line": 29,
         "kind": "jsx"
       }
     ],
@@ -12381,7 +12360,7 @@
         "kind": "literal"
       }
     ],
-    "m_b94880c6c8b8ee99": [
+    "m_ed0ee8b313f6c4dd": [
       {
         "file": "views/Home.tsx",
         "line": 18,
@@ -12564,21 +12543,21 @@
         "kind": "literal"
       }
     ],
-    "m_c55b4256b37d5d64": [
+    "m_0e7f7a5734d64307": [
       {
         "file": "i18n/metadata.ts",
         "line": 7,
         "kind": "literal"
       }
     ],
-    "m_c60dff45c48a5f61": [
+    "m_a66960ae51c73992": [
       {
         "file": "i18n/metadata.ts",
         "line": 8,
         "kind": "literal"
       }
     ],
-    "m_1df4593cf0bd8774": [
+    "m_4e6102f65860ef10": [
       {
         "file": "i18n/metadata.ts",
         "line": 10,
@@ -12592,7 +12571,7 @@
         "kind": "literal"
       }
     ],
-    "m_5013432203659d93": [
+    "m_9dcbf2cb7868768f": [
       {
         "file": "i18n/metadata.ts",
         "line": 12,
@@ -29572,12 +29551,5 @@
       }
     ]
   },
-  "candidates": [
-    {
-      "text": "UCXO.ai website",
-      "file": "app/api/demo-request/route.ts",
-      "line": 134,
-      "kind": "literal"
-    }
-  ]
+  "candidates": []
 }

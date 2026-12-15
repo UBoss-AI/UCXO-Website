@@ -4989,10 +4989,6 @@
       "source": "A demo",
       "text": "Isang demo"
     },
-    "m_8052e64cb5e802a9": {
-      "source": "A 30-day pilot",
-      "text": "Isang 30-araw na piloto"
-    },
     "m_555c0c7cbf086c05": {
       "source": "A partnership",
       "text": "Isang partnership"
@@ -5040,10 +5036,6 @@
     "m_1f97f8366d381e4d": {
       "source": "by UBOSS AI™",
       "text": "ni UBOSS AI™"
-    },
-    "m_86e3ce8aa1465eb1": {
-      "source": "Start a 30-day pilot",
-      "text": "Magsimula ng 30-araw na piloto"
     },
     "m_689a870091140ecf": {
       "source": "Read the case study",
@@ -5112,10 +5104,6 @@
     "m_4d8c1bb214c4a3e6": {
       "source": "See priorities, tasks, approvals, and workflow progress in one workspace.",
       "text": "Tingnan ang mga priyoridad, gawain, pag-apruba, at pag-unlad ng daloy ng trabaho sa isang workspace."
-    },
-    "m_60ea11af2cae4bb4": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform",
-      "text": "UCXO.ai™ — Isang Holistic Agentic AI Platform"
     },
     "m_bce232502c498c43": {
       "source": "One Intelligent Platform. Smarter Workflows. Better Business Performance.",
@@ -5261,25 +5249,9 @@
       "source": "For questions about your enquiry or to request a correction or deletion, email",
       "text": "Para sa mga tanong tungkol sa iyong pagtatanong o para humiling ng pagwawasto o pagtanggal, mag-email"
     },
-    "m_c55b4256b37d5d64": {
-      "source": "UCXO.ai — Holistic Agentic AI Platform for Business",
-      "text": "UCXO.AI — Holistic Agentic AI Platform para sa Negosyo"
-    },
-    "m_c60dff45c48a5f61": {
-      "source": "UCXO.ai is an agentic AI platform for business. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
-      "text": "Ang UCXO.AI ay isang ahenteng AI platform para sa negosyo. Pamahalaan ang mga SOP at dokumento, i-automate ang mga daloy ng trabaho sa pag-apruba, at ikonekta ang mga digital na form at talaan."
-    },
-    "m_1df4593cf0bd8774": {
-      "source": "UCXO.ai™ — A Holistic Agentic AI Platform by UBOSS AI™",
-      "text": "UCXO.ai™ — Isang Holistic Agentic AI Platform ni UBOSS AI™"
-    },
     "m_1ac34adf7388fd2e": {
       "source": "Book a demo — UCXO.ai™",
       "text": "Mag-book ng demo — UCXO.ai™"
-    },
-    "m_5013432203659d93": {
-      "source": "Request a UCXO.ai™ demo or a 30-day pilot and bring a workflow from your business.",
-      "text": "Humiling ng UCXO.ai™ demo o 30-araw na piloto at magdala ng workflow mula sa iyong negosyo."
     },
     "m_afed34b534c085c1": {
       "source": "How it works — UCXO.ai™",
@@ -5313,21 +5285,9 @@
       "source": "How do I start?",
       "text": "Paano ako magsisimula?"
     },
-    "m_b94880c6c8b8ee99": {
-      "source": "Book a demo or ask about a 30-day pilot.",
-      "text": "Mag-book ng demo o magtanong tungkol sa isang 30-araw na piloto."
-    },
     "m_a10a53854bca1823": {
       "source": "See the product in action",
       "text": "Tingnan ang produkto sa pagkilos"
-    },
-    "m_69db1583c0e26968": {
-      "source": "Discuss a pilot",
-      "text": "Talakayin ang isang piloto"
-    },
-    "m_a1e31ce5d4120783": {
-      "source": "Choose one workflow to try with your team.",
-      "text": "Pumili ng isang workflow na susubukan sa iyong team."
     },
     "m_118fc93037ad876c": {
       "source": "SOPs, approvals, and training",
@@ -5456,6 +5416,34 @@
     "m_3ba075504c2bbe3d": {
       "source": "UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks.",
       "text": "Ang UBOSS AI™, UCXO.ai™ at UAvatar AI™ ay mga trademark."
+    },
+    "m_ed0ee8b313f6c4dd": {
+      "source": "Book a demo to see how UCXO fits your business.",
+      "text": "Mag-book ng demo para makita kung paano umaangkop ang UCXO sa iyong negosyo."
+    },
+    "m_32a69a428f12f474": {
+      "source": "UCXO.ai website",
+      "text": "UCXO.AI website"
+    },
+    "m_dddb1cf004d6a203": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software",
+      "text": "UCXO.ai™ — Isang Holistic na Software sa Pamamahala ng Negosyo"
+    },
+    "m_0e7f7a5734d64307": {
+      "source": "UCXO.ai — Holistic Business Management Software",
+      "text": "UCXO.AI — Holistic Business Management Software"
+    },
+    "m_a66960ae51c73992": {
+      "source": "UCXO.ai is business management software. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
+      "text": "Ang UCXO.AI ay software sa pamamahala ng negosyo. Pamahalaan ang mga SOP at dokumento, i-automate ang mga daloy ng trabaho sa pag-apruba, at ikonekta ang mga digital na form at talaan."
+    },
+    "m_4e6102f65860ef10": {
+      "source": "UCXO.ai™ — A Holistic Business Management Software by UBOSS AI™",
+      "text": "UCXO.ai™ — Isang Holistic Business Management Software ni UBOSS AI™"
+    },
+    "m_9dcbf2cb7868768f": {
+      "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
+      "text": "Humiling ng UCXO.ai™ demo at magdala ng workflow mula sa iyong negosyo."
     }
   }
 }
