@@ -335,3 +335,28 @@ body .intro { padding-bottom: 40px; }
 }
 body .pitch-erp + .faq-section { padding-top: 40px; }
 body .closing { padding-top: 64px; padding-bottom: 64px; }
+
+/* ---------- Compact rhythm (Dec 2026, second pass): ~88px between sections ---------- */
+:root { --section-space: 44px; }
+@media (max-width: 700px) { :root { --section-space: 36px; } }
+body .guided-product-tour { padding-bottom: 8px; }
+body .guided-product-tour + .intro { padding-top: 40px; }
+body .partner-strip { padding-top: 16px; padding-bottom: 16px; }
+body .partner-strip h2 { margin-bottom: 16px; }
+body .partner-row img { height: 64px; }
+body .principles { margin-top: 28px; }
+/* label -> heading -> content */
+body main .eyebrow, body main .section-top > .eyebrow, body main .faq-section > .eyebrow { margin-bottom: 12px; }
+body :is(.section-top, .intro-grid, .section-heading) h2 { margin-top: 0; }
+body .section-top + *, body .intro-grid + * { margin-top: 28px; }
+body .pitch-modules h2, body .use-section .pitch-industries h3 { margin-bottom: 20px; }
+body .pitch-modules-note { margin-top: 16px; }
+body .journey-content { margin-top: 28px; }
+body .use-section .pitch-industries { padding-top: 32px; }
+body .pitch-erp h2 { margin-bottom: 12px; }
+body .faq-section .faq-list summary { padding-top: 16px; padding-bottom: 16px; }
+body .closing { padding-top: 56px; padding-bottom: 56px; }
+body .closing h2 { margin: 10px 0 14px; }
+body .site-footer { padding-top: 48px; }
+body .sf-bottom { margin-top: 36px; }
+html body .how-section .journey-content { margin-top: 24px; padding-top: 0; }
