@@ -7,7 +7,7 @@
 :root {
   --gutter: max(5vw, calc((100vw - 1280px) / 2));
   --header-h: 68px;
-  --section-space: 96px;
+  --section-space: 72px;
 
   /* Palette: one primary purple, one light purple, white, two greys. */
   --c-primary: #8b3dff;
@@ -82,7 +82,7 @@ body .language-selector > button { min-height: 38px; padding: 7px 10px; font-siz
   body .header .nav.open { top: var(--header-h); max-height: calc(100dvh - var(--header-h)); background: #0d0817f7; backdrop-filter: blur(14px); }
 }
 @media (max-width: 700px) {
-  :root { --header-h: 62px; --section-space: 64px; }
+  :root { --header-h: 62px; --section-space: 52px; }
   body .header { padding: 0 5vw; gap: 10px; }
   body .header .header-actions > .sign-in-button { display: none; }
   body .header .nav.open .nav-sign-in { display: block; color: #e9dcff; }
@@ -169,22 +169,6 @@ body .pitch-erp .eyebrow { margin-bottom: 14px; }
 body .closing p { font-size: 17px; }
 body .closing-secondary { font-size: 14px; }
 
-/* ---------- Footer ---------- */
-body .footer { padding-top: 56px; padding-bottom: 32px; }
-body .footer-links { font-size: 14px; color: #c3b6d2; gap: 22px; flex-wrap: wrap; }
-body .footer-links a:hover, body .back-top:hover { color: #fff; }
-body .back-top { font-size: 14px; color: #c3b6d2; }
-body .footer-contact { font-size: 15px; }
-body .footer-app { display: inline-flex; align-items: center; gap: 12px; margin-inline-start: auto; text-decoration: none !important; font-size: 13px; color: #d5c8e4; max-width: 230px; line-height: 1.4; }
-body .footer-app img { width: 64px; height: 64px; padding: 4px; border-radius: 8px; background: #fff; flex-shrink: 0; }
-body .footer-bottom { font-size: 12.5px; color: #a091b2; gap: 8px 24px; flex-wrap: wrap; margin-top: 28px; }
-body .footer-bottom a { color: inherit; }
-@media (max-width: 600px) {
-  body .footer-links { font-size: 14px; }
-  body .footer-bottom { font-size: 12px; }
-  body .footer-app { margin-inline-start: 0; }
-}
-
 /* ---------- Book a Demo ---------- */
 body .demo-page { padding-top: calc(var(--header-h) + 56px); padding-left: var(--gutter); padding-right: var(--gutter); }
 body .demo-lead { font-size: 17px; }
@@ -232,7 +216,6 @@ body .journey-example :is(.example-row, .example-bottom) { font-size: 13px; }
 body .journey-example :is(.example-title, .example-title span, .example-bottom .avatar) { font-size: 11px; letter-spacing: .1em; }
 body .oversight-demo .monitor strong { font-size: 15px; }
 body .oversight-demo .exception-row strong { font-size: 13.5px; }
-body .footer .brand-parent { font-size: 12px; color: #cdb6e6; }
 
 /* ---------- How it works page: player controls ---------- */
 body .story-player .story-tabs button > span { font-size: 13px; }
@@ -271,13 +254,84 @@ html[dir="rtl"] body .pitch-hero-frame { transform: perspective(1600px) rotateY(
 }
 body .guided-product-tour .tour-module-buttons { flex-wrap: wrap; } body .guided-product-tour .tour-module-buttons > button { white-space: normal; max-width: 100%; text-align: start; }
 body .journey-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-body .footer-main > * { min-width: 0; }
-body .footer .brand-parent { overflow-wrap: anywhere; }
 @media (max-width: 700px) {
   html body .journey-tabs { grid-template-columns: repeat(5, minmax(128px, 1fr)); overflow-x: auto; scrollbar-width: thin; }
   html body .journey-tabs button { font-size: 13px; min-height: 0; padding: 12px 0; line-height: 1.4; }
   html body .journey-tabs .step-circle { font-size: 12px; }
-  html body .footer-main { grid-template-columns: minmax(0, 1fr) auto; }
 }
 body :is(.intro-grid, .journey-content) .text-action { font-size: 14px; }
 @media (max-width: 380px) { html body .header .header-actions > .book-demo-button { white-space: normal; font-size: 12px; line-height: 1.15; max-width: 118px; text-align: center; } }
+
+/* ---------- Footer: brand + three columns, legal row (Dec 2026 request) ---------- */
+body .site-footer { padding-top: 64px; padding-bottom: 28px; border-top: 1px solid var(--c-line); }
+body .sf-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); gap: 40px; align-items: start; }
+body .sf-brand p { margin: 18px 0 22px; max-width: 380px; font-size: 16px; line-height: 1.65; color: #d4c9e2; font-weight: 500; }
+body .site-footer .brand-parent { font-size: 12.5px; color: #cdb6e6; }
+body .sf-socials { list-style: none; display: flex; gap: 10px; margin: 0; padding: 0; }
+body .sf-socials a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; border: 1px solid rgba(214, 194, 255, .22); background: rgba(255, 255, 255, .03); color: #e4d8f2; }
+body .sf-socials a:hover { background: rgba(139, 61, 255, .22); color: #fff; }
+body .sf-col { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+body .sf-col h2 { margin: 6px 0 8px; font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #a99bbd; }
+body .sf-col a, body .sf-col strong { font-size: 16px; font-weight: 500; color: #e6ddf1; text-decoration: none; }
+body .sf-col a:hover { color: #fff; }
+body .sf-col strong { font-weight: 700; color: #fff; }
+body .sf-contact a { display: inline-flex; align-items: center; gap: 10px; overflow-wrap: anywhere; }
+body .sf-contact a svg { color: var(--c-accent); flex-shrink: 0; }
+body .sf-contact .sf-app { margin-top: 6px; gap: 12px; font-size: 14px; line-height: 1.4; color: #d5c8e4; max-width: 240px; }
+body .sf-app img { width: 60px; height: 60px; padding: 4px; border-radius: 8px; background: #fff; flex-shrink: 0; }
+body .sf-bottom { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--c-line); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px 24px; font-size: 14px; color: #ab9dbd; font-weight: 500; }
+body .sf-legal { display: flex; flex-wrap: wrap; gap: 6px 10px; }
+body .sf-legal > span + span::before { content: '·'; margin-inline-end: 10px; }
+body .sf-bottom a { color: inherit; text-decoration: none; }
+@media (max-width: 1023px) {
+  body .sf-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 28px; }
+  body .sf-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  body .site-footer { padding-top: 44px; }
+  body .sf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; }
+  body .sf-contact { grid-column: 1 / -1; }
+  body .sf-bottom { flex-direction: column; align-items: flex-start; font-size: 13px; margin-top: 36px; }
+  body .sf-legal > span + span::before { content: none; }
+}
+
+/* ---------- Less empty space ---------- */
+body .pitch-hero { padding-top: calc(var(--header-h) + 48px); padding-bottom: 40px; }
+body .partner-strip { padding-top: 28px; padding-bottom: 28px; }
+body .use-section .pitch-industries { padding-top: 40px; }
+body .story-explanation { padding-top: 56px; padding-bottom: 24px; }
+body .demo-page { padding-top: calc(var(--header-h) + 36px); padding-bottom: 48px; }
+body .privacy-page { padding-top: calc(var(--header-h) + 48px); padding-bottom: 56px; }
+body :is(.section-top, .intro-grid) { margin-bottom: 0; }
+body .section-top + *, body .intro-grid + * { margin-top: 36px; }
+
+/* ---------- Bolder, easier-to-read text ---------- */
+body { -webkit-font-smoothing: antialiased; }
+body main p, body main li, body main summary, body main label { font-weight: 500; }
+body main p { color: #d4c9e2; }
+:is(h1, h2):not(#_) { font-weight: 700; }
+:is(h3, h4):not(#_) { font-weight: 650; }
+body :is(.intro-grid h2, .section-heading h2, .oversight-copy h2) > span { color: #c4b2e2; }
+body .header .nav { font-weight: 600; color: #ece4f6; font-size: 14px; }
+body .header :is(.book-demo-button, .sign-in-button) { font-weight: 650; }
+body .button { font-weight: 650; }
+body .eyebrow { font-weight: 700; }
+body .pitch-promises li { font-weight: 600; }
+body .pitch-one-liner { font-weight: 500; }
+body .faq-section summary { font-weight: 600; color: #f1eaf9; }
+body .pitch-module p, body .use-card p { color: #d0c4df; }
+body .demo-form label { font-weight: 600; }
+html body .site-footer .brand-parent { max-width: none; display: block; font-size: 12.5px; }
+
+/* Tighter joins between sections */
+body .guided-product-tour { padding-bottom: 24px; }
+body .guided-product-tour + .intro { padding-top: 48px; }
+body .intro { padding-bottom: 40px; }
+@media (min-width: 701px) {
+  body .faq-section { grid-template-rows: auto auto auto 1fr; align-items: start; }
+  body .faq-section .faq-list { grid-row: 1 / 5; }
+  body .faq-section h2 { margin-bottom: 0; }
+  body .faq-contact { margin-top: 24px; }
+}
+body .pitch-erp + .faq-section { padding-top: 40px; }
+body .closing { padding-top: 64px; padding-bottom: 64px; }
