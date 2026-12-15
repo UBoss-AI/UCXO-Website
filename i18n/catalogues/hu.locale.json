@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "Kérjen UCXO.ai™ demót, és hozza létre a munkafolyamatot a vállalkozásából."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "Minden feladat, jóváhagyás és rekord egy helyen"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "A jóváhagyások a megfelelő személyhez kerülnek"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "Űrlapok, rekordok és munkafolyamatok összekapcsolása"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "További kérdése van?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "Utolsó frissítés: {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "Amikor elküldi a bemutatóigénylő űrlapot, a UBOSS AI™ megkapja az Ön által megadott adatokat: nevét, munkahelyi e-mail-címét, cégét, beosztását, a cég méretét, az országot, az Ön által használt ERP-t, az érdeklődési területét, céljait, valamint a kívánt dátumot, időpontot és időzónát."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "Minden kérést a weboldalunk szerverén tárolunk, és e-mailben elküldünk értékesítési csapatunknak a sales@ubossai.com címre. Ezeket az adatokat kizárólag arra használjuk, hogy válaszoljunk, bemutatót egyeztessünk, és megbeszéljük az Ön által kért következő lépéseket."
     }
   }
 }

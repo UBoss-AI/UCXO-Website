@@ -1,0 +1,283 @@
+/*
+  December 2026 design refresh (see ucxo-review-2026-12-15).
+  Loaded after the base styles. Rules are prefixed with `body` so they win over the
+  component stylesheets that load later without needing !important.
+*/
+
+:root {
+  --gutter: max(5vw, calc((100vw - 1280px) / 2));
+  --header-h: 68px;
+  --section-space: 96px;
+
+  /* Palette: one primary purple, one light purple, white, two greys. */
+  --c-primary: #8b3dff;
+  --c-primary-hover: #9d5cff;
+  --c-accent: #c9a6ff;
+  --c-heading: #f7f3ff;
+  --c-body: #c4b9d3;
+  --c-muted: #a395b6;
+  --c-line: rgba(214, 194, 255, .12);
+  --c-card-border: rgba(214, 194, 255, .14);
+  --card-bg: linear-gradient(315deg, rgba(76, 44, 122, .42) 0%, rgba(30, 19, 46, .78) 55%, rgba(17, 11, 27, .9) 100%);
+}
+
+/* ---------- Background: darker at the top, lighter towards the bottom right ---------- */
+body { background: #07040d; color: var(--c-heading); }
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(115% 90% at 100% 100%, rgba(132, 78, 210, .34) 0%, rgba(84, 44, 140, .17) 30%, transparent 64%),
+    linear-gradient(180deg, #030106 0%, #07040d 40%, #110a1d 100%);
+}
+/* Sections let the page gradient show through instead of painting their own near-black. */
+body :is(.pitch-hero, .intro, .partner-strip, .how-section, .feature-section, .oversight-section, .use-section,
+  .pitch-modules, .pitch-erp, .faq-section, .footer, .guided-product-tour, .demo-page, .story-explanation) {
+  background: transparent; border-top: 0; border-bottom: 0;
+}
+body .closing { background: radial-gradient(ellipse at 50% 100%, rgba(111, 32, 170, .28), transparent 72%); border: 0; }
+body .footer { border-top: 1px solid var(--c-line); }
+
+/* Cards share the same bottom-right highlight. */
+body :is(.pitch-module, .journey-example, .oversight-demo, .use-card, .demo-form-panel, .faq-contact, .demo-contact-card) {
+  background: var(--card-bg);
+  border: 1px solid var(--c-card-border);
+}
+body .use-card { border-radius: 14px; padding: 22px; }
+
+/* ---------- Layout: one content width and one section rhythm ---------- */
+body .section-wrap { padding-left: var(--gutter); padding-right: var(--gutter); }
+body :is(.intro, .pitch-modules, .how-section, .oversight-section, .use-section, .pitch-erp, .faq-section, .closing, .guided-product-tour) {
+  padding-top: var(--section-space); padding-bottom: var(--section-space);
+}
+body .guided-product-tour { padding-left: var(--gutter); padding-right: var(--gutter); }
+html { scroll-padding-top: calc(var(--header-h) + 12px); }
+
+/* ---------- Header: shorter, sticky, full menu on laptop and desktop ---------- */
+body .header {
+  position: fixed; height: var(--header-h); padding: 0 var(--gutter); gap: 20px;
+  border-bottom: 1px solid transparent; transition: background .2s, border-color .2s, backdrop-filter .2s;
+}
+body .header.scrolled { background: rgba(7, 4, 13, .84); border-bottom-color: var(--c-line); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+body .header .brand { font-size: 21px; }
+body .header .brand-block { --brand-logo-width: 26px; }
+body .header .brand-parent { font-size: 11px; color: #cdb6e6; }
+body .header .nav { gap: clamp(14px, 1.6vw, 26px); font-size: 13.5px; color: #d2c7df; }
+body .header .nav a { white-space: nowrap; }
+body .header .nav-sign-in { display: none; }
+body .header :is(.book-demo-button, .sign-in-button) { padding: 9px 14px; gap: 10px; font-size: 13px; border-radius: 7px; min-height: 38px; }
+body .header .header-actions { gap: 10px; }
+body .language-selector > button { min-height: 38px; padding: 7px 10px; font-size: 12.5px; border-radius: 7px; }
+
+@media (min-width: 1024px) {
+  body .header:not(.compact) .nav { display: flex; position: static; flex-direction: row; padding: 0; background: none; border: 0; max-height: none; }
+  body .header:not(.compact) .mobile-menu, body .header:not(.compact) .nav .nav-app-qr { display: none; }
+  body .header.compact .nav.open { top: var(--header-h); max-height: calc(100dvh - var(--header-h)); background: #0d0817f7; backdrop-filter: blur(14px); padding-left: var(--gutter); padding-right: var(--gutter); }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  body .header .brand-parent { display: none; }
+  body .header .nav { gap: 14px; font-size: 13px; }
+  body .header :is(.book-demo-button, .sign-in-button) svg { display: none; }
+}
+@media (max-width: 1023px) {
+  body .header .nav.open { top: var(--header-h); max-height: calc(100dvh - var(--header-h)); background: #0d0817f7; backdrop-filter: blur(14px); }
+}
+@media (max-width: 700px) {
+  :root { --header-h: 62px; --section-space: 64px; }
+  body .header { padding: 0 5vw; gap: 10px; }
+  body .header .header-actions > .sign-in-button { display: none; }
+  body .header .nav.open .nav-sign-in { display: block; color: #e9dcff; }
+  body .header .brand-parent { font-size: 9.5px; }
+}
+
+/* ---------- Typography ---------- */
+button, input, select, textarea { font-family: inherit; }
+body textarea::placeholder { font-family: inherit; }
+:is(h1, h2):not(#_):not(.guided-product-tour *, .story-player *) { letter-spacing: -.035em; }
+:is(h3, h4):not(#_) { letter-spacing: -.01em; }
+body main p { font-size: 16px; line-height: 1.7; color: var(--c-body); }
+/* Muted second lines of headings: lighter and slightly purple for contrast. */
+body :is(.intro-grid h2, .section-heading h2, .oversight-copy h2) > span { color: #b9a8d6; }
+
+/* Eyebrow labels: readable size, gentler spacing, one style everywhere. */
+body .eyebrow, body .section-top > .eyebrow, body .hero-copy .eyebrow, body .approval-box .eyebrow,
+body .use-card .eyebrow, body .faq-section > .eyebrow, body .closing > .eyebrow, body .pitch-module .eyebrow {
+  font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--c-accent); font-weight: 600;
+}
+body .section-index { display: none; }
+
+/* ---------- Hero ---------- */
+body .pitch-hero {
+  min-height: 0; padding-top: calc(var(--header-h) + 72px); padding-bottom: 72px;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: clamp(32px, 4vw, 64px); align-items: center;
+  background: radial-gradient(ellipse at 78% 38%, rgba(90, 36, 140, .22), transparent 60%);
+}
+body .pitch-hero .eyebrow { margin: 0; }
+body .pitch-hero h1 { font-size: clamp(36px, 3.9vw, 58px); line-height: 1.06; margin: 16px 0 18px; }
+body .pitch-one-liner { font-size: clamp(17px, 1.6vw, 21px); color: #ddd0ec; margin: 0; }
+body .pitch-actions { margin-top: 28px; }
+body .pitch-promises { border: 0; margin-top: 30px; display: grid; gap: 10px; }
+body .pitch-promises li { padding: 0; border: 0; gap: 10px; font-size: 15px; color: #e4d9f1; }
+body .pitch-promises li + li { border: 0; }
+body .pitch-hero-visual { min-width: 0; }
+body .pitch-hero-frame {
+  border-radius: 14px; overflow: hidden; border: 1px solid rgba(214, 194, 255, .2);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, .55), 0 0 0 6px rgba(139, 61, 255, .06);
+  container-type: inline-size; transform: perspective(1600px) rotateY(-6deg); transform-origin: left center;
+}
+body .pitch-hero-frame .current-product-screen { position: relative; }
+body .pitch-hero-frame img { display: block; width: 100%; height: auto; }
+@media (max-width: 900px) {
+  body .pitch-hero { grid-template-columns: minmax(0, 1fr); padding-top: calc(var(--header-h) + 40px); }
+  body .pitch-hero-frame { transform: none; }
+}
+
+/* ---------- Partners: static row ---------- */
+body .partner-strip { padding-top: 40px; padding-bottom: 40px; text-align: center; }
+body .partner-strip h2 { font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--c-muted); font-weight: 600; margin: 0 0 22px; }
+body .partner-row { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; gap: clamp(40px, 10vw, 140px); flex-wrap: wrap; }
+body .partner-row li { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+body .partner-row img { height: 72px; width: auto; opacity: .92; }
+body .partner-row p { margin: 0; font-size: 14px; color: var(--c-muted); display: flex; flex-direction: column; gap: 2px; }
+body .partner-row strong { color: var(--c-heading); font-weight: 600; }
+
+/* ---------- Modules, use cases, industries ---------- */
+body .pitch-module p { font-size: 15px; }
+body .pitch-module .pitch-module-title { font-size: 14px; color: var(--c-accent); }
+body .use-flow span { font-size: 12.5px; color: #c7b5e0; }
+body .use-section .pitch-industries { padding: 56px 0 0; }
+body .use-section .pitch-industries h3 { font-size: clamp(22px, 2.2vw, 30px); margin: 0 0 20px; font-weight: 600; }
+body .pitch-industries .pitch-module h3 { font-size: 19px; }
+
+/* ---------- Oversight illustration ---------- */
+body .oversight-points span { font-size: 15px; }
+body .oversight-points strong { font-size: 16px; }
+body .oversight-demo :is(.demo-bar, .monitor span, .approval-box p, .approval-status, .evidence-row, .exception-row span) { font-size: 12.5px; }
+body .oversight-demo .approval-box .eyebrow { font-size: 11px; }
+
+/* ---------- How it works (home) ---------- */
+body .journey-tabs button, body .journey-tab { font-size: 13px; }
+
+/* ---------- FAQ ---------- */
+body .faq-section summary { font-size: 16px; }
+body .faq-contact { grid-column: 1; align-self: start; margin-top: 28px; padding: 22px; border-radius: 14px; display: flex; flex-direction: column; gap: 8px; max-width: 360px; }
+body .faq-contact p { margin: 0 0 4px; font-size: 17px; color: var(--c-heading); font-weight: 600; }
+body .faq-contact a { display: inline-flex; align-items: center; gap: 8px; color: var(--c-accent); font-size: 15px; }
+@media (max-width: 600px) { body .faq-contact { grid-row: auto; order: 3; margin-top: 24px; } }
+
+/* ---------- ERP / closing ---------- */
+body .pitch-erp .eyebrow { margin-bottom: 14px; }
+body .closing p { font-size: 17px; }
+body .closing-secondary { font-size: 14px; }
+
+/* ---------- Footer ---------- */
+body .footer { padding-top: 56px; padding-bottom: 32px; }
+body .footer-links { font-size: 14px; color: #c3b6d2; gap: 22px; flex-wrap: wrap; }
+body .footer-links a:hover, body .back-top:hover { color: #fff; }
+body .back-top { font-size: 14px; color: #c3b6d2; }
+body .footer-contact { font-size: 15px; }
+body .footer-app { display: inline-flex; align-items: center; gap: 12px; margin-inline-start: auto; text-decoration: none !important; font-size: 13px; color: #d5c8e4; max-width: 230px; line-height: 1.4; }
+body .footer-app img { width: 64px; height: 64px; padding: 4px; border-radius: 8px; background: #fff; flex-shrink: 0; }
+body .footer-bottom { font-size: 12.5px; color: #a091b2; gap: 8px 24px; flex-wrap: wrap; margin-top: 28px; }
+body .footer-bottom a { color: inherit; }
+@media (max-width: 600px) {
+  body .footer-links { font-size: 14px; }
+  body .footer-bottom { font-size: 12px; }
+  body .footer-app { margin-inline-start: 0; }
+}
+
+/* ---------- Book a Demo ---------- */
+body .demo-page { padding-top: calc(var(--header-h) + 56px); padding-left: var(--gutter); padding-right: var(--gutter); }
+body .demo-lead { font-size: 17px; }
+body .demo-expect-row h3 { font-size: 16px; }
+body .demo-expect-row p { font-size: 14px; }
+body .demo-journey > span { font-size: 11px; }
+body .demo-form label { font-size: 14px; }
+body .demo-form :is(input, select, textarea) { font-size: 15px; }
+body .demo-form-panel > p, body .demo-required, body .demo-data-note { font-size: 13px; }
+body .demo-form-top { font-size: 11px; }
+body .demo-submit { font-size: 15px; }
+body .demo-contact-card { margin-top: 36px; padding: 22px; border-radius: 14px; display: flex; flex-direction: column; gap: 8px; max-width: 420px; }
+body .demo-contact-card h2, body .demo-partners h2 { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--c-accent); margin: 0 0 4px; font-weight: 600; }
+body .demo-contact-card strong { font-size: 17px; color: var(--c-heading); }
+body .demo-contact-card a { display: inline-flex; align-items: center; gap: 9px; font-size: 15px; color: #e0d3ef; }
+body .demo-partners { margin-top: 32px; }
+body .demo-partners > div { display: flex; align-items: center; gap: 36px; margin-top: 12px; }
+body .demo-partners img { height: 64px; width: auto; }
+body .demo-partners img { background: #fff; padding: 6px; border-radius: 10px; }
+
+/* ---------- Privacy ---------- */
+body .privacy-page { padding-top: calc(var(--header-h) + 72px); }
+body .privacy-page h1 { font-size: clamp(40px, 5vw, 64px); }
+body .privacy-page h2 { font-size: 22px; margin-top: 2.2rem; }
+body .privacy-page p { font-size: 16px; margin: 0 0 1rem; max-width: 720px; }
+body .privacy-page .privacy-updated { font-size: 14px; color: var(--c-muted); margin: 0 0 1.6rem; }
+
+/* ---------- How it works page ---------- */
+body .story-explanation { padding-top: 80px; padding-bottom: 40px; }
+body .tour-translated-transcript summary { font-size: 15px; }
+
+/* ---------- Product tour controls (the product screen itself keeps its own scale) ---------- */
+body .guided-product-tour :is(.tour-topline > span, .tour-step-caption > span, .tour-sound-status, .tour-workspace-guide > p) { font-size: 12px; letter-spacing: .14em; }
+body .guided-product-tour .tour-kicker { font-size: 12px; letter-spacing: .12em; }
+body .guided-product-tour .tour-guide-number { font-size: 12px; }
+body .guided-product-tour .tour-guide-item span > span { font-size: 13.5px; }
+body .guided-product-tour .tour-module-buttons > button { font-size: 12.5px; padding: 8px 12px; }
+body .guided-product-tour .tour-demo-bar :is(span, small, button) { font-size: 12.5px; }
+body .guided-product-tour :is(.tour-time, .tour-audio-language) { font-size: 13px; }
+
+/* ---------- Home: principles row, workflow example, oversight illustration ---------- */
+body .principles span { font-size: 14.5px; }
+body .journey-tabs .step-circle { font-size: 12px; }
+body .journey-example :is(.example-row, .example-bottom) { font-size: 13px; }
+body .journey-example :is(.example-title, .example-title span, .example-bottom .avatar) { font-size: 11px; letter-spacing: .1em; }
+body .oversight-demo .monitor strong { font-size: 15px; }
+body .oversight-demo .exception-row strong { font-size: 13.5px; }
+body .footer .brand-parent { font-size: 12px; color: #cdb6e6; }
+
+/* ---------- How it works page: player controls ---------- */
+body .story-player .story-tabs button > span { font-size: 13px; }
+body .story-player .story-tabs button > small { font-size: 12px; }
+body .story-player :is(.story-time, .story-audio-language) { font-size: 13px; }
+body .story-player .story-preview-label { font-size: 12px; letter-spacing: .12em; }
+
+/* Demo page small labels */
+body .demo-journey > span, body .demo-form-top .demo-tag { font-size: 12px; }
+body .demo-expect-row > span { font-size: 12px; }
+body .demo-form label small { font-size: 12px; }
+
+/* ---------- Mobile floors (base responsive.css shrinks these a lot) ---------- */
+@media (max-width: 700px) {
+  html body :is(.oversight-copy, .journey-content > div, .section-top, .intro-grid, .faq-section, .closing) .eyebrow,
+  html body .oversight-section .oversight-copy > .eyebrow { font-size: 12px; letter-spacing: .12em; }
+  html body .text-action { font-size: 14px; }
+  html body .journey-example h4 { font-size: 15px; }
+  html body .closing .button.primary { font-size: 15px; }
+  html body .guided-product-tour .tour-guide-item strong { font-size: 13.5px; }
+  html body .guided-product-tour .tour-step-caption strong { font-size: 12px; }
+  html body main p { font-size: 15.5px; }
+}
+
+body .pitch-hero h1 { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 700px) {
+  html body :is(.intro-grid, .journey-content, main) .text-action { font-size: 14px; }
+  html body .demo-page .demo-journey > span { font-size: 11.5px; }
+}
+html[dir="rtl"] body .pitch-hero-frame { transform: perspective(1600px) rotateY(6deg); transform-origin: right center; }
+/* Small phones: the tagline would wrap to three lines and push the logo out of the bar; the footer still shows it. */
+@media (max-width: 480px) {
+  body .header .brand-parent { display: none; }
+  html body .header .header-actions > .book-demo-button { white-space: nowrap; padding: 8px 11px; max-width: none; }
+  body .header .book-demo-button svg { display: none; }
+}
+body .guided-product-tour .tour-module-buttons { flex-wrap: wrap; } body .guided-product-tour .tour-module-buttons > button { white-space: normal; max-width: 100%; text-align: start; }
+body .journey-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+body .footer-main > * { min-width: 0; }
+body .footer .brand-parent { overflow-wrap: anywhere; }
+@media (max-width: 700px) {
+  html body .journey-tabs { grid-template-columns: repeat(5, minmax(128px, 1fr)); overflow-x: auto; scrollbar-width: thin; }
+  html body .journey-tabs button { font-size: 13px; min-height: 0; padding: 12px 0; line-height: 1.4; }
+  html body .journey-tabs .step-circle { font-size: 12px; }
+  html body .footer-main { grid-template-columns: minmax(0, 1fr) auto; }
+}
+body :is(.intro-grid, .journey-content) .text-action { font-size: 14px; }
+@media (max-width: 380px) { html body .header .header-actions > .book-demo-button { white-space: normal; font-size: 12px; line-height: 1.15; max-width: 118px; text-align: center; } }

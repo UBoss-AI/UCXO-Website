@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "UCXO.ai™ 데모를 요청하고 귀하의 비즈니스에 워크플로우를 가져오세요."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "모든 작업, 승인, 기록을 한곳에서 확인"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "승인을 알맞은 담당자에게 전달"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "양식, 기록, 워크플로 연결"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "궁금한 점이 더 있으신가요?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "최종 업데이트: {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "데모 신청 양식을 보내면 UBOSS AI™는 입력하신 정보를 받습니다. 이름, 업무용 이메일, 회사, 직함, 회사 규모, 국가, 사용 중인 ERP, 관심 분야, 목표, 희망 날짜·시간·시간대입니다."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "각 요청은 웹사이트 서버에 저장되며 영업팀(sales@ubossai.com)에 이메일로 전송됩니다. 이 정보는 회신, 데모 일정 조율, 요청하신 다음 단계 논의에만 사용합니다."
     }
   }
 }

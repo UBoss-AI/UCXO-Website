@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "Be om en UCXO.ai™-demo og få en arbeidsflyt fra bedriften din."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "Se alle oppgaver, godkjenninger og poster på ett sted"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "Send godkjenninger til riktig person"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "Koble sammen skjemaer, poster og arbeidsflyter"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "Har du flere spørsmål?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "Sist oppdatert: {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "Når du sender demoskjemaet, mottar UBOSS AI™ opplysningene du fyller inn: navn, jobb-e-post, bedrift, stilling, bedriftens størrelse, land, ERP-systemet du bruker, hva du er interessert i, målene dine og ønsket dato, klokkeslett og tidssone."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "Vi lagrer hver forespørsel på serveren til nettstedet vårt og sender den på e-post til salgsteamet vårt på sales@ubossai.com. Vi bruker opplysningene bare til å svare deg, avtale en demo og diskutere de neste stegene du ber om."
     }
   }
 }

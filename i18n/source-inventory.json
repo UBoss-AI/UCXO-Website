@@ -1,6 +1,6 @@
 {
-  "sourceMessages": 1361,
-  "referencedMessages": 1297,
+  "sourceMessages": 1368,
+  "referencedMessages": 1216,
   "references": {
     "m_39eb16d16ce1f032": [
       {
@@ -19,8 +19,18 @@
         "kind": "jsx"
       },
       {
+        "file": "views/BookADemo.tsx",
+        "line": 26,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/Home.tsx",
+        "line": 16,
+        "kind": "jsx"
+      },
+      {
         "file": "views/Privacy.tsx",
-        "line": 18,
+        "line": 21,
         "kind": "jsx"
       }
     ],
@@ -429,7 +439,7 @@
       },
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
@@ -699,7 +709,7 @@
       },
       {
         "file": "views/Privacy.tsx",
-        "line": 11,
+        "line": 12,
         "kind": "jsx"
       }
     ],
@@ -742,23 +752,6 @@
       {
         "file": "components/Footer.tsx",
         "line": 15,
-        "kind": "literal"
-      }
-    ],
-    "m_452c0b53308475a4": [
-      {
-        "file": "components/Footer.tsx",
-        "line": 27,
-        "kind": "jsx"
-      },
-      {
-        "file": "components/PitchSections.tsx",
-        "line": 23,
-        "kind": "jsx"
-      },
-      {
-        "file": "views/HowItWorks.tsx",
-        "line": 11,
         "kind": "literal"
       }
     ],
@@ -848,6 +841,11 @@
         "kind": "jsx"
       },
       {
+        "file": "views/BookADemo.tsx",
+        "line": 25,
+        "kind": "jsx"
+      },
+      {
         "file": "i18n/translate.ts",
         "line": 8,
         "kind": "literal"
@@ -860,31 +858,36 @@
         "kind": "literal"
       }
     ],
-    "m_831e8842ff93caac": [
+    "m_778c3a8a0cba76ee": [
       {
         "file": "components/Footer.tsx",
-        "line": 46,
+        "line": 45,
+        "kind": "jsx"
+      },
+      {
+        "file": "components/Header.tsx",
+        "line": 47,
         "kind": "jsx"
       }
     ],
-    "m_bb5696bc424a7174": [
+    "m_831e8842ff93caac": [
       {
         "file": "components/Footer.tsx",
-        "line": 47,
+        "line": 50,
         "kind": "jsx"
       }
     ],
     "m_09ee8443e43019ef": [
       {
         "file": "components/Footer.tsx",
-        "line": 48,
+        "line": 51,
         "kind": "literal"
       }
     ],
     "m_3ba075504c2bbe3d": [
       {
         "file": "components/Footer.tsx",
-        "line": 48,
+        "line": 51,
         "kind": "jsx"
       }
     ],
@@ -905,74 +908,62 @@
     "m_207ecf873e0d545e": [
       {
         "file": "components/Header.tsx",
-        "line": 36,
+        "line": 42,
         "kind": "literal"
       }
     ],
     "m_eb355944b92d1058": [
       {
         "file": "components/Header.tsx",
-        "line": 36,
+        "line": 42,
         "kind": "literal"
       }
     ],
-    "m_778c3a8a0cba76ee": [
+    "m_bfd402b2f6f38125": [
       {
         "file": "components/Header.tsx",
-        "line": 40,
+        "line": 44,
         "kind": "jsx"
       },
       {
         "file": "components/Header.tsx",
-        "line": 47,
+        "line": 53,
         "kind": "jsx"
       }
     ],
     "m_beae4de3a674ea95": [
       {
         "file": "components/Header.tsx",
-        "line": 50,
+        "line": 52,
         "kind": "jsx"
       },
       {
         "file": "components/PitchSections.tsx",
-        "line": 27,
-        "kind": "jsx"
-      },
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 19,
+        "line": 28,
         "kind": "jsx"
       },
       {
         "file": "views/Home.tsx",
-        "line": 19,
+        "line": 17,
         "kind": "jsx"
       },
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
-        "kind": "jsx"
-      }
-    ],
-    "m_bfd402b2f6f38125": [
-      {
-        "file": "components/Header.tsx",
-        "line": 51,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_6ccd5c7856042d36": [
       {
         "file": "components/Header.tsx",
-        "line": 52,
+        "line": 54,
         "kind": "literal"
       }
     ],
     "m_b40b3713b43dc702": [
       {
         "file": "components/Header.tsx",
-        "line": 52,
+        "line": 54,
         "kind": "literal"
       }
     ],
@@ -1293,7 +1284,7 @@
       },
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
@@ -1401,11 +1392,6 @@
       {
         "file": "components/Journey.tsx",
         "line": 5,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 10,
         "kind": "literal"
       },
       {
@@ -1654,7 +1640,7 @@
       },
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
@@ -1673,7 +1659,7 @@
       },
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       },
       {
@@ -2132,87 +2118,78 @@
     "m_ba79363a52e5343a": [
       {
         "file": "components/Partners.tsx",
-        "line": 10,
+        "line": 8,
+        "kind": "literal"
+      },
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 29,
         "kind": "literal"
       }
     ],
     "m_118fc93037ad876c": [
       {
         "file": "components/Partners.tsx",
-        "line": 10,
+        "line": 8,
         "kind": "literal"
       }
     ],
     "m_605a7c90bec2a281": [
       {
         "file": "components/Partners.tsx",
-        "line": 11,
+        "line": 9,
+        "kind": "literal"
+      },
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 29,
         "kind": "literal"
       }
     ],
     "m_7e9dc538a6483ac6": [
       {
         "file": "components/Partners.tsx",
-        "line": 30,
+        "line": 20,
         "kind": "jsx"
-      }
-    ],
-    "m_ec37f51e80d75344": [
-      {
-        "file": "components/Partners.tsx",
-        "line": 30,
-        "kind": "literal"
       },
       {
-        "file": "components/Partners.tsx",
-        "line": 30,
-        "kind": "literal"
-      }
-    ],
-    "m_27a03d5704af4607": [
-      {
-        "file": "components/Partners.tsx",
-        "line": 30,
-        "kind": "literal"
-      },
-      {
-        "file": "components/Partners.tsx",
-        "line": 30,
-        "kind": "literal"
+        "file": "views/BookADemo.tsx",
+        "line": 29,
+        "kind": "jsx"
       }
     ],
     "m_1691b24968755415": [
       {
         "file": "components/Partners.tsx",
-        "line": 35,
+        "line": 21,
         "kind": "literal"
       }
     ],
     "m_689a870091140ecf": [
       {
         "file": "components/Partners.tsx",
-        "line": 37,
+        "line": 25,
         "kind": "jsx"
       }
     ],
     "m_55a2c81987d15318": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_4464f9e5aa1e0ac2": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 8,
+        "line": 9,
         "kind": "literal"
       }
     ],
     "m_14963a6ad9813a40": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 9,
+        "line": 10,
         "kind": "literal"
       },
       {
@@ -2581,54 +2558,49 @@
     "m_504f883a1692a0d4": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 9,
+        "line": 10,
         "kind": "literal"
       }
     ],
     "m_d424e4e08c7ba8c3": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 9,
+        "line": 10,
         "kind": "literal"
       }
     ],
     "m_481743066eda7cd2": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "literal"
       }
     ],
     "m_1ec319689fa9d55d": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 10,
+        "line": 11,
         "kind": "literal"
       }
     ],
     "m_a3206c30cb7d9027": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 11,
+        "line": 12,
         "kind": "literal"
       }
     ],
     "m_2e1043dfea41a3d0": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 11,
+        "line": 12,
         "kind": "literal"
       }
     ],
     "m_6d0352aed1e0b4f4": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 12,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 76,
+        "line": 13,
         "kind": "literal"
       },
       {
@@ -3019,26 +2991,21 @@
     "m_298e1a802d8cbc13": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 12,
+        "line": 13,
         "kind": "literal"
       }
     ],
     "m_1cfb732c4281a303": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 12,
+        "line": 13,
         "kind": "literal"
       }
     ],
     "m_31b7ba902224a899": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 13,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 70,
+        "line": 14,
         "kind": "literal"
       },
       {
@@ -3429,26 +3396,21 @@
     "m_bfdc78bbdd8e3997": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 13,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_e971b7215f5b9c3c": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 13,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_dd1f5b743ea84e39": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 14,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 50,
+        "line": 15,
         "kind": "literal"
       },
       {
@@ -3750,72 +3712,84 @@
     "m_dfa1060efd77c9f2": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 14,
+        "line": 15,
         "kind": "literal"
       }
     ],
     "m_9d7a8476a0167a4a": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 14,
+        "line": 15,
         "kind": "literal"
       },
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_5f78edbd9038883b": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 15,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_4d8c1bb214c4a3e6": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 15,
+        "line": 16,
+        "kind": "literal"
+      }
+    ],
+    "m_452c0b53308475a4": [
+      {
+        "file": "components/PitchSections.tsx",
+        "line": 24,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/HowItWorks.tsx",
+        "line": 10,
         "kind": "literal"
       }
     ],
     "m_dddb1cf004d6a203": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 24,
+        "line": 25,
         "kind": "jsx"
       }
     ],
     "m_bce232502c498c43": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 25,
+        "line": 26,
         "kind": "jsx"
       }
     ],
     "m_7d34b26b6427bdae": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 28,
+        "line": 29,
         "kind": "jsx"
       }
     ],
-    "m_2d548f31dfd557ad": [
+    "m_670202b55cc49a42": [
       {
         "file": "components/PitchSections.tsx",
         "line": 32,
         "kind": "jsx"
       }
     ],
-    "m_6f52f425453aa3c9": [
+    "m_12c4c0b064e35458": [
       {
         "file": "components/PitchSections.tsx",
         "line": 33,
         "kind": "jsx"
       }
     ],
-    "m_7a978b605e4e186e": [
+    "m_2105c14a09262784": [
       {
         "file": "components/PitchSections.tsx",
         "line": 34,
@@ -3825,121 +3799,161 @@
     "m_d59921d83a6eba97": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 44,
+        "line": 48,
         "kind": "jsx"
       }
     ],
     "m_8c8d734786818909": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 53,
+        "line": 57,
         "kind": "jsx"
       }
     ],
     "m_70e435b936266168": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 62,
+        "line": 66,
         "kind": "jsx"
       }
     ],
     "m_7a57416d74a94cfc": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 64,
+        "line": 68,
         "kind": "jsx"
       }
     ],
     "m_5bbd0dee3e3eaaa1": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 64,
+        "line": 68,
         "kind": "jsx"
       }
     ],
     "m_e5a1a519a1a74c75": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 64,
+        "line": 68,
         "kind": "jsx"
       }
     ],
     "m_c6838ed989fd7d93": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 65,
+        "line": 69,
         "kind": "jsx"
       }
     ],
     "m_c9f388a0b41a0bda": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 65,
+        "line": 69,
         "kind": "jsx"
       }
     ],
     "m_52aebf9ca2e34f2a": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 65,
+        "line": 69,
         "kind": "jsx"
       }
     ],
     "m_bf4ddd2b64d21649": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 66,
+        "line": 70,
         "kind": "jsx"
       }
     ],
     "m_ba50b672bff5b994": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 66,
+        "line": 70,
         "kind": "jsx"
       }
     ],
     "m_c42bab28e1aa2195": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 66,
+        "line": 70,
         "kind": "jsx"
       }
     ],
     "m_85452b271332d73a": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 76,
+        "line": 80,
         "kind": "jsx"
       }
     ],
     "m_65f73443f3a18be0": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 76,
+        "line": 80,
         "kind": "jsx"
       }
     ],
     "m_48361ec72490876c": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 78,
+        "line": 82,
         "kind": "jsx"
       }
     ],
     "m_66a18f4d2672008d": [
       {
         "file": "components/PitchSections.tsx",
-        "line": 79,
+        "line": 83,
         "kind": "jsx"
       }
     ],
-    "m_656ac14f6bb30e0b": [
+    "m_f5c10782eca24f1e": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 11,
+        "file": "components/product-tour-data.ts",
+        "line": 5,
         "kind": "literal"
       },
+      {
+        "file": "components/ProductTour.tsx",
+        "line": 60,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_3d08d45bad10c594": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 6,
+        "kind": "literal"
+      }
+    ],
+    "m_e2093a8bacd9139d": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 7,
+        "kind": "literal"
+      }
+    ],
+    "m_b6ae66a92d9da6f5": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 8,
+        "kind": "literal"
+      }
+    ],
+    "m_32ddc5d11404fb73": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 9,
+        "kind": "literal"
+      }
+    ],
+    "m_656ac14f6bb30e0b": [
       {
         "file": "components/product-tour-data.ts",
         "line": 15,
@@ -4327,22 +4341,12 @@
     ],
     "m_2f95172af26f10ee": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 12,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 16,
         "kind": "literal"
       }
     ],
     "m_5fe47fa89d9e13f5": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 13,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 17,
@@ -4351,60 +4355,40 @@
     ],
     "m_9dec43995d706e0d": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 14,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 18,
         "kind": "literal"
       }
     ],
-    "m_46ba244c8ee97cf3": [
+    "m_81e624a963d788fe": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 15,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-preview-data.ts",
+        "file": "components/product-tour-data.ts",
         "line": 23,
         "kind": "literal"
       }
     ],
-    "m_6124888100ce0d00": [
+    "m_f7d9663cb8f2bdfd": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 16,
+        "file": "components/product-tour-data.ts",
+        "line": 24,
         "kind": "literal"
       }
     ],
-    "m_44180f0ec415c073": [
+    "m_42ec4db5365d77bc": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 17,
+        "file": "components/product-tour-data.ts",
+        "line": 35,
         "kind": "literal"
       }
     ],
-    "m_d94118f9eba27e96": [
+    "m_9872f53816742190": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 25,
+        "file": "components/product-tour-data.ts",
+        "line": 36,
         "kind": "literal"
       }
     ],
     "m_8d2e5e4eaf0c04c0": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 31,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 32,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 48,
@@ -4620,22 +4604,12 @@
     ],
     "m_40e6248e759886c8": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 33,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 50,
         "kind": "literal"
       }
     ],
     "m_55c17fac21eb9e1b": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 34,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 51,
@@ -4644,11 +4618,6 @@
     ],
     "m_ccc5765c6fcd6794": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 35,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 52,
         "kind": "literal"
@@ -4656,55 +4625,47 @@
     ],
     "m_a677d3221eb28dbb": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 36,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 44,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 57,
         "kind": "literal"
       }
     ],
-    "m_0443e0853b185a17": [
+    "m_39059103cf7000a6": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 37,
+        "file": "components/product-tour-data.ts",
+        "line": 58,
         "kind": "literal"
       }
     ],
-    "m_7ca79b0ec690038f": [
+    "m_074dcaa123a8e257": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 38,
+        "file": "components/product-tour-data.ts",
+        "line": 69,
         "kind": "literal"
       }
     ],
-    "m_3c861e825679bce2": [
+    "m_70b412400b68a6d5": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 46,
+        "file": "components/product-tour-data.ts",
+        "line": 70,
         "kind": "literal"
       }
     ],
-    "m_08282d27da52e0bb": [
+    "m_bde99ff5b3adfa7c": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 52,
+        "file": "components/product-tour-data.ts",
+        "line": 81,
+        "kind": "literal"
+      }
+    ],
+    "m_b32cdbd45dc486a6": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 82,
         "kind": "literal"
       }
     ],
     "m_c3cc7e543b5f1855": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 60,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 100,
@@ -4713,11 +4674,6 @@
     ],
     "m_1a3d0aebe1650c9e": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 61,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 101,
         "kind": "literal"
@@ -4725,84 +4681,54 @@
     ],
     "m_227e64593ea97e75": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 62,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 102,
         "kind": "literal"
       }
     ],
-    "m_c04e26e440ed819e": [
+    "m_94d9d69d348eb6e2": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 63,
+        "file": "components/product-tour-data.ts",
+        "line": 107,
+        "kind": "literal"
+      }
+    ],
+    "m_5ece80caa5e77ead": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 108,
+        "kind": "literal"
+      }
+    ],
+    "m_df4686c629893109": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 119,
+        "kind": "literal"
+      }
+    ],
+    "m_6797631793598e5e": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 120,
         "kind": "literal"
       }
     ],
     "m_440104f0c2887840": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 64,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 135,
         "kind": "literal"
       }
     ],
-    "m_ebfe084ff4facb4b": [
+    "m_bf3c2e10ab02f971": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 72,
-        "kind": "literal"
-      }
-    ],
-    "m_8b7db2b80251dbb4": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 78,
-        "kind": "literal"
-      }
-    ],
-    "m_87a85940e0721d7f": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 82,
-        "kind": "literal"
-      },
-      {
-        "file": "components/scene-data.ts",
-        "line": 470,
-        "kind": "literal"
-      },
-      {
-        "file": "views/Home.tsx",
-        "line": 15,
-        "kind": "jsx"
-      },
-      {
-        "file": "i18n/translate.ts",
-        "line": 8,
-        "kind": "literal"
-      }
-    ],
-    "m_934f8ea8c828f31c": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 84,
+        "file": "components/product-tour-data.ts",
+        "line": 136,
         "kind": "literal"
       }
     ],
     "m_aac7e68159cc4cda": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 92,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 154,
@@ -4811,11 +4737,6 @@
     ],
     "m_a2fcfc178f4083a3": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 93,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 155,
         "kind": "literal"
@@ -4823,43 +4744,589 @@
     ],
     "m_9548e5e690cba730": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 94,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 156,
         "kind": "literal"
       }
     ],
-    "m_dea2a98983c002d3": [
+    "m_9bd1187533b74a11": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 95,
+        "file": "components/product-tour-data.ts",
+        "line": 161,
+        "kind": "literal"
+      },
+      {
+        "file": "components/scene-data.ts",
+        "line": 23,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "delegation-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 45.040946314831665,
+          "w": 11.5625,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "engine-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 45.040946314831665,
+          "w": 11.5625,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "forms-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 45.040946314831665,
+          "w": 11.5625,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "hr-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 45.040946314831665,
+          "w": 11.5625,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "machine-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 45.040946314831665,
+          "w": 11.5625,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "mission-objectives",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 39.25,
+          "y": 3.821656050955414,
+          "w": 11.9375,
+          "h": 2.4567788898999092
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "mission-objectives",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 34.5,
+          "y": 17.197452229299362,
+          "w": 24.125,
+          "h": 4.094631483166515
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uapprove",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 75.61419472247498,
+          "w": 11.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udashview",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 75.61419472247498,
+          "w": 11.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udo",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 75.61419472247498,
+          "w": 11.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uengine",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 75.61419472247498,
+          "w": 11.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uforms",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 75.61419472247498,
+          "w": 11.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "urecords",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 75.61419472247498,
+          "w": 11.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "utraining",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 75.61419472247498,
+          "w": 11.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uusers",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 44.8589626933576,
+          "w": 11.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 34.329,
+          "y": 31.206,
+          "w": 14.199,
+          "h": 2.021
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udo",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uapprove",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uforms",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "urecords",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uengine",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "utraining",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 68.111,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "mission-objectives",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 35.498,
+          "y": 2.601,
+          "w": 12.557,
+          "h": 2.378
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "mission-objectives",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 9.469,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "work-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "engine-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "hr-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "machine-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "forms-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 69.449,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "delegation-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 63.652,
+          "w": 8.908,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uusers",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 59.193,
+          "w": 8.908,
+          "h": 1.858
+        }
+      }
+    ],
+    "m_ddcfa4f9c2a6995d": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 162,
         "kind": "literal"
       }
     ],
-    "m_21fb2660414c1f4f": [
+    "m_9c42f4036f611661": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 96,
+        "file": "components/product-tour-data.ts",
+        "line": 173,
         "kind": "literal"
+      },
+      {
+        "file": "components/scene-data.ts",
+        "line": 107,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "delegation-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 50.40946314831665,
+          "w": 7.5625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "engine-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 50.40946314831665,
+          "w": 7.5625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "forms-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 50.40946314831665,
+          "w": 7.5625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "hr-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 50.40946314831665,
+          "w": 7.5625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "machine-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 50.40946314831665,
+          "w": 7.5625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "mission-objectives",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 50.40946314831665,
+          "w": 7.5625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uapprove",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 81.16469517743403,
+          "w": 7.625,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udashview",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 81.16469517743403,
+          "w": 7.625,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udo",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 81.16469517743403,
+          "w": 7.625,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uengine",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 81.16469517743403,
+          "w": 7.625,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uforms",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 81.16469517743403,
+          "w": 7.625,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "urecords",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 81.16469517743403,
+          "w": 7.625,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "utraining",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 81.16469517743403,
+          "w": 7.625,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uusers",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 50.40946314831665,
+          "w": 7.5625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "work-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 34.5,
+          "y": 17.10646041856233,
+          "w": 16.0625,
+          "h": 3.821656050955414
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "work-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 50.40946314831665,
+          "w": 8.1875,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "work-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 35.498,
+          "y": 2.601,
+          "w": 8.29,
+          "h": 2.378
+        }
       }
     ],
-    "m_db2c366366b50754": [
+    "m_2dbfb98897c60187": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 97,
+        "file": "components/product-tour-data.ts",
+        "line": 174,
         "kind": "literal"
       }
     ],
     "m_a799cc3e6f0578ef": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 103,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 185,
@@ -4868,11 +5335,6 @@
       {
         "file": "components/scene-data.ts",
         "line": 57,
-        "kind": "literal"
-      },
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
         "kind": "literal"
       },
       {
@@ -5255,606 +5717,14 @@
         }
       }
     ],
-    "m_9717101ae62ef63d": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 105,
-        "kind": "literal"
-      }
-    ],
-    "m_9bd1187533b74a11": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 109,
-        "kind": "literal"
-      },
+    "m_22f782c1fb4bee67": [
       {
         "file": "components/product-tour-data.ts",
-        "line": 161,
-        "kind": "literal"
-      },
-      {
-        "file": "components/scene-data.ts",
-        "line": 23,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "delegation-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 45.040946314831665,
-          "w": 11.5625,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "engine-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 45.040946314831665,
-          "w": 11.5625,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "forms-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 45.040946314831665,
-          "w": 11.5625,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "hr-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 45.040946314831665,
-          "w": 11.5625,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "machine-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 45.040946314831665,
-          "w": 11.5625,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "mission-objectives",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 39.25,
-          "y": 3.821656050955414,
-          "w": 11.9375,
-          "h": 2.4567788898999092
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "mission-objectives",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 34.5,
-          "y": 17.197452229299362,
-          "w": 24.125,
-          "h": 4.094631483166515
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uapprove",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 75.61419472247498,
-          "w": 11.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udashview",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 75.61419472247498,
-          "w": 11.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udo",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 75.61419472247498,
-          "w": 11.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uengine",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 75.61419472247498,
-          "w": 11.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uforms",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 75.61419472247498,
-          "w": 11.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "urecords",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 75.61419472247498,
-          "w": 11.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "utraining",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 75.61419472247498,
-          "w": 11.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uusers",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 44.8589626933576,
-          "w": 11.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 34.329,
-          "y": 31.206,
-          "w": 14.199,
-          "h": 2.021
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udo",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uapprove",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uforms",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "urecords",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uengine",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "utraining",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 68.111,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "mission-objectives",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 35.498,
-          "y": 2.601,
-          "w": 12.557,
-          "h": 2.378
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "mission-objectives",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 9.469,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "work-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "engine-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "hr-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "machine-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "forms-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 69.449,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 63.652,
-          "w": 8.908,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uusers",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 59.193,
-          "w": 8.908,
-          "h": 1.858
-        }
-      }
-    ],
-    "m_53a4ef0eeef79fec": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 111,
-        "kind": "literal"
-      }
-    ],
-    "m_9c42f4036f611661": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 115,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 173,
-        "kind": "literal"
-      },
-      {
-        "file": "components/scene-data.ts",
-        "line": 107,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "delegation-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 50.40946314831665,
-          "w": 7.5625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "engine-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 50.40946314831665,
-          "w": 7.5625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "forms-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 50.40946314831665,
-          "w": 7.5625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "hr-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 50.40946314831665,
-          "w": 7.5625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "machine-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 50.40946314831665,
-          "w": 7.5625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "mission-objectives",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 50.40946314831665,
-          "w": 7.5625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uapprove",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 81.16469517743403,
-          "w": 7.625,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udashview",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 81.16469517743403,
-          "w": 7.625,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udo",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 81.16469517743403,
-          "w": 7.625,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uengine",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 81.16469517743403,
-          "w": 7.625,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uforms",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 81.16469517743403,
-          "w": 7.625,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "urecords",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 81.16469517743403,
-          "w": 7.625,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "utraining",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 81.16469517743403,
-          "w": 7.625,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uusers",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 50.40946314831665,
-          "w": 7.5625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "work-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 34.5,
-          "y": 17.10646041856233,
-          "w": 16.0625,
-          "h": 3.821656050955414
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "work-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 50.40946314831665,
-          "w": 8.1875,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "work-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 35.498,
-          "y": 2.601,
-          "w": 8.29,
-          "h": 2.378
-        }
-      }
-    ],
-    "m_dbeabc9bb622c2d8": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 117,
+        "line": 186,
         "kind": "literal"
       }
     ],
     "m_f256861866e868ac": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 121,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 201,
@@ -6152,19 +6022,14 @@
         }
       }
     ],
-    "m_30131b34eab5255d": [
+    "m_0b49698a58558f6c": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 123,
+        "file": "components/product-tour-data.ts",
+        "line": 202,
         "kind": "literal"
       }
     ],
     "m_df180658f1995036": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 127,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 217,
@@ -6457,19 +6322,14 @@
         }
       }
     ],
-    "m_6e4e465a06c18bd7": [
+    "m_90a6597976c747d6": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 129,
+        "file": "components/product-tour-data.ts",
+        "line": 218,
         "kind": "literal"
       }
     ],
     "m_afd6bb7a283b669a": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 133,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 233,
@@ -6751,127 +6611,42 @@
         }
       }
     ],
-    "m_638de4c76def9a1c": [
+    "m_fd5dc6d6e52fcaca": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 135,
+        "file": "components/product-tour-data.ts",
+        "line": 234,
         "kind": "literal"
       }
     ],
-    "m_045382574bccc67c": [
+    "m_32835194901ca410": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 139,
+        "file": "components/product-tour-data.ts",
+        "line": 249,
+        "kind": "literal"
+      }
+    ],
+    "m_c81c4c362358a4ca": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 250,
+        "kind": "literal"
+      }
+    ],
+    "m_a6d910ba93b7f894": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 265,
         "kind": "literal"
       },
       {
-        "file": "i18n/artwork-text.json",
-        "scene": "delegation-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 34.5625,
-          "y": 17.197452229299362,
-          "w": 21.375,
-          "h": 4.185623293903549
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "delegation-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 78.343949044586,
-          "w": 10.8125,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "engine-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 78.43494085532302,
-          "w": 10.125,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "forms-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 78.343949044586,
-          "w": 10.1875,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "hr-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 78.43494085532302,
-          "w": 10.125,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "machine-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 78.43494085532302,
-          "w": 10.0625,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "mission-objectives",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 78.43494085532302,
-          "w": 10.0625,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uusers",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 78.43494085532302,
-          "w": 10.125,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "work-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 78.43494085532302,
-          "w": 10.1875,
-          "h": 2.3657870791628755
-        }
-      },
-      {
         "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
+        "scene": "delegation-master",
         "kind": "staging-capture-label",
         "box": {
-          "x": 76.795,
-          "y": 79.887,
-          "w": 14.2,
-          "h": 2.021
+          "x": 39.506,
+          "y": 2.861,
+          "w": 7.981,
+          "h": 1.784
         }
       },
       {
@@ -6879,48 +6654,43 @@
         "scene": "delegation-master",
         "kind": "staging-capture-label",
         "box": {
-          "x": 9.699,
-          "y": 90.408,
-          "w": 8.313,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 32.637,
+          "x": 41.063,
           "y": 9.662,
-          "w": 7.163,
+          "w": 4.245,
           "h": 1.709
         }
       },
       {
         "file": "components/current-tour-artwork.json",
-        "scene": "uusers",
+        "scene": "delegation-master",
         "kind": "staging-capture-label",
         "box": {
-          "x": 9.699,
-          "y": 85.949,
-          "w": 7.786,
-          "h": 1.858
+          "x": 27.718,
+          "y": 11.957,
+          "w": 9.959,
+          "h": 4.013
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "delegation-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 28.79,
+          "y": 19.656,
+          "w": 6.169,
+          "h": 2.081
         }
       }
     ],
-    "m_6cafd7f216676bdf": [
+    "m_5cfac222c669e808": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 141,
+        "file": "components/product-tour-data.ts",
+        "line": 266,
         "kind": "literal"
       }
     ],
     "m_aa9ea8cf0921e0e8": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 145,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 277,
@@ -7070,412 +6840,14 @@
         }
       }
     ],
-    "m_0514559c94e1d713": [
+    "m_7cb7b1bd290b75be": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 147,
-        "kind": "literal"
-      }
-    ],
-    "m_d6d78555ca4a6f0d": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 151,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/translate.ts",
-        "line": 8,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "delegation-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 32.84804367606915,
-          "w": 5.5625,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "engine-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 32.84804367606915,
-          "w": 5.5625,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "forms-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 32.84804367606915,
-          "w": 5.5625,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "hr-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 32.84804367606915,
-          "w": 5.5625,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "machine-master",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 32.84804367606915,
-          "w": 5.5625,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "mission-objectives",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 32.84804367606915,
-          "w": 5.5625,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uapprove",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 63.69426751592356,
-          "w": 5.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udashview",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 63.69426751592356,
-          "w": 5.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "udo",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 63.69426751592356,
-          "w": 5.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uengine",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 63.69426751592356,
-          "w": 5.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uforms",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 63.69426751592356,
-          "w": 5.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "urecords",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 63.69426751592356,
-          "w": 5.625,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "utraining",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 39.1875,
-          "y": 3.7306642402183803,
-          "w": 5.875,
-          "h": 2.547770700636943
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "utraining",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 34.5,
-          "y": 17.10646041856233,
-          "w": 11.1875,
-          "h": 4.367606915377617
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "utraining",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 63.69426751592356,
-          "w": 6,
-          "h": 2.6387625113739763
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "uusers",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 32.84804367606915,
-          "w": 5.5625,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "work-planner",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 32.84804367606915,
-          "w": 5.5625,
-          "h": 2.820746132848044
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udashview",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 76.795,
-          "y": 70.243,
-          "w": 14.2,
-          "h": 2.021
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "udo",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uapprove",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uforms",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "urecords",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uengine",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "utraining",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 35.498,
-          "y": 2.601,
-          "w": 5.984,
-          "h": 2.378
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "utraining",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 90.408,
-          "w": 4.372,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "mission-objectives",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "work-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "engine-planner",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "hr-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "machine-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "forms-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 91.746,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 85.949,
-          "w": 4.006,
-          "h": 1.858
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "uusers",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 9.699,
-          "y": 81.489,
-          "w": 4.006,
-          "h": 1.858
-        }
-      }
-    ],
-    "m_7452b9344a2ac841": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 153,
+        "file": "components/product-tour-data.ts",
+        "line": 278,
         "kind": "literal"
       }
     ],
     "m_cc5b245b962ee734": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 159,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 290,
@@ -8000,22 +7372,12 @@
     ],
     "m_a15eabe53dc8f568": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 160,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 291,
         "kind": "literal"
       }
     ],
     "m_703135d4f195cbc4": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 161,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 292,
@@ -8024,159 +7386,33 @@
     ],
     "m_9b4a365bc9b4ef46": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 162,
-        "kind": "literal"
-      },
-      {
         "file": "components/product-tour-data.ts",
         "line": 293,
         "kind": "literal"
       }
     ],
-    "m_c1a8ae695b8d8a35": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 163,
-        "kind": "literal"
-      }
-    ],
-    "m_6ac0204625e62f02": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 164,
-        "kind": "literal"
-      }
-    ],
-    "m_c17f4562a1f7a818": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 165,
-        "kind": "literal"
-      },
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 178,
-        "kind": "literal"
-      },
+    "m_df47342c9168e615": [
       {
         "file": "components/product-tour-data.ts",
-        "line": 343,
+        "line": 294,
         "kind": "literal"
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "calls",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 47.13375796178344,
-          "w": 8.3125,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "inbox",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.75,
-          "y": 47.13375796178344,
-          "w": 8.3125,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "people-directory",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 47.13375796178344,
-          "w": 8.25,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "team-channels",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 34.4375,
-          "y": 17.197452229299362,
-          "w": 16.9375,
-          "h": 3.7306642402183803
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "team-channels",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.9375,
-          "y": 47.13375796178344,
-          "w": 8.625,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "upingme-dashboard",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 47.13375796178344,
-          "w": 8.1875,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "upingme-udo",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 47.04276615104641,
-          "w": 8.25,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "work-conversations",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.875,
-          "y": 47.13375796178344,
-          "w": 8.1875,
-          "h": 2.3657870791628755
-        }
-      },
-      {
-        "file": "i18n/artwork-text.json",
-        "scene": "workspace-settings",
-        "kind": "screenshot-text",
-        "box": {
-          "x": 11.8125,
-          "y": 47.13375796178344,
-          "w": 8.25,
-          "h": 2.3657870791628755
-        }
       }
     ],
-    "m_3f7fdddbd253fbfc": [
+    "m_63d8ffbc8ed0aef7": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 166,
+        "file": "components/product-tour-data.ts",
+        "line": 299,
+        "kind": "literal"
+      }
+    ],
+    "m_d490fd6fcb8b2524": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 300,
         "kind": "literal"
       }
     ],
     "m_94835ea2fcf775cd": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 172,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 311,
@@ -8304,26 +7540,141 @@
         }
       }
     ],
-    "m_1a0db8aabb435781": [
+    "m_eab1443955952c78": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 174,
+        "file": "components/product-tour-data.ts",
+        "line": 312,
         "kind": "literal"
       }
     ],
-    "m_83c24e5d3e455965": [
+    "m_a99a8edd0f2ce1f6": [
       {
-        "file": "components/product-preview-data.ts",
-        "line": 180,
+        "file": "components/product-tour-data.ts",
+        "line": 327,
+        "kind": "literal"
+      }
+    ],
+    "m_d36dc680c501fc22": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 328,
+        "kind": "literal"
+      }
+    ],
+    "m_c17f4562a1f7a818": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 343,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "calls",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 47.13375796178344,
+          "w": 8.3125,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "inbox",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 47.13375796178344,
+          "w": 8.3125,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "people-directory",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 47.13375796178344,
+          "w": 8.25,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "team-channels",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 34.4375,
+          "y": 17.197452229299362,
+          "w": 16.9375,
+          "h": 3.7306642402183803
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "team-channels",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 47.13375796178344,
+          "w": 8.625,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "upingme-dashboard",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 47.13375796178344,
+          "w": 8.1875,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "upingme-udo",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 47.04276615104641,
+          "w": 8.25,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "work-conversations",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 47.13375796178344,
+          "w": 8.1875,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "workspace-settings",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 47.13375796178344,
+          "w": 8.25,
+          "h": 2.3657870791628755
+        }
+      }
+    ],
+    "m_8a2c62b49510e40b": [
+      {
+        "file": "components/product-tour-data.ts",
+        "line": 344,
         "kind": "literal"
       }
     ],
     "m_ab0282d26bdfa44b": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 184,
-        "kind": "literal"
-      },
       {
         "file": "components/product-tour-data.ts",
         "line": 359,
@@ -8405,340 +7756,6 @@
           "w": 11.125,
           "h": 2.547770700636943
         }
-      }
-    ],
-    "m_a664d527de90558a": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 186,
-        "kind": "literal"
-      }
-    ],
-    "m_524734669538b2fe": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 190,
-        "kind": "literal"
-      }
-    ],
-    "m_7805d0fe3c01ef04": [
-      {
-        "file": "components/product-preview-data.ts",
-        "line": 192,
-        "kind": "literal"
-      }
-    ],
-    "m_f5c10782eca24f1e": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 5,
-        "kind": "literal"
-      },
-      {
-        "file": "components/ProductTour.tsx",
-        "line": 60,
-        "kind": "literal"
-      },
-      {
-        "file": "i18n/translate.ts",
-        "line": 8,
-        "kind": "literal"
-      }
-    ],
-    "m_3d08d45bad10c594": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 6,
-        "kind": "literal"
-      }
-    ],
-    "m_e2093a8bacd9139d": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 7,
-        "kind": "literal"
-      }
-    ],
-    "m_b6ae66a92d9da6f5": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 8,
-        "kind": "literal"
-      }
-    ],
-    "m_32ddc5d11404fb73": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_81e624a963d788fe": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 23,
-        "kind": "literal"
-      }
-    ],
-    "m_f7d9663cb8f2bdfd": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 24,
-        "kind": "literal"
-      }
-    ],
-    "m_42ec4db5365d77bc": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 35,
-        "kind": "literal"
-      }
-    ],
-    "m_9872f53816742190": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 36,
-        "kind": "literal"
-      }
-    ],
-    "m_39059103cf7000a6": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 58,
-        "kind": "literal"
-      }
-    ],
-    "m_074dcaa123a8e257": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 69,
-        "kind": "literal"
-      }
-    ],
-    "m_70b412400b68a6d5": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 70,
-        "kind": "literal"
-      }
-    ],
-    "m_bde99ff5b3adfa7c": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 81,
-        "kind": "literal"
-      }
-    ],
-    "m_b32cdbd45dc486a6": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 82,
-        "kind": "literal"
-      }
-    ],
-    "m_94d9d69d348eb6e2": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 107,
-        "kind": "literal"
-      }
-    ],
-    "m_5ece80caa5e77ead": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 108,
-        "kind": "literal"
-      }
-    ],
-    "m_df4686c629893109": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 119,
-        "kind": "literal"
-      }
-    ],
-    "m_6797631793598e5e": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 120,
-        "kind": "literal"
-      }
-    ],
-    "m_bf3c2e10ab02f971": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 136,
-        "kind": "literal"
-      }
-    ],
-    "m_ddcfa4f9c2a6995d": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 162,
-        "kind": "literal"
-      }
-    ],
-    "m_2dbfb98897c60187": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 174,
-        "kind": "literal"
-      }
-    ],
-    "m_22f782c1fb4bee67": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 186,
-        "kind": "literal"
-      }
-    ],
-    "m_0b49698a58558f6c": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 202,
-        "kind": "literal"
-      }
-    ],
-    "m_90a6597976c747d6": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 218,
-        "kind": "literal"
-      }
-    ],
-    "m_fd5dc6d6e52fcaca": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 234,
-        "kind": "literal"
-      }
-    ],
-    "m_32835194901ca410": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 249,
-        "kind": "literal"
-      }
-    ],
-    "m_c81c4c362358a4ca": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 250,
-        "kind": "literal"
-      }
-    ],
-    "m_a6d910ba93b7f894": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 265,
-        "kind": "literal"
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 39.506,
-          "y": 2.861,
-          "w": 7.981,
-          "h": 1.784
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 41.063,
-          "y": 9.662,
-          "w": 4.245,
-          "h": 1.709
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 27.718,
-          "y": 11.957,
-          "w": 9.959,
-          "h": 4.013
-        }
-      },
-      {
-        "file": "components/current-tour-artwork.json",
-        "scene": "delegation-master",
-        "kind": "staging-capture-label",
-        "box": {
-          "x": 28.79,
-          "y": 19.656,
-          "w": 6.169,
-          "h": 2.081
-        }
-      }
-    ],
-    "m_5cfac222c669e808": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 266,
-        "kind": "literal"
-      }
-    ],
-    "m_7cb7b1bd290b75be": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 278,
-        "kind": "literal"
-      }
-    ],
-    "m_df47342c9168e615": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 294,
-        "kind": "literal"
-      }
-    ],
-    "m_63d8ffbc8ed0aef7": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 299,
-        "kind": "literal"
-      }
-    ],
-    "m_d490fd6fcb8b2524": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 300,
-        "kind": "literal"
-      }
-    ],
-    "m_eab1443955952c78": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 312,
-        "kind": "literal"
-      }
-    ],
-    "m_a99a8edd0f2ce1f6": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 327,
-        "kind": "literal"
-      }
-    ],
-    "m_d36dc680c501fc22": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 328,
-        "kind": "literal"
-      }
-    ],
-    "m_8a2c62b49510e40b": [
-      {
-        "file": "components/product-tour-data.ts",
-        "line": 344,
-        "kind": "literal"
       }
     ],
     "m_1386ced0f979943d": [
@@ -8974,111 +7991,6 @@
       {
         "file": "components/product-tour-data.ts",
         "line": 408,
-        "kind": "literal"
-      }
-    ],
-    "m_27d31da684203b62": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 13,
-        "kind": "jsx"
-      }
-    ],
-    "m_b921f42bc02c6856": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 23,
-        "kind": "interpolated"
-      }
-    ],
-    "m_9be000728a739b90": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 23,
-        "kind": "jsx"
-      }
-    ],
-    "m_ce94d61303687ba5": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 24,
-        "kind": "interpolated"
-      }
-    ],
-    "m_ac92214ea9377847": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 26,
-        "kind": "jsx"
-      }
-    ],
-    "m_a4b475dfb31195c2": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 28,
-        "kind": "jsx"
-      }
-    ],
-    "m_3e463d8419481b8e": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 29,
-        "kind": "interpolated"
-      }
-    ],
-    "m_5c7d8135a2eea4ae": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 30,
-        "kind": "jsx"
-      }
-    ],
-    "m_24fe1e9035c0ca4d": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 30,
-        "kind": "jsx"
-      }
-    ],
-    "m_922d9048cabb4d5b": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 33,
-        "kind": "jsx"
-      }
-    ],
-    "m_3b3244a91171e0f3": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 34,
-        "kind": "interpolated"
-      }
-    ],
-    "m_137da623ea40cb77": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 35,
-        "kind": "jsx"
-      }
-    ],
-    "m_7d7f02e18d4b392b": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 35,
-        "kind": "literal"
-      }
-    ],
-    "m_74cdbe70e394d004": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 35,
-        "kind": "literal"
-      }
-    ],
-    "m_9a0b4565836752a4": [
-      {
-        "file": "components/ProductPreviewCard.tsx",
-        "line": 35,
         "kind": "literal"
       }
     ],
@@ -9452,7 +8364,7 @@
       },
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
@@ -10287,6 +9199,23 @@
       {
         "file": "components/scene-data.ts",
         "line": 467,
+        "kind": "literal"
+      }
+    ],
+    "m_87a85940e0721d7f": [
+      {
+        "file": "components/scene-data.ts",
+        "line": 470,
+        "kind": "literal"
+      },
+      {
+        "file": "views/Home.tsx",
+        "line": 13,
+        "kind": "jsx"
+      },
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
         "kind": "literal"
       }
     ],
@@ -11590,545 +10519,321 @@
         "kind": "literal"
       }
     ],
-    "m_d7b726f9014133a7": [
+    "m_2b5c3d26721ae9c3": [
       {
         "file": "views/BookADemo.tsx",
         "line": 24,
+        "kind": "jsx"
+      },
+      {
+        "file": "views/Privacy.tsx",
+        "line": 20,
+        "kind": "jsx"
+      }
+    ],
+    "m_d7b726f9014133a7": [
+      {
+        "file": "views/BookADemo.tsx",
+        "line": 31,
         "kind": "jsx"
       }
     ],
     "m_c0bcd4c0f8e70784": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 24,
+        "line": 31,
         "kind": "jsx"
       }
     ],
     "m_5898868a7aa77e77": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 24,
+        "line": 31,
         "kind": "jsx"
       }
     ],
     "m_5fb6213591a0f0da": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 26,
+        "line": 33,
         "kind": "jsx"
       },
       {
         "file": "views/BookADemo.tsx",
-        "line": 28,
+        "line": 35,
         "kind": "literal"
       }
     ],
     "m_3a97986819a2e1a8": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 27,
+        "line": 34,
         "kind": "jsx"
       }
     ],
     "m_2e4dcb30de4a717c": [
       {
         "file": "views/BookADemo.tsx",
-        "line": 29,
+        "line": 36,
         "kind": "jsx"
-      }
-    ],
-    "m_de2134e0e83777dc": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 11,
-        "kind": "jsx"
-      }
-    ],
-    "m_701fce1dd957784e": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 11,
-        "kind": "jsx"
-      }
-    ],
-    "m_4c16508ec4a07e54": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 11,
-        "kind": "jsx"
-      }
-    ],
-    "m_27c34a81aff1e3e4": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 11,
-        "kind": "jsx"
-      }
-    ],
-    "m_51153c1666edd0cf": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 11,
-        "kind": "jsx"
-      },
-      {
-        "file": "i18n/metadata.ts",
-        "line": 14,
-        "kind": "literal"
-      }
-    ],
-    "m_1beb1dd08f899d47": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 11,
-        "kind": "jsx"
-      }
-    ],
-    "m_5c95b128ccfa4d54": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 11,
-        "kind": "jsx"
-      }
-    ],
-    "m_5571682bff21eaa2": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 12,
-        "kind": "literal"
-      }
-    ],
-    "m_f8308328d564e5e9": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 14,
-        "kind": "jsx"
-      }
-    ],
-    "m_52e6fc0d4ff14657": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 14,
-        "kind": "jsx"
-      }
-    ],
-    "m_25ae328c986980a7": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 14,
-        "kind": "jsx"
-      }
-    ],
-    "m_e16321c802cc5b0b": [
-      {
-        "file": "views/CarouselPreview.tsx",
-        "line": 14,
-        "kind": "jsx"
-      }
-    ],
-    "m_9d86159047779dc9": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_e8d95344453cd74f": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_93c59f1918d177c6": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_e1ee66c4bdf33f84": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_72b3470b3391adb3": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_81b325c6a81b2059": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_5a8517a250b772c0": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_ee567e59a762fdf8": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_98792ffeed0f158d": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_5424fb93e6a618ca": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
-      }
-    ],
-    "m_bc5698804b4d712f": [
-      {
-        "file": "views/Home.tsx",
-        "line": 9,
-        "kind": "literal"
       }
     ],
     "m_1a0014aee61fe97d": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
-        "kind": "jsx"
-      }
-    ],
-    "m_6c42aedc1c5994b8": [
-      {
-        "file": "views/Home.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_e1a21e74712e4e98": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_bb22ab6a2b587d5a": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_54ac16d143a4e42f": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "literal"
       }
     ],
     "m_2ce9ef29a8909e85": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "literal"
       }
     ],
     "m_41d6b1743e549b9f": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_736ad36f33ca5ee7": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_839adb9129fd958b": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_7f7beb24c2625b12": [
       {
         "file": "views/Home.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_aca6c34c2cb84b63": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
-        "kind": "jsx"
-      }
-    ],
-    "m_87309bcf80500668": [
-      {
-        "file": "views/Home.tsx",
-        "line": 13,
+        "line": 12,
         "kind": "jsx"
       }
     ],
     "m_84fccb7151850eef": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 12,
         "kind": "jsx"
       }
     ],
     "m_58f820bb7a287413": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
+        "line": 12,
         "kind": "jsx"
       }
     ],
     "m_71082fdfe98c1edf": [
       {
         "file": "views/Home.tsx",
-        "line": 13,
-        "kind": "jsx"
-      }
-    ],
-    "m_d77c25ee6fca04bf": [
-      {
-        "file": "views/Home.tsx",
-        "line": 14,
-        "kind": "jsx"
-      }
-    ],
-    "m_021225d15ab87de9": [
-      {
-        "file": "views/Home.tsx",
-        "line": 14,
-        "kind": "jsx"
-      }
-    ],
-    "m_6ae787e13164c51c": [
-      {
-        "file": "views/Home.tsx",
-        "line": 14,
-        "kind": "jsx"
-      }
-    ],
-    "m_8625d2ab0213ad9b": [
-      {
-        "file": "views/Home.tsx",
-        "line": 14,
-        "kind": "jsx"
-      }
-    ],
-    "m_3d438ff2da5a842a": [
-      {
-        "file": "views/Home.tsx",
-        "line": 14,
+        "line": 12,
         "kind": "jsx"
       }
     ],
     "m_489e9e46fa4f8dd5": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_3933efb4627d4787": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_2e0f13390f91ef35": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_8e51e4d333711cbc": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_17eb301aad6bfd78": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_6bcbcd9e82784fbe": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_42f63a631ca2e89f": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_ba97dafbf068f2f5": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_553aa8d28b2c26fe": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_715ba49853d7591e": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
-        "kind": "jsx"
-      }
-    ],
-    "m_9dbf7c497268e8cf": [
-      {
-        "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_6f9048dd18d63f21": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_83632deb19d87165": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_6a32edaa9e63657f": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_52ffa2d63e57dc83": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_d7d77c59e5734265": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_43eced9cc3fef289": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_045320359988ce3a": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_84f999cafc7b910f": [
       {
         "file": "views/Home.tsx",
-        "line": 15,
-        "kind": "jsx"
-      }
-    ],
-    "m_27792a6a9f5b3a5f": [
-      {
-        "file": "views/Home.tsx",
-        "line": 15,
+        "line": 13,
         "kind": "jsx"
       }
     ],
     "m_a966f8de9d9dd3cd": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
-        "kind": "jsx"
-      }
-    ],
-    "m_21179ea6281aec72": [
-      {
-        "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "jsx"
       }
     ],
     "m_2ef6cccab0371fe8": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "jsx"
       }
     ],
     "m_b41d7ac635056205": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "jsx"
       }
     ],
     "m_c4fe464a77a9d10a": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "jsx"
       }
     ],
     "m_2fd14ebe28d8be51": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "jsx"
       }
     ],
     "m_8de6e8d6c611c87d": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       },
       {
@@ -12146,357 +10851,371 @@
     "m_90d33c7d75956921": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_9d4f20e490a6fe68": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_c6c129b7c051a3bd": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_658b5bcf91fd26a9": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_edee7825078e880f": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_0f331a1dbf876ad6": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_811911e24bf603be": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_50f666425a7dfb1e": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_b70463103eefaa65": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_c1f43b8fad7537eb": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_097d05ba50e9dbd2": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_0b6bf81efb266d2a": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_1de421de793f98cd": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_7f806256df653bfd": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_e013d99a98ac54d0": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_cf6b7d779de2bbc6": [
       {
         "file": "views/Home.tsx",
-        "line": 16,
+        "line": 14,
         "kind": "literal"
       }
     ],
     "m_50f70da2db0cd6a1": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "jsx"
       }
     ],
     "m_2d9252a6b00649ed": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
+        "kind": "jsx"
+      }
+    ],
+    "m_6089a8bb7c64d75d": [
+      {
+        "file": "views/Home.tsx",
+        "line": 16,
         "kind": "jsx"
       }
     ],
     "m_af6373408477d151": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_f38bb5996dcad6b0": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_811adcd46bb39840": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_ba04ee9f3eda2cb8": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_1773c7583e744efd": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_5373d272ba481330": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_ef2899bfe4733eae": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_eb3a13d4c14e1fc7": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_44fba5804ad44187": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_6778b5274f888051": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_5f11be2919493744": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_f0323972df573a68": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_5feeeeb5d1dfd82a": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_ed0ee8b313f6c4dd": [
       {
         "file": "views/Home.tsx",
-        "line": 18,
+        "line": 16,
         "kind": "literal"
       }
     ],
     "m_cfcc298cc3bc21a5": [
       {
         "file": "views/Home.tsx",
-        "line": 19,
+        "line": 17,
         "kind": "jsx"
       }
     ],
     "m_80bb18a34dfb3e8c": [
       {
         "file": "views/Home.tsx",
-        "line": 19,
+        "line": 17,
         "kind": "jsx"
       }
     ],
     "m_cb8b28f735037717": [
       {
         "file": "views/Home.tsx",
-        "line": 19,
+        "line": 17,
         "kind": "jsx"
       }
     ],
     "m_ca2a48c2e1832155": [
       {
         "file": "views/Home.tsx",
-        "line": 19,
+        "line": 17,
         "kind": "jsx"
       }
     ],
     "m_a8df6d937c29b2c0": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_b043c272d386dbaa": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "interpolated"
       }
     ],
     "m_01394f8f105bc905": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_0ba85a0026d5e58e": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_894d5e77e91de3fe": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_efede56cac3220f0": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
     "m_2d976d07fe674cb7": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "literal"
       }
     ],
     "m_81ab275217579919": [
       {
         "file": "views/HowItWorks.tsx",
-        "line": 11,
+        "line": 10,
         "kind": "jsx"
       }
     ],
-    "m_807df229794f05f9": [
-      {
-        "file": "views/Privacy.tsx",
-        "line": 12,
-        "kind": "jsx"
-      }
-    ],
-    "m_20d951fe30a8fd10": [
+    "m_36835af2926235d1": [
       {
         "file": "views/Privacy.tsx",
         "line": 13,
-        "kind": "jsx"
+        "kind": "literal"
       }
     ],
-    "m_4a208be7a1e13a6e": [
+    "m_807df229794f05f9": [
       {
         "file": "views/Privacy.tsx",
         "line": 14,
         "kind": "jsx"
       }
     ],
-    "m_fecdc1f70c03ff2b": [
+    "m_20d951fe30a8fd10": [
       {
         "file": "views/Privacy.tsx",
         "line": 15,
         "kind": "jsx"
       }
     ],
-    "m_3646ddb64e3836e5": [
+    "m_19fcb8c8a42b67a9": [
       {
         "file": "views/Privacy.tsx",
         "line": 16,
         "kind": "jsx"
       }
     ],
-    "m_2b5c3d26721ae9c3": [
+    "m_c68a6cca15b32f91": [
       {
         "file": "views/Privacy.tsx",
         "line": 17,
         "kind": "jsx"
       }
     ],
-    "m_1d87f02be125a405": [
+    "m_fecdc1f70c03ff2b": [
       {
         "file": "views/Privacy.tsx",
         "line": 18,
+        "kind": "jsx"
+      }
+    ],
+    "m_3646ddb64e3836e5": [
+      {
+        "file": "views/Privacy.tsx",
+        "line": 19,
+        "kind": "jsx"
+      }
+    ],
+    "m_1d87f02be125a405": [
+      {
+        "file": "views/Privacy.tsx",
+        "line": 21,
         "kind": "jsx"
       }
     ],
@@ -12592,24 +11311,17 @@
         "kind": "literal"
       }
     ],
-    "m_8a72fed48eb0e10a": [
+    "m_ad46378d810681b0": [
       {
         "file": "i18n/metadata.ts",
         "line": 14,
         "kind": "literal"
       }
     ],
-    "m_ad46378d810681b0": [
-      {
-        "file": "i18n/metadata.ts",
-        "line": 15,
-        "kind": "literal"
-      }
-    ],
     "m_62db12c43759a86c": [
       {
         "file": "i18n/metadata.ts",
-        "line": 15,
+        "line": 14,
         "kind": "literal"
       }
     ],
@@ -12958,6 +11670,387 @@
           "y": 1.932,
           "w": 5.65,
           "h": 2.23
+        }
+      }
+    ],
+    "m_d6d78555ca4a6f0d": [
+      {
+        "file": "i18n/translate.ts",
+        "line": 8,
+        "kind": "literal"
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "delegation-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 32.84804367606915,
+          "w": 5.5625,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "engine-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 32.84804367606915,
+          "w": 5.5625,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "forms-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 32.84804367606915,
+          "w": 5.5625,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "hr-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 32.84804367606915,
+          "w": 5.5625,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "machine-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 32.84804367606915,
+          "w": 5.5625,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "mission-objectives",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 32.84804367606915,
+          "w": 5.5625,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uapprove",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 63.69426751592356,
+          "w": 5.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udashview",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 63.69426751592356,
+          "w": 5.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "udo",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 63.69426751592356,
+          "w": 5.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uengine",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 63.69426751592356,
+          "w": 5.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uforms",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 63.69426751592356,
+          "w": 5.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "urecords",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 63.69426751592356,
+          "w": 5.625,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "utraining",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 39.1875,
+          "y": 3.7306642402183803,
+          "w": 5.875,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "utraining",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 34.5,
+          "y": 17.10646041856233,
+          "w": 11.1875,
+          "h": 4.367606915377617
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "utraining",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 63.69426751592356,
+          "w": 6,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uusers",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 32.84804367606915,
+          "w": 5.5625,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "work-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.75,
+          "y": 32.84804367606915,
+          "w": 5.5625,
+          "h": 2.820746132848044
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 76.795,
+          "y": 70.243,
+          "w": 14.2,
+          "h": 2.021
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udo",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uapprove",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uforms",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "urecords",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uengine",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "utraining",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 35.498,
+          "y": 2.601,
+          "w": 5.984,
+          "h": 2.378
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "utraining",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 90.408,
+          "w": 4.372,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "mission-objectives",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "work-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "engine-planner",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "hr-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "machine-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "forms-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 91.746,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "delegation-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 85.949,
+          "w": 4.006,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uusers",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 81.489,
+          "w": 4.006,
+          "h": 1.858
         }
       }
     ],
@@ -17421,6 +16514,151 @@
           "y": 13.375796178343949,
           "w": 20.125,
           "h": 2.547770700636943
+        }
+      }
+    ],
+    "m_045382574bccc67c": [
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "delegation-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 34.5625,
+          "y": 17.197452229299362,
+          "w": 21.375,
+          "h": 4.185623293903549
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "delegation-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 78.343949044586,
+          "w": 10.8125,
+          "h": 2.6387625113739763
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "engine-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 78.43494085532302,
+          "w": 10.125,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "forms-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.8125,
+          "y": 78.343949044586,
+          "w": 10.1875,
+          "h": 2.547770700636943
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "hr-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 78.43494085532302,
+          "w": 10.125,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "machine-master",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 78.43494085532302,
+          "w": 10.0625,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "mission-objectives",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.9375,
+          "y": 78.43494085532302,
+          "w": 10.0625,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "uusers",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 78.43494085532302,
+          "w": 10.125,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "i18n/artwork-text.json",
+        "scene": "work-planner",
+        "kind": "screenshot-text",
+        "box": {
+          "x": 11.875,
+          "y": 78.43494085532302,
+          "w": 10.1875,
+          "h": 2.3657870791628755
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "udashview",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 76.795,
+          "y": 79.887,
+          "w": 14.2,
+          "h": 2.021
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "delegation-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 90.408,
+          "w": 8.313,
+          "h": 1.858
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "delegation-master",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 32.637,
+          "y": 9.662,
+          "w": 7.163,
+          "h": 1.709
+        }
+      },
+      {
+        "file": "components/current-tour-artwork.json",
+        "scene": "uusers",
+        "kind": "staging-capture-label",
+        "box": {
+          "x": 9.699,
+          "y": 85.949,
+          "w": 7.786,
+          "h": 1.858
         }
       }
     ],

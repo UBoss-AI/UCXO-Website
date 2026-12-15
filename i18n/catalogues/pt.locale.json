@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "Solicite uma demonstração do UCXO.ai™ e traga um fluxo de trabalho do seu negócio."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "Veja todas as tarefas, aprovações e registros em um só lugar"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "Encaminhe aprovações para a pessoa certa"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "Conecte formulários, registros e fluxos de trabalho"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "Ainda tem dúvidas?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "Última atualização: {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "Quando você envia o formulário de demonstração, a UBOSS AI™ recebe os dados que você informa: seu nome, e-mail profissional, empresa, cargo, porte da empresa, país, o ERP que você usa, o que lhe interessa, seus objetivos e a data, o horário e o fuso horário de sua preferência."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "Armazenamos cada solicitação no servidor do nosso site e a enviamos por e-mail para nossa equipe de vendas em sales@ubossai.com. Usamos esses dados apenas para responder, agendar uma demonstração e conversar sobre os próximos passos que você solicitar."
     }
   }
 }

@@ -5444,6 +5444,34 @@
     "m_a66960ae51c73992": {
       "source": "UCXO.ai is business management software. Manage SOPs and documents, automate approval workflows, and connect digital forms and records.",
       "text": "UCXO.AI software ce mai sarrafa kasuwanci. Sarrafa SOPs da takardu, sarrafa ayyukan yarda da aiki, da haɗa nau'ikan dijital da bayanai."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "Duba kowane aiki, amincewa da bayanai a wuri guda"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "Tura amincewa ga mutumin da ya dace"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "Haɗa fom, bayanai da tsarin aiki"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "Har yanzu kuna da tambayoyi?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "An sabunta ƙarshe: {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "Idan kun aika fom ɗin neman nuni, UBOSS AI™ tana karɓar bayanan da kuka shigar: sunanku, imel na aiki, kamfani, matsayin aiki, girman kamfani, ƙasa, tsarin ERP da kuke amfani da shi, abin da kuke sha'awa, burinku, da ranar, lokaci da yankin lokaci da kuka fi so."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "Muna adana kowace buƙata a sabar shafin yanar gizonmu kuma muna aika ta ta imel ga ƙungiyar tallace-tallacenmu a sales@ubossai.com. Muna amfani da waɗannan bayanai ne kawai don amsa muku, shirya nuni, da tattauna matakai na gaba da kuka nema."
     }
   }
 }

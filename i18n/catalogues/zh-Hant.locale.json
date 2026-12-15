@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "請求UCXO.ai™演示並帶來您企業的工作流程。"
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "在同一處查看所有任務、核准與紀錄"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "將核准送給合適的人"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "串連表單、紀錄與工作流程"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "還有疑問嗎？"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "最後更新：{value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "當您送出示範申請表時，UBOSS AI™ 會收到您填寫的資料：姓名、工作電子郵件、公司、職稱、公司規模、國家/地區、您使用的 ERP、您感興趣的內容、您的目標，以及您偏好的日期、時間和時區。"
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "我們會將每份申請儲存在網站伺服器上，並以電子郵件寄給我們的業務團隊（sales@ubossai.com）。我們僅將這些資料用於回覆您、安排示範，以及討論您要求的後續步驟。"
     }
   }
 }

@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "Minta demo UCXO.ai™ dan hadirkan alur kerja dari bisnis Anda."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "Lihat setiap tugas, persetujuan, dan catatan di satu tempat"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "Arahkan persetujuan ke orang yang tepat"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "Hubungkan formulir, catatan, dan alur kerja"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "Masih ada pertanyaan?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "Terakhir diperbarui: {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "Saat Anda mengirim formulir demo, UBOSS AI™ menerima data yang Anda isi: nama, email kantor, perusahaan, jabatan, ukuran perusahaan, negara, ERP yang Anda gunakan, minat Anda, tujuan Anda, serta tanggal, waktu, dan zona waktu pilihan Anda."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "Kami menyimpan setiap permintaan di server situs web kami dan mengirimkannya melalui email ke tim penjualan kami di sales@ubossai.com. Kami menggunakan data ini hanya untuk membalas, mengatur demo, dan membahas langkah berikutnya yang Anda minta."
     }
   }
 }

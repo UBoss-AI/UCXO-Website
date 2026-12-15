@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "Vyžádejte si demo UCXO.ai™ a přineste si pracovní postup ze svého podnikání."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "Všechny úkoly, schválení a záznamy na jednom místě"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "Směrujte schvalování na správnou osobu"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "Propojte formuláře, záznamy a pracovní postupy"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "Máte další otázky?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "Poslední aktualizace: {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "Když odešlete formulář k ukázce, UBOSS AI™ obdrží údaje, které zadáte: jméno, pracovní e-mail, společnost, pracovní pozici, velikost společnosti, zemi, ERP, které používáte, co vás zajímá, vaše cíle a preferované datum, čas a časové pásmo."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "Každou žádost ukládáme na serveru našeho webu a posíláme ji e-mailem našemu obchodnímu týmu na adresu sales@ubossai.com. Tyto údaje používáme pouze k tomu, abychom vám odpověděli, domluvili ukázku a probrali další kroky, o které požádáte."
     }
   }
 }

@@ -18,13 +18,13 @@ const channels = [
   return href?[{label,href,icon}]:[];
 });
 
-export default function Footer({showGeneralEmail=false}: {showGeneralEmail?: boolean}) {
+export default function Footer() {
   const localize = useLocalize();
   const {t}=useTranslation();
   return localize(
     <footer className="footer section-wrap">
       <div className="footer-main">
-        <div><Brand/><p>Business execution, coordinated.</p></div>
+        <div><Brand/></div>
         <div className="footer-links">
           <a href="/#platform">Platform</a><a href="/#modules">Modules</a>
           <a href="/how-it-works/">How it works</a><a href="/#use-cases">Use cases</a>
@@ -36,15 +36,18 @@ export default function Footer({showGeneralEmail=false}: {showGeneralEmail?: boo
         <strong>Pranav Singh</strong>
         <a href="tel:+917303089502"><bdi>+91 730 308 9502</bdi></a>
         <a href="mailto:sales@ubossai.com">sales@ubossai.com</a>
-        {showGeneralEmail&&<a href="mailto:info@ubossai.com">info@ubossai.com</a>}
+        <a href="mailto:info@ubossai.com">info@ubossai.com</a>
         {channels.length>0&&<ul className="footer-socials" aria-label="UBOSS AI social channels">
           {channels.map(({label,href,icon:Icon})=><li key={label}><a href={href} aria-label={label} title={label}><Icon size={17} aria-hidden="true"/></a></li>)}
         </ul>}
+        <a className="footer-app" href="https://app.ucxo.ai/install">
+          <img src="/app-qr/ucxo-app-qr.jpg" width={64} height={64} alt="" draggable={false}/>
+          <span>Scan this QR to get the UCXO App</span>
+        </a>
       </div>
       <div className="footer-bottom">
         <span>© {new Date().getFullYear()} <a href="https://www.ubossai.com/">UBOSS AI™</a></span>
         <span>UCXO.ai™ is a product of UBOSS AI™ · Intelligence Engineered</span>
-        <span>Human-led. AI-powered. Accountable by design.</span>
         {legalName?<span data-i18n-text-ready>{t('UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks of {value}.').replace('{value}',()=>legalName)}</span>:<span>UBOSS AI™, UCXO.ai™ and UAvatar AI™ are trademarks.</span>}
       </div>
     </footer>

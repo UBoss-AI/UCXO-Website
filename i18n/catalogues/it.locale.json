@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "Richiedi una demo UCXO.ai™ e porta un flusso di lavoro dalla tua azienda."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "Vedi ogni attività, approvazione e record in un unico posto"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "Indirizza le approvazioni alla persona giusta"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "Collega moduli, record e workflow"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "Hai ancora domande?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "Ultimo aggiornamento: {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "Quando invii il modulo per la demo, UBOSS AI™ riceve i dati che inserisci: nome, email di lavoro, azienda, ruolo, dimensione dell’azienda, paese, l’ERP che utilizzi, ciò che ti interessa, i tuoi obiettivi e la data, l’ora e il fuso orario che preferisci."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "Conserviamo ogni richiesta sul server del nostro sito web e la inviamo via email al nostro team commerciale all’indirizzo sales@ubossai.com. Usiamo questi dati solo per risponderti, organizzare una demo e discutere i passi successivi che ci chiedi."
     }
   }
 }

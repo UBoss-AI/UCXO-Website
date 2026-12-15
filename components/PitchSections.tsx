@@ -2,6 +2,7 @@
 
 import { ArrowRight, ArrowUpRight, ClipboardCheck, Eye, FileText, Flag, LayoutDashboard, ListChecks, MessageSquare, Play, Settings2, ShieldCheck, Workflow } from 'lucide-react';
 import { useLocalize } from '@/i18n/LocaleProvider';
+import CurrentProductScreen from './CurrentProductScreen';
 import './pitch.css';
 
 const modules = [
@@ -27,12 +28,15 @@ export function PitchHero() {
           <a className="button primary" href="/book-a-demo/">Book a Demo <ArrowRight size={17}/></a>
           <a className="button pitch-secondary" href="/how-it-works/#explainer"><Play size={17}/> Watch the workflow explainer</a>
         </div>
+        <ul className="pitch-promises">
+          <li><Eye size={18} aria-hidden="true"/><span>See every task, approval and record in one place</span></li>
+          <li><Settings2 size={18} aria-hidden="true"/><span>Route approvals to the right person</span></li>
+          <li><Workflow size={18} aria-hidden="true"/><span>Connect forms, records and workflows</span></li>
+        </ul>
       </div>
-      <ul className="pitch-promises">
-        <li><Eye size={23} aria-hidden="true"/><span>Enhanced Visibility</span></li>
-        <li><Settings2 size={23} aria-hidden="true"/><span>Intelligent Control</span></li>
-        <li><Workflow size={23} aria-hidden="true"/><span>Seamless Process Automation</span></li>
-      </ul>
+      <div className="pitch-hero-visual" aria-hidden="true">
+        <div className="pitch-hero-frame"><CurrentProductScreen screen="udashview" alt="" active theme="light"/></div>
+      </div>
     </section>
   );
 }
@@ -58,14 +62,14 @@ export function ModuleGrid() {
 export function IndustryExamples() {
   const localize = useLocalize();
   return localize(
-    <section className="pitch-industries section-wrap" id="industries" aria-labelledby="pitch-industries-title">
-      <h2 id="pitch-industries-title">Workflows by industry</h2>
+    <div className="pitch-industries" id="industries" aria-labelledby="pitch-industries-title">
+      <h3 id="pitch-industries-title">Workflows by industry</h3>
       <div className="pitch-industry-grid">
         <article className="pitch-module"><span className="eyebrow">Pharma and medical devices</span><h3>SOP revision and training</h3><p>Route revised procedures for approval, then assign training and keep the completion evidence.</p></article>
         <article className="pitch-module"><span className="eyebrow">Manufacturing</span><h3>Production planning</h3><p>Connect readiness checks, work assignments, and production handoffs.</p></article>
         <article className="pitch-module"><span className="eyebrow">Purchasing and quality</span><h3>Purchase and quality approvals</h3><p>Send requests to the right approver with the records they need to decide.</p></article>
       </div>
-    </section>
+    </div>
   );
 }
 

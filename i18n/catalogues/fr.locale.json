@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "Demandez une démo UCXO.ai™ et apportez un flux de travail de votre entreprise."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "Voyez chaque tâche, approbation et enregistrement au même endroit"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "Envoyez les approbations à la bonne personne"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "Reliez formulaires, enregistrements et workflows"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "Vous avez encore des questions ?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "Dernière mise à jour : {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "Lorsque vous envoyez le formulaire de démonstration, UBOSS AI™ reçoit les informations que vous saisissez : votre nom, votre e-mail professionnel, votre entreprise, votre poste, la taille de l’entreprise, le pays, l’ERP que vous utilisez, ce qui vous intéresse, vos objectifs, ainsi que la date, l’heure et le fuseau horaire souhaités."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "Nous enregistrons chaque demande sur le serveur de notre site web et l’envoyons par e-mail à notre équipe commerciale à l’adresse sales@ubossai.com. Nous utilisons ces informations uniquement pour vous répondre, organiser une démonstration et discuter des prochaines étapes que vous demandez."
     }
   }
 }

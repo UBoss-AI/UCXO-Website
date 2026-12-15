@@ -3,7 +3,7 @@ import {useLocalize} from '@/i18n/LocaleProvider';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import DemoForm from '@/components/DemoForm';
-import {ArrowUpRight,CalendarDays,Check} from 'lucide-react';
+import {ArrowUpRight,CalendarDays,Check,Mail,Phone} from 'lucide-react';
 import {publicHttpsUrl} from '@/components/public-links';
 import '@/app/book-a-demo/demo.css';
 
@@ -20,6 +20,13 @@ export default function BookADemo(){const localize=useLocalize();return localize
     ['01','Start with your goals','Tell us where work gets stuck.'],
     ['02','See the product in action','Walk through the tools relevant to your team.'],
    ].map(([number,title,copy])=><div className="demo-expect-row" key={number}><span>{number}</span><div><h3>{title}</h3><p>{copy}</p></div></div>)}</div>
+   <div className="demo-contact-card">
+    <h2>Contact</h2>
+    <strong>Pranav Singh</strong>
+    <a href="mailto:sales@ubossai.com"><Mail size={15} aria-hidden="true"/>sales@ubossai.com</a>
+    <a href="tel:+917303089502"><Phone size={15} aria-hidden="true"/><bdi>+91 730 308 9502</bdi></a>
+   </div>
+   <div className="demo-partners"><h2>Our partners</h2><div><img data-i18n-aria-ready src="/partners/spm.jpeg" width={558} height={549} alt="SPM Medicare" loading="lazy"/><img data-i18n-aria-ready src="/partners/tianum-lifecare.jpeg" width={358} height={327} alt="Tianum Lifecare" loading="lazy"/></div></div>
   </section>
   <section className="demo-form-panel" aria-labelledby="demo-form-title"><div className="demo-form-top"><span className="demo-tag"><span/>PERSONAL DEMO</span></div><h2 id="demo-form-title">Your details</h2><p>Tell us a little about your team.</p><DemoForm/>
    {calendarUrl&&<section className="demo-booking" aria-labelledby="demo-booking-title">
@@ -31,4 +38,4 @@ export default function BookADemo(){const localize=useLocalize();return localize
   </section>
  </div>
 
- </main><Footer showGeneralEmail/></>)}
+ </main><Footer/></>)}

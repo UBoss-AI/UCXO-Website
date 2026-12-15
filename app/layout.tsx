@@ -2,6 +2,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 import './responsive.css';
 import '@/i18n/localization.css';
+import './refresh.css';
 import {LocaleProvider} from '@/i18n/LocaleProvider';
 import {getCatalogue,requestLocale} from '@/i18n/server';
 import {localeInfo} from '@/i18n/registry';

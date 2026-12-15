@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "Omba onyesho la UCXO.ai™ na ulete mtiririko wa kazi kutoka kwa biashara yako."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "Ona kila kazi, idhini na rekodi mahali pamoja"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "Peleka idhini kwa mtu sahihi"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "Unganisha fomu, rekodi na mitiririko ya kazi"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "Bado una maswali?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "Ilisasishwa mwisho: {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "Unapotuma fomu ya onyesho, UBOSS AI™ hupokea taarifa unazoweka: jina lako, barua pepe ya kazini, kampuni, cheo, ukubwa wa kampuni, nchi, mfumo wa ERP unaotumia, unachopendezwa nacho, malengo yako, na tarehe, saa na saa za eneo unazopendelea."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "Tunahifadhi kila ombi kwenye seva ya tovuti yetu na kulituma kwa barua pepe kwa timu yetu ya mauzo kupitia sales@ubossai.com. Tunatumia taarifa hizi tu kukujibu, kupanga onyesho na kujadili hatua zinazofuata unazoomba."
     }
   }
 }

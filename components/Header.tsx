@@ -1,8 +1,8 @@
 'use client';
 
 import LinkLanguage from '@/i18n/LocaleProvider';
-import { useLocalize } from '@/i18n/LocaleProvider';
-import { useState } from 'react';
+import { useLocalize, useTranslation } from '@/i18n/LocaleProvider';
+import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import './header.css';
 
@@ -30,11 +30,37 @@ export function Brand() {
 export default function Header() {
   const localize = useLocalize();
   const [open,setOpen] = useState(false);
+  const [scrolled,setScrolled] = useState(false);
+  // From 1024px up the menu sits in the header. Some languages have longer labels, so if they
+  // do not fit we fall back to the menu button instead of letting the header overflow.
+  const {locale} = useTranslation();
+  const ref = useRef<HTMLElement>(null);
+  const needed = useRef(0);
+  const [compact,setCompact] = useState(false);
+  useEffect(()=>{needed.current=0;setCompact(false);},[locale]);
+  useEffect(()=>{
+    const check=()=>{
+      const el=ref.current;if(!el)return;
+      if(window.innerWidth<1024)return;
+      if(el.classList.contains('compact')){if(el.clientWidth>needed.current)setCompact(false);}
+      else if(el.scrollWidth>el.clientWidth+1){needed.current=el.scrollWidth;setCompact(true);}
+    };
+    check();
+    window.addEventListener('resize',check);
+    document.fonts?.ready.then(check);
+    return()=>window.removeEventListener('resize',check);
+  });
+  useEffect(()=>{
+    const update=()=>setScrolled(window.scrollY>8);
+    update();window.addEventListener('scroll',update,{passive:true});
+    return()=>window.removeEventListener('scroll',update);
+  },[]);
   return localize(
-    <header className="header">
+    <header ref={ref} className={['header',scrolled||open?'scrolled':'',compact?'compact':''].filter(Boolean).join(' ')}>
       <Brand/>
       <nav className={open?'nav open':'nav'} aria-label="Main navigation">
         {navigation.map(({label,href})=><a href={href} key={href} onClick={()=>setOpen(false)}>{label}</a>)}
+        <a className="nav-sign-in" href="https://app.ucxo.ai/sign-in?signedout=1" onClick={()=>setOpen(false)}>Sign in</a>
         <a className="nav-app-qr" href="https://app.ucxo.ai/install" onClick={()=>setOpen(false)}>
           <img src="/app-qr/ucxo-app-qr.jpg" width={84} height={84} alt="" draggable={false}/>
           <span>Scan this QR to get the UCXO App</span>
@@ -42,11 +68,6 @@ export default function Header() {
       </nav>
       <div className="header-actions">
         <LinkLanguage/>
-        <div className="app-qr">
-          <span className="app-qr-thumb"><img src="/app-qr/ucxo-app-qr.jpg" width={40} height={40} alt="" draggable={false}/></span>
-          <span className="app-qr-text">Scan this QR to get the UCXO App</span>
-          <span className="app-qr-pop" aria-hidden="true"><img src="/app-qr/ucxo-app-qr.jpg" width={176} height={176} alt="" draggable={false}/></span>
-        </div>
         <a className="book-demo-button" href="/book-a-demo/"><span>Book a Demo</span><ArrowUpRight size={15}/></a>
         <a className="sign-in-button" href="https://app.ucxo.ai/sign-in?signedout=1"><span>Sign in</span><ArrowUpRight size={15}/></a>
         <button className="mobile-menu" aria-label={open?'Close menu':'Open menu'} aria-expanded={open} onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button>

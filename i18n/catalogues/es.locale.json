@@ -5444,6 +5444,34 @@
     "m_9dcbf2cb7868768f": {
       "source": "Request a UCXO.ai™ demo and bring a workflow from your business.",
       "text": "Solicite una demostración UCXO.ai™ y obtenga un flujo de trabajo de su negocio."
+    },
+    "m_670202b55cc49a42": {
+      "source": "See every task, approval and record in one place",
+      "text": "Vea cada tarea, aprobación y registro en un solo lugar"
+    },
+    "m_12c4c0b064e35458": {
+      "source": "Route approvals to the right person",
+      "text": "Envíe las aprobaciones a la persona adecuada"
+    },
+    "m_2105c14a09262784": {
+      "source": "Connect forms, records and workflows",
+      "text": "Conecte formularios, registros y flujos de trabajo"
+    },
+    "m_6089a8bb7c64d75d": {
+      "source": "Still have questions?",
+      "text": "¿Aún tiene preguntas?"
+    },
+    "m_36835af2926235d1": {
+      "source": "Last updated: {value}",
+      "text": "Última actualización: {value}"
+    },
+    "m_19fcb8c8a42b67a9": {
+      "source": "When you send the demo form, UBOSS AI™ receives the details you enter: your name, work email, company, job title, company size, country, the ERP you use, what you are interested in, your goals, and any preferred date, time and time zone.",
+      "text": "Cuando envía el formulario de demostración, UBOSS AI™ recibe los datos que introduce: su nombre, correo electrónico de trabajo, empresa, cargo, tamaño de la empresa, país, el ERP que utiliza, lo que le interesa, sus objetivos y la fecha, hora y zona horaria que prefiera."
+    },
+    "m_c68a6cca15b32f91": {
+      "source": "We store each request on our website server and email it to our sales team at sales@ubossai.com. We use these details only to reply, arrange a demo, and discuss the next steps you ask for.",
+      "text": "Guardamos cada solicitud en el servidor de nuestro sitio web y la enviamos por correo electrónico a nuestro equipo de ventas en sales@ubossai.com. Usamos estos datos solo para responderle, organizar una demostración y hablar de los siguientes pasos que nos pida."
     }
   }
 }
