@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 99" role="img" aria-label="UCXO.ai">
+  <defs>
+    <linearGradient id="back" x1="1" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#4c12e0"/>
+      <stop offset="1" stop-color="#2a0392"/>
+    </linearGradient>
+    <linearGradient id="c" x1="0.95" y1="0" x2="0.15" y2="1">
+      <stop offset="0" stop-color="#fb8df7"/>
+      <stop offset="0.45" stop-color="#b743fd"/>
+      <stop offset="1" stop-color="#6716f3"/>
+    </linearGradient>
+    <linearGradient id="tip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e94cf8" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ee45fa"/>
+    </linearGradient>
+  </defs>
+  <!-- deep indigo back plate -->
+  <path d="M0 10.3H100V72A26.6 26.6 0 0 1 73.4 98.6H0Z" fill="url(#back)"/>
+  <!-- white inner tile -->
+  <path d="M36.2 20.4H78.8V62.9A15 15 0 0 1 63.8 77.9H36.2A15 15 0 0 1 21.2 62.9V35.4A15 15 0 0 1 36.2 20.4Z" fill="#fff"/>
+  <!-- gradient C -->
+  <path d="M36 0H89.4V20.4H36.2A15 15 0 0 0 21.2 35.4V62.9A15 15 0 0 0 36.2 77.9H89.4V98.6H36A36 36 0 0 1 0 62.6V36A36 36 0 0 1 36 0Z" fill="url(#c)"/>
+  <path d="M60 0H89.4V20.4H60ZM60 77.9H89.4V98.6H60Z" fill="url(#tip)" opacity=".55"/>
+  <!-- four-point star -->
+  <path d="M35.8 34.9Q50.1 47.7 64.4 34.9Q51.6 49.2 64.4 63.5Q50.1 50.7 35.8 63.5Q48.6 49.2 35.8 34.9Z" fill="#0b0a22"/>
+</svg>

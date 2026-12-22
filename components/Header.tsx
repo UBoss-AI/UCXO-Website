@@ -20,7 +20,7 @@ export function Brand() {
   return localize(
     <div className="brand-block">
       <a className="brand" href="/#top" aria-label="UCXO.ai™ home">
-        <img className="brand-logo" src="/branding/ucxo-logo.jpg" width={62} height={54} alt=""/><span>UCXO.ai™</span>
+        <img className="brand-logo" src="/branding/ucxo-mark.svg" width={100} height={99} alt=""/><span className="brand-word" aria-hidden="true"><i/><b/></span>
       </a>
       <a className="brand-parent" href="https://www.ubossai.com/">by UBOSS AI™ · Intelligence Engineered</a>
     </div>
