@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="UCXO.ai">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7448f5"/>
+      <stop offset="1" stop-color="#3a19a6"/>
+    </linearGradient>
+    <linearGradient id="u" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1e6ff"/>
+      <stop offset="1" stop-color="#c8b2f7"/>
+    </linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9d9ff"/>
+      <stop offset="1" stop-color="#d7c2fb"/>
+    </linearGradient>
+  </defs>
+  <!-- rounded app tile -->
+  <rect width="100" height="100" rx="23" fill="url(#tile)"/>
+  <!-- back U (open at the top) -->
+  <path fill-rule="evenodd" fill="url(#u)" opacity=".86" d="M20.3 27.5H78.3V66A14 14 0 0 1 64.3 80H34.3A14 14 0 0 1 20.3 66ZM32 27.5V60.3A8 8 0 0 0 40 68.3H58.7A8 8 0 0 0 66.7 60.3V27.5Z"/>
+  <!-- front C (open at the right) -->
+  <path fill-rule="evenodd" fill="url(#c)" opacity=".8" d="M35 21.7H73V79H35A14 14 0 0 1 21 65V35.7A14 14 0 0 1 35 21.7ZM40 32.8A8 8 0 0 0 32 40.8V60.3A8 8 0 0 0 40 68.3H73V32.8Z"/>
+  <!-- four-point star -->
+  <path fill="#fff" d="M42.6 42.6Q50 49.2 57.4 42.6Q50.8 50 57.4 57.4Q50 50.8 42.6 57.4Q49.2 50 42.6 42.6Z"/>
+</svg>
