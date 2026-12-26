@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import UcxoLoader from './UcxoLoader';
 import { useTranslation } from '@/i18n/LocaleProvider';
 import { normalizeModuleNames } from '@/i18n/translate';
 import glossary from '@/i18n/glossary.json';
@@ -27,11 +28,20 @@ export default function CurrentProductScreen({
     setLocalPreview(['localhost', '127.0.0.1', '[::1]'].includes(window.location.hostname));
   }, []);
   const showingStaging = localPreview && loadedScreen === screen;
+  // Show the UCXO loader over the frame until this screen's picture has loaded.
+  const main = useRef<HTMLImageElement>(null);
+  const src = productScreenSource(screen);
+  const [readySrc, setReadySrc] = useState<string>();
+  useEffect(() => { const img = main.current; if (img?.complete && img.naturalWidth) setReadySrc(src); }, [src]);
+  const ready = readySrc === src;
 
   return (
     <div className="current-product-screen" data-theme={theme}>
       <img
-        src={productScreenSource(screen)}
+        ref={main}
+        src={src}
+        onLoad={() => setReadySrc(src)}
+        onError={() => setReadySrc(src)}
         width={1306}
         height={897}
         alt={alt ? t(alt) : ''}
@@ -75,6 +85,7 @@ export default function CurrentProductScreen({
           );
         })}
       </div>
+      {!ready && <div className="screen-loading" aria-hidden="true"><UcxoLoader size={36} tile/></div>}
     </div>
   );
 }

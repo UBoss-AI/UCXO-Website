@@ -20,7 +20,12 @@ export function Brand() {
   return localize(
     <div className="brand-block">
       <a className="brand" href="/#top" aria-label="UCXO.ai™ home">
-        <img className="brand-logo" src="/branding/ucxo-mark.svg" width={100} height={99} alt=""/><span className="brand-word" aria-hidden="true"><i/><b/></span>
+        <img className="brand-logo" src="/branding/ucxo-mark.svg" width={100} height={100} alt=""/>
+        <span className="brand-word" aria-hidden="true">
+          {/* The x is two arrows meeting: one light, one purple. Letters come from CSS. */}
+          <svg className="brand-x" viewBox="0 0 100 100" fill="none" strokeWidth={21} strokeLinejoin="miter"><path d="M6 4L43 50L6 96" stroke="#F2F4F1"/><path d="M94 4L57 50L94 96" stroke="#8257FF"/></svg>
+          <b/><em/>
+        </span>
       </a>
       <a className="brand-parent" href="https://www.ubossai.com/">by UBOSS AI™ · Intelligence Engineered</a>
     </div>

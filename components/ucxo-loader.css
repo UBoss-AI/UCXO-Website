@@ -1,0 +1,46 @@
+/* UCXO loader: timings and keyframes copied from the round 6 logo file (direction J). */
+.ucxo-loader { display: inline-flex; align-items: center; justify-content: center; flex: none; line-height: 0; }
+.ucxo-loader-tile { background: #150F26; box-shadow: 0 0 0 1px rgba(214, 194, 255, .08), 0 18px 60px rgba(91, 47, 214, .28); }
+.ucxo-loader-mark { display: block; overflow: visible; }
+.ucxo-loader .ul-u { animation: ucxo-ul-u 2.4s ease-in-out infinite; }
+.ucxo-loader .ul-c { animation: ucxo-ul-c 2.4s ease-in-out infinite; }
+.ucxo-loader .ul-spark { transform-box: fill-box; transform-origin: center; animation: ucxo-ul-spark 2.4s ease-in-out infinite; }
+@keyframes ucxo-ul-u { 0% { opacity: 0 } 20%, 85% { opacity: 1 } 100% { opacity: 0 } }
+@keyframes ucxo-ul-c { 0%, 25% { opacity: 0 } 45%, 85% { opacity: .8 } 100% { opacity: 0 } }
+@keyframes ucxo-ul-spark { 0%, 50% { transform: scale(0) } 65% { transform: scale(1.2) } 72%, 85% { transform: scale(1) } 100% { transform: scale(0) } }
+@media (prefers-reduced-motion: reduce) {
+  .ucxo-loader .ul-u, .ucxo-loader .ul-c, .ucxo-loader .ul-spark { animation: none; }
+}
+
+/* Full-screen loader while the site first opens */
+.site-loader {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center;
+  background: radial-gradient(60% 50% at 50% 50%, rgba(91, 47, 214, .16), transparent 70%), #07050d;
+  transition: opacity .45s ease, visibility .45s;
+  /* if scripts never run, still get out of the way */
+  animation: ucxo-splash-out .45s ease 4.5s forwards;
+}
+.ucxo-splash-done .site-loader { opacity: 0; visibility: hidden; pointer-events: none; }
+@keyframes ucxo-splash-out { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+
+/* Over a product screen until its picture has loaded. It fades in after a short delay,
+   so pictures that are already cached never flash the loader. */
+.screen-loading {
+  position: absolute; inset: 0; z-index: 5; display: grid; place-items: center;
+  background: linear-gradient(145deg, #f3f0fa, #e9e4f5); border-radius: inherit;
+  opacity: 0; animation: ucxo-fade-in .25s ease .25s forwards;
+}
+.current-product-screen[data-theme=dark] .screen-loading { background: linear-gradient(145deg, #171021, #0f0a17); }
+
+/* Generic "something is loading behind this" layer (video buffering, calendar) */
+.media-loading {
+  position: absolute; inset: 0; z-index: 3; display: grid; place-items: center; pointer-events: none;
+  opacity: 0; animation: ucxo-fade-in .25s ease .2s forwards;
+}
+@keyframes ucxo-fade-in { to { opacity: 1; } }
+
+/* Moving to another page or language: show the full-screen loader again straight away. */
+html.ucxo-leaving .site-loader {
+  display: grid; visibility: visible; pointer-events: auto; opacity: 0;
+  animation: ucxo-fade-in .15s ease forwards;
+}

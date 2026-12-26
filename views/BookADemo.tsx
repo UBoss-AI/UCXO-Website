@@ -5,10 +5,15 @@ import Footer from '@/components/Footer';
 import DemoForm from '@/components/DemoForm';
 import {ArrowUpRight,CalendarDays,Check,Mail,Phone} from 'lucide-react';
 import {publicHttpsUrl} from '@/components/public-links';
+import UcxoLoader from '@/components/UcxoLoader';
+import {useState} from 'react';
 import '@/app/book-a-demo/demo.css';
 
 
 const calendarUrl=publicHttpsUrl(process.env.NEXT_PUBLIC_UCXO_BOOKING_URL);
+
+/* Booking calendar with the UCXO loader showing until the calendar page has loaded. */
+function CalendarFrame({src}:{src:string}){const localize=useLocalize();const[loaded,setLoaded]=useState(false);return localize(<div className="demo-calendar-frame"><iframe src={src} title="Book a time with Pranav Singh" loading="lazy" referrerPolicy="strict-origin" onLoad={()=>setLoaded(true)}/>{!loaded&&<div className="media-loading" aria-hidden="true"><UcxoLoader size={40} tile/></div>}</div>);}
 
 export default function BookADemo(){const localize=useLocalize();return localize(<><Header/><main className="demo-page" id="top">
  <div className="demo-layout">
@@ -32,7 +37,7 @@ export default function BookADemo(){const localize=useLocalize();return localize
    {calendarUrl&&<section className="demo-booking" aria-labelledby="demo-booking-title">
     <h3 id="demo-booking-title"><CalendarDays size={19} aria-hidden="true"/> Book a time with Pranav Singh</h3>
     <p>See available times and reserve your demo.</p>
-    <iframe src={calendarUrl} title="Book a time with Pranav Singh" loading="lazy" referrerPolicy="strict-origin"/>
+    <CalendarFrame src={calendarUrl}/>
     <a className="button primary" href={calendarUrl}>Open booking calendar <ArrowUpRight size={16}/></a>
    </section>}
   </section>

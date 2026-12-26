@@ -3,7 +3,8 @@ import {useEffect,useRef,useState} from 'react';
 import {useTranslation} from '@/i18n/LocaleProvider';
 import {useLocalize} from '@/i18n/LocaleProvider';
 import type {FormEvent} from 'react';
-import {ArrowRight,ArrowUpRight,CalendarDays,Check,LoaderCircle,RotateCcw} from 'lucide-react';
+import {ArrowRight,ArrowUpRight,CalendarDays,Check,RotateCcw} from 'lucide-react';
+import UcxoLoader from './UcxoLoader';
 import {buildDemoEmail} from './demo-email';
 
 export default function DemoForm(){
@@ -64,7 +65,7 @@ export default function DemoForm(){
    <label className="demo-honey" aria-hidden="true">Leave this empty<input name="_honey" tabIndex={-1} autoComplete="off"/></label>
    <p className="demo-data-note">We’ll use your details to respond to your demo request. Please avoid including confidential information. <a href="/privacy/">Privacy policy</a></p>
    {state==='error'&&<p className="demo-error" role="alert">{error} <a href="mailto:sales@ubossai.com">sales@ubossai.com<ArrowUpRight size={12}/></a></p>}
-   <button type="submit" className="demo-submit">{state==='sending'?<>Sending your request<LoaderCircle className="demo-spinner" size={18} aria-hidden="true"/></>:<>Request my demo<ArrowRight size={18}/></>}</button>
+   <button type="submit" className="demo-submit">{state==='sending'?<>Sending your request<UcxoLoader size={22} className="demo-spinner-ucxo"/></>:<>Request my demo<ArrowRight size={18}/></>}</button>
   </fieldset>
  </form>);
 }

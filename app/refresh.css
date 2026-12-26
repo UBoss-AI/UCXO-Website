@@ -385,21 +385,29 @@ body::before {
     linear-gradient(180deg, #030106 0%, #07040d 40%, #130b21 100%);
 }
 
-/* ---------- New UCXO.ai logo (Dec 2026): gradient mark + "ucxo.ai" wordmark ---------- */
-/* The wordmark text comes from CSS so it is not run through translation; the link's aria-label names it. */
-body .brand-block { --brand-logo-width: 34px; }
-body .brand-block .brand { gap: 9px; }
+/* ---------- UCXO.ai logo (26 Dec 2026): app-tile mark + "UCXO.ai" wordmark ---------- */
+/* Wordmark letters come from CSS so they are not run through translation; the link's aria-label names it. */
+body .brand-block .brand { gap: 10px; }
 body .brand-block .brand-logo { border-radius: 0; width: var(--brand-logo-width); height: auto; }
-body .brand-word { display: inline-flex; align-items: baseline; font-family: 'Manrope', 'DM Sans', sans-serif; font-weight: 800; letter-spacing: -.045em; line-height: 1; }
-body .brand-word::before { content: 'ucxo'; color: #fff; }
-body .brand-word i { display: inline-block; width: .26em; height: .26em; margin: 0 .05em 0 .07em; border-radius: 50%; background: #8a2cff; box-shadow: 0 0 10px rgba(150, 70, 255, .7); align-self: baseline; }
-body .brand-word b::before { content: 'ai'; color: #a7a6b6; font-weight: 700; }
-body .brand-word::after { content: '\2122'; align-self: flex-start; font-size: .42em; font-weight: 600; letter-spacing: 0; color: #a7a6b6; margin-left: .12em; }
+body .brand-word { display: inline-flex; align-items: baseline; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.03em; line-height: 1; color: #F2F4F1; }
+body .brand-word::before { content: 'UC'; }
+body .brand-word .brand-x { width: .7em; height: .7em; flex: none; overflow: visible; margin: 0 .05em 0 .07em; }
+body .brand-word b { font-weight: inherit; }
+body .brand-word b::before { content: 'O'; }
+body .brand-word em { font-style: normal; font-weight: 500; color: #9AA1A9; }
+body .brand-word em::before { content: '.ai'; }
+body .brand-word::after { content: '\2122'; align-self: flex-start; font-size: .5em; font-weight: 700; letter-spacing: 0; color: #9AA1A9; margin-left: .1em; }
 body .header .brand { font-size: 24px; }
-body .header .brand-block { --brand-logo-width: 34px; }
-body .site-footer .brand-block { --brand-logo-width: 40px; }
-body .site-footer .brand { font-size: 27px; }
+body .header .brand-block { --brand-logo-width: 36px; }
+html body .site-footer .brand-block { --brand-logo-width: 42px; }
+html body .site-footer .brand { font-size: 27px; }
 @media (max-width: 700px) {
-  body .header .brand-block { --brand-logo-width: 28px; }
+  body .header .brand-block { --brand-logo-width: 30px; }
   body .header .brand { font-size: 20px; }
 }
+
+/* ---------- UCXO loader placements (26 Dec 2026) ---------- */
+body .story-loading { display: flex; flex-direction: column; align-items: center; gap: 14px; transform: translate(-50%, -50%); }
+body .demo-submit .demo-spinner-ucxo { margin-inline-start: 10px; }
+body .demo-calendar-frame { position: relative; }
+body .story-stage .media-loading { z-index: 1; }

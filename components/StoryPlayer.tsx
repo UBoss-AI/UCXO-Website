@@ -10,12 +10,14 @@ import {narrationPosition} from './narration-timeline';
 import {explainerTrack} from './explainer-track';
 import {localeInfo} from '@/i18n/registry';
 import './story.css';
-function StoryLoading(){const localize=useLocalize();return localize(<div className="story-loading">Preparing the workflow…</div>);}
+import UcxoLoader from './UcxoLoader';
+function StoryLoading(){const localize=useLocalize();return localize(<div className="story-loading"><UcxoLoader size={44} tile/><span>Preparing the workflow…</span></div>);}
 const StoryScene=dynamic(()=>import('./StoryScene'),{ssr:false,loading:()=> <StoryLoading/>});
 export default function StoryPlayer(){const localize=useLocalize();
  const {locale}=useTranslation();
  const {timeline:narrationTimeline,timing:narrationTiming,duration:narrationDuration,src}=explainerTrack(locale);
  const[chapter,setChapter]=useState(0),[time,setTime]=useState(0),[paused,setPaused]=useState(false),[muted,setMuted]=useState(true),[reduced,setReduced]=useState(false),[visible,setVisible]=useState(true),[hidden,setHidden]=useState(false),[blocked,setBlocked]=useState(false),[mediaFailed,setMediaFailed]=useState(false),[duration,setDuration]=useState<number>(narrationTimeline[0].duration);
+ const[buffering,setBuffering]=useState(true);useEffect(()=>{setBuffering(true);},[chapter]);
  const[audioPlaying,setAudioPlaying]=useState(false),[audioError,setAudioError]=useState(false),[audioMessage,setAudioMessage]=useState('');const playRequest=useRef(0);
  const clock=useRef(0),globalClock=useRef(0); const host=useRef<HTMLElement>(null),video=useRef<HTMLVideoElement>(null),audio=useRef<HTMLAudioElement>(null),touch=useRef({x:0,y:0});const data=chapters[chapter],hasVideo=!!data.video&&!mediaFailed;const running=!paused&&visible&&!hidden;
  function syncTime(value:number){globalClock.current=value;const position=narrationPosition(value,narrationTimeline);clock.current=position.time;setChapter(position.chapter);setTime(position.time);setDuration(position.duration);}
@@ -64,7 +66,8 @@ export default function StoryPlayer(){const localize=useLocalize();
   {!hasVideo&&<audio lang={locale} ref={audio} muted={muted} src={src} preload="auto" onTimeUpdate={e=>syncTime(e.currentTarget.currentTime)} onEnded={e=>{syncTime(0);e.currentTarget.currentTime=0;if(running&&!muted)playMedia(e.currentTarget);}} onPlaying={()=>{setAudioPlaying(true);setBlocked(false);setAudioMessage('');}} onPause={()=>setAudioPlaying(false)} onError={()=>{setAudioPlaying(false);setAudioError(true);setBlocked(true);setPaused(true);setAudioMessage('Narration could not load. Select Play narration to retry.');}}/>}
   {!hasVideo&&<StoryScene chapter={chapter} time={displayTime} reduced={reduced} paused={!running}/>}
   <div className="story-stage" key={chapter} role="group" aria-roledescription="slide" aria-label={`Chapter ${chapter+1}: ${data.label}`}>
-   {hasVideo&&<video ref={video} poster={data.poster} playsInline muted={muted} preload="auto" onLoadedMetadata={e=>setDuration(e.currentTarget.duration)} onTimeUpdate={e=>setTime(e.currentTarget.currentTime)} onEnded={()=>navigate(chapter+1)} onError={()=>{setMediaFailed(true);setTime(0);}}>{data.mobileVideo&&<source media="(max-width:600px)" src={data.mobileVideo}/>}<source src={data.video}/></video>}
+   {hasVideo&&<video ref={video} poster={data.poster} playsInline muted={muted} preload="auto" onWaiting={()=>setBuffering(true)} onCanPlay={()=>setBuffering(false)} onPlaying={()=>setBuffering(false)} onLoadedMetadata={e=>setDuration(e.currentTarget.duration)} onTimeUpdate={e=>setTime(e.currentTarget.currentTime)} onEnded={()=>navigate(chapter+1)} onError={()=>{setMediaFailed(true);setTime(0);setBuffering(false);}}>{data.mobileVideo&&<source media="(max-width:600px)" src={data.mobileVideo}/>}<source src={data.video}/></video>}
+   {hasVideo&&buffering&&<div className="media-loading" aria-hidden="true"><UcxoLoader size={44} tile/></div>}
    <div className="story-gradient"/>
    <div className="story-copy"><div className="eyebrow"><span className="mini-dot"/>How UCXO.ai™ works</div><span className="story-chapter-number">0{chapter+1} <span>/ 04</span></span><h1>{data.heading}</h1><p>{data.summary}</p><div className="story-example"><small>ONE OBJECTIVE. ONE CONNECTED STORY.</small><strong><LocalizedLineBreak message="Prepare next week’s production plan." englishPrefix="Prepare next week’s"/></strong></div>{(muted||blocked||audioError)&&<button className="story-listen" aria-label={muted?'Listen to explanation':paused||blocked?'Play narration':'Mute narration'} aria-pressed={!muted} onClick={listen}>{muted?<VolumeX size={16}/>:<Volume2 size={16}/>} {muted?'Listen to explanation':paused||blocked?'Resume narration':audioPlaying?'Sound on · Mute':'Starting narration…'}</button>}</div>
    <div className="story-state" role="status"><span className="mini-dot"/>{storyStatus(chapter,displayTime)}</div>
